@@ -1,0 +1,3 @@
+{"out":"IN-018","music":"calm","scenes":[
+ {"type":"xfade","dur":9,"imgs":["/home/claude/inv0/IN-000_day.jpg","/home/claude/inv0/IN-000_dusk.jpg","/home/claude/inv0/IN-000_night.jpg"],"kicker":"INVICTA","title":["O Porto do jogo,","do dia à noite."],"ty":260,"sub":["Ponte Luiz I, vista da Serra do Pilar"]},
+ {"type":"fill","dur":3,"img":"/home/claude/inv0/IN-000_night.jpg","title":["Feito com dados","abertos reais."],"ty":300,"sub":["Segue a construção."]}]}

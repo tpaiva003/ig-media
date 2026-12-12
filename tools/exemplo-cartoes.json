@@ -1,0 +1,7 @@
+{"out":"IN-020","music":"drive","scenes":[
+ {"type":"card","dur":3.0,"img":"/home/claude/gta/media/2026-12-08/cafe-door-street.jpg","kicker":"NO PORTO DO JOGO","title":["Já dá para entrar."],"ty":330,"cy":700},
+ {"type":"card","dur":2.4,"img":"/home/claude/gta/media/2026-12-08/cafe-interior-first.jpg","title":["Nos cafés,"],"ty":330,"cy":700},
+ {"type":"card","dur":2.2,"img":"/home/claude/gta/media/2026-12-08/bakery-interior.jpg","title":["nas padarias,"],"ty":330,"cy":700},
+ {"type":"card","dur":2.2,"img":"/home/claude/gta/media/2026-12-08/grocery-interior-shelves.jpg","title":["nas mercearias"],"ty":330,"cy":700},
+ {"type":"card","dur":2.2,"img":"/home/claude/gta/media/2026-12-08/pharmacy-interior.jpg","title":["e nas farmácias."],"ty":330,"cy":700},
+ {"type":"card","dur":2.8,"img":"/home/claude/gta/media/2026-12-08/cafe-interior-bottles.jpg","title":["Mais de 500 portas.","Qual é o teu café?"],"ty":330,"cy":760,"size":68}]}
