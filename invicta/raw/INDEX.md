@@ -57,3 +57,5 @@
 - 2026-12-08 | post-evolution/carousel-01..08.jpg | foto | Carrossel "O mesmo sítio, 4 dias depois." com antes e depois e cinco versões | 99b9467
 - 2026-12-13 | people-walk-new-actor-before.mp4 | 6 | Peões a andar antes da troca de captura: o passo antigo cruza os pés à frente um do outro | 359b525
 - 2026-12-13 | people-walk-new-actor-after.mp4 | 6 | Peões a andar com a captura de outro ator: cada pé do seu lado e roupa nova de duas peças | 076c8a2
+- 2026-12-13 | wine-lodge-staff-invite.mp4 | 10 | Empregado de uma cave de Gaia vira-se e convida quem passa a entrar | c2f4fcc
+- 2026-12-13 | people-talking-with-hands.mp4 | 10 | Duas pessoas param no cais da Ribeira e conversam com as mãos | c2f4fcc
