@@ -62,3 +62,4 @@
 - 2026-12-13 | ceuta-street-middle-before.mp4 | 12 | Rua de Ceuta antes: a rua fora do meio, um passeio largo e o outro estreito | b70b77e
 - 2026-12-13 | ceuta-street-middle-after.mp4 | 12 | Rua de Ceuta com a faixa de rodagem levada para o meio entre as fachadas e passeios equilibrados | 73f1e2d
 - 2026-12-13 | ceuta-street-middle-before-after.mp4 | 12 | Antes e depois da Rua de Ceuta ao meio, com o mesmo percurso de câmara | 73f1e2d
+- 2026-12-13 | douro-changed-reel.mp4 | 20 | Reel montado (IN-026): o Douro antes e depois, rabelos nos pontões, gente no cais e a descida da prancha, sem som | 34d2df6
