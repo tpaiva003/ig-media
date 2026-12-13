@@ -19,3 +19,11 @@ Lista mantida para o resumo final dos testes de estilo. Cada linha: id, conta, e
 - IN-018, invicta.porto.game, aprovado a 2026-12-12, invicta/IN-018.mp4 (dia à noite)
 - IN-019, invicta.porto.game, aprovado a 2026-12-12, invicta/IN-019.mp4 (antes e depois das pessoas)
 - IN-020, invicta.porto.game, aprovado a 2026-12-12, invicta/IN-020.mp4 (cafés)
+
+## Vídeo real do jogo com texto (tools/vreel)
+- IN-023 descida da rampa até ao pontão (publicado à mão a 13/12, música em tendência)
+- IN-024 o Douro antes e depois (publicado a 13/12)
+- IN-025 um dia no cais da Ribeira (publicado à mão a 13/12, música em tendência)
+- IN-028 a parte menos realista do jogo: sem buracos nem obras (tom de humor, agendado 21/12)
+- IN-029 funicular dos Guindais ao pôr do sol (agendado 18/12, depende do PR #3)
+- Rejeitados: IN-026 (repetia IN-023 a IN-025), IN-027 (ruas medidas no LiDAR, técnico demais), IN-028 v1 (gente do Porto, pessoas gigantes)
