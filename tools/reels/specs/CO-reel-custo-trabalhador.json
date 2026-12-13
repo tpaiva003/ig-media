@@ -1,0 +1,196 @@
+{
+ "id": "CO-reel-custo-trabalhador",
+ "style": "kinetic",
+ "duration": 20,
+ "music": "calm",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "fraunces-latin-400-normal.woff2"
+   },
+   "ETI": {
+    "file": "fraunces-latin-400-italic.woff2",
+    "style": "italic"
+   },
+   "EB": {
+    "file": "inter-latin-400-normal.woff2"
+   }
+  },
+  "bg": "#f8f5ef",
+  "fg": "#16204a",
+  "accent": "#b08d57",
+  "accentBg": "#16204a",
+  "onAccent": "#f8f5ef",
+  "neg": "#b45309",
+  "muted": "#6b6f80",
+  "weight": 400,
+  "lsBig": "-4px",
+  "lsMid": "-2px",
+  "hlItalic": true
+ },
+ "note": "Exemplo ilustrativo.",
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 1.9,
+   "lines": [
+    {
+     "t": "Vai contratar\nalguém por\n*1 200 €?*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 1.9,
+   "t1": 3.4,
+   "lines": [
+    {
+     "t": "Quanto custa\nà empresa?",
+     "k": "mid"
+    }
+   ],
+   "bg": "accent"
+  },
+  {
+   "t0": 3.4,
+   "t1": 6.0,
+   "lines": [
+    {
+     "t": "Por ano, não são 12 salários.",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "12 salários",
+     "k": "tx"
+    },
+    {
+     "t": "+ subsídio de férias",
+     "k": "tx"
+    },
+    {
+     "t": "+ subsídio de Natal",
+     "k": "tx"
+    },
+    {
+     "t": "= *14 salários*",
+     "k": "tx"
+    }
+   ],
+   "anim": "list"
+  },
+  {
+   "t0": 6.0,
+   "t1": 7.8,
+   "lines": [
+    {
+     "t": "+ 23,75%",
+     "k": "big",
+     "c": "accent"
+    },
+    {
+     "t": "de Segurança Social da empresa\nsobre cada um",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 7.8,
+   "t1": 9.9,
+   "lines": [
+    {
+     "t": "0 €",
+     "k": "big",
+     "id": "cnt"
+    },
+    {
+     "t": "por ano",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "anim": "count",
+   "count": {
+    "id": "cnt",
+    "to": 20790,
+    "suffix": " €",
+    "dur": 1.2
+   }
+  },
+  {
+   "t0": 9.9,
+   "t1": 11.4,
+   "lines": [
+    {
+     "t": "1 733 €",
+     "k": "big",
+     "c": "accent"
+    },
+    {
+     "t": "por mês, para um salário de 1 200 €",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 11.4,
+   "t1": 14.2,
+   "lines": [
+    {
+     "t": "E ainda ficam de fora:",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "o seguro de acidentes de trabalho",
+     "k": "tx"
+    },
+    {
+     "t": "a medicina no trabalho",
+     "k": "tx"
+    },
+    {
+     "t": "a formação",
+     "k": "tx"
+    }
+   ],
+   "anim": "list"
+  },
+  {
+   "t0": 14.2,
+   "t1": 16.0,
+   "lines": [
+    {
+     "t": "A conta rápida:",
+     "k": "sm"
+    },
+    {
+     "t": "salário bruto\n× 17,3",
+     "k": "mid"
+    }
+   ],
+   "bg": "accent"
+  },
+  {
+   "t0": 16.0,
+   "t1": 20,
+   "lines": [
+    {
+     "t": "Cada número\nno seu *lugar.*",
+     "k": "mid"
+    },
+    {
+     "t": "contasorganizadas.com",
+     "k": "sm"
+    },
+    {
+     "t": "Tem dúvidas sobre o seu caso? Fale connosco.",
+     "k": "tx",
+     "c": "muted"
+    }
+   ]
+  }
+ ]
+}

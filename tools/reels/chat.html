@@ -108,7 +108,7 @@ const E=S.end, th=S.theme, end=document.getElementById('end');
 end.style.background=th.endBg;
 end.innerHTML=`${E.kicker?`<div class="k" style="color:${th.endAccent}">${esc(E.kicker)}</div>`:''}<div class="a" style="font-size:${th.endSize||116}px;color:${th.endFg};font-weight:${th.endWeight||700};letter-spacing:${th.endLs||'-3px'}">${hl(E.title)}</div><div class="u" style="color:${th.endFg}">${esc(E.url)}</div><div class="q" style="color:${th.endMuted}">${esc(E.q||'')}</div>`;
 document.querySelectorAll('.lp .hl').forEach(e=>e.style.color=(th.preview||{}).accent||th.endAccent);
-document.querySelectorAll('#end .hl').forEach(e=>{e.style.color=th.endAccent; if(th.endHlItalic){e.style.fontFamily='ETI';e.style.fontStyle='italic'}});
+document.querySelectorAll('#end .hl').forEach(e=>{e.style.color=th.endAccent; if(th.endHlCss) e.style.cssText+=th.endHlCss; if(th.endHlItalic){e.style.fontFamily='ETI';e.style.fontStyle='italic'}});
 document.getElementById('ex').textContent=S.note||'Exemplo ilustrativo.';
 const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
 window.setT=function(t){

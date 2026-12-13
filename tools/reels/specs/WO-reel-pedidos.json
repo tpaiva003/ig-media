@@ -1,0 +1,236 @@
+{
+ "id": "WO-reel-pedidos",
+ "style": "chat",
+ "duration": 29,
+ "music": "calm",
+ "me": "Tu",
+ "clock": "10:12",
+ "note": "Exemplo ilustrativo.",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "FrHero.ttf"
+   },
+   "ETI": {
+    "file": "FrItalic.ttf",
+    "style": "italic"
+   },
+   "EB": {
+    "file": "InterSemi.ttf"
+   },
+   "OV": {
+    "file": "space-grotesk-latin-700-normal.woff2"
+   }
+  },
+  "endBg": "#0d0c11",
+  "endFg": "#f3efe6",
+  "endAccent": "#c8a24b",
+  "endMuted": "#8b867b",
+  "endWeight": 400,
+  "endLs": "-1px",
+  "endHlItalic": true,
+  "preview": {
+   "bg": "#0d0c11",
+   "fg": "#f3efe6",
+   "muted": "#c0bbaf",
+   "accent": "#e8ce8a"
+  },
+  "endSize": 104
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "title": "Joana Faculdade",
+   "sub": "online",
+   "avatar": {
+    "face": "joana.jpg"
+   },
+   "typing": [
+    [
+     0.9,
+     1.6
+    ]
+   ],
+   "items": [
+    [
+     0.2,
+     "chip",
+     "HOJE"
+    ],
+    [
+     0.4,
+     "Joana",
+     "confirmadíssimo 🥂 posso levar o Tomás?",
+     "10:12"
+    ],
+    [
+     1.6,
+     "Joana",
+     "ah e sou vegetariana, não sei se já te tinha dito 🙈",
+     "10:12"
+    ],
+    [
+     2.9,
+     "Tu",
+     "claro que sim! anotado ❤️",
+     "10:15"
+    ]
+   ]
+  },
+  {
+   "t0": 4.2,
+   "title": "Tia Fernanda",
+   "sub": "online",
+   "avatar": {
+    "face": "tia.jpg"
+   },
+   "typing": [
+    [
+     4.3,
+     4.5
+    ]
+   ],
+   "items": [
+    [
+     4.5,
+     "Tia Fernanda",
+     "querida, o tio já não ouve muito bem. dá para ficarmos longe das colunas? 😊",
+     "11:02"
+    ],
+    [
+     6.0,
+     "Tu",
+     "claro tia, fica tratado ❤️",
+     "11:04"
+    ]
+   ]
+  },
+  {
+   "t0": 7.3,
+   "title": "Inês",
+   "sub": "online",
+   "avatar": {
+    "face": "ines.jpg"
+   },
+   "items": [
+    [
+     7.6,
+     "Inês",
+     "vamos com a bebé 👶 há sítio para o carrinho e para lhe dar de comer?",
+     "12:20"
+    ],
+    [
+     9.0,
+     "Tu",
+     "vamos arranjar 🙏",
+     "12:22"
+    ]
+   ]
+  },
+  {
+   "t0": 10.2,
+   "title": "Mark",
+   "sub": "online",
+   "avatar": {
+    "face": "mark.jpg"
+   },
+   "items": [
+    [
+     10.5,
+     "Mark",
+     "So excited! Will I understand the ceremony? My Portuguese is terrible 😅",
+     "15:47"
+    ],
+    [
+     12.0,
+     "Tu",
+     "don't worry, there will be live translation 😉",
+     "15:50"
+    ]
+   ]
+  },
+  {
+   "t0": 15.4,
+   "title": "Amor ❤️",
+   "sub": "online",
+   "avatar": {
+    "initials": "♥",
+    "color": "#c8a24b"
+   },
+   "typing": [
+    [
+     15.45,
+     15.7
+    ]
+   ],
+   "items": [
+    [
+     15.7,
+     "Amor",
+     "onde anotaste o pedido da tia? e quem era vegetariano?",
+     "21:30"
+    ],
+    [
+     17.0,
+     "Tu",
+     "estava numa nota… acho 😰",
+     "21:31"
+    ],
+    [
+     19.6,
+     "Tu",
+     {
+      "link": {
+       "brand": "Wedding*OS*",
+       "sub": "O nosso casamento",
+       "title": "Os nossos convidados",
+       "desc": "Cada convidado e o que precisa, num só sítio.",
+       "domain": "weddingos.pt"
+      },
+      "text": "pus tudo aqui: a Joana e o Tomás, os tios longe das colunas, o carrinho da Inês e a tradução para o Mark 🙏"
+     },
+     "21:40"
+    ],
+    [
+     22.4,
+     "Amor",
+     "assim ninguém fica esquecido ❤️",
+     "21:41"
+    ],
+    [
+     23.3,
+     "Amor",
+     "e nós dormimos descansados 😴",
+     "21:41"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "top": 1180,
+   "text": "cada convidado\ntem um pedido ❤️"
+  },
+  {
+   "t0": 13.2,
+   "t1": 15.0,
+   "top": 780,
+   "text": "120 convidados.\n120 pedidos diferentes."
+  },
+  {
+   "t0": 17.7,
+   "t1": 19.3,
+   "top": 780,
+   "text": "a 3 semanas do casamento… 😰"
+  }
+ ],
+ "end": {
+  "t0": 24.6,
+  "kicker": "WeddingOS",
+  "title": "Cada convidado\n*bem recebido.*",
+  "url": "weddingos.pt",
+  "q": "Qual foi o pedido mais inesperado de um convidado vosso?"
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "id": "SS-reel-casas",
+ "style": "chat",
+ "duration": 24,
+ "music": "calm",
+ "me": "Tu",
+ "clock": "22:14",
+ "note": "Exemplo ilustrativo.",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "poppins-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "dm-sans-latin-400-normal.woff2"
+   },
+   "OV": {
+    "file": "poppins-latin-700-normal.woff2"
+   }
+  },
+  "endBg": "#0C0614",
+  "endFg": "#F0EEF5",
+  "endAccent": "#FF6B35",
+  "endMuted": "#8B82A0",
+  "endHlCss": "background:linear-gradient(135deg,#FF6B35,#FF3366);-webkit-background-clip:text;background-clip:text;color:transparent",
+  "preview": {
+   "bg": "#0C0614",
+   "fg": "#F0EEF5",
+   "muted": "#8B82A0",
+   "accent": "#FF6B35"
+  }
+ },
+ "people": {
+  "Sara": {
+   "color": "#C2185B",
+   "face": "sara.jpg"
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "title": "Sara",
+   "sub": "online",
+   "avatar": {
+    "face": "sara.jpg"
+   },
+   "typing": [
+    [
+     0.9,
+     1.6
+    ],
+    [
+     3.2,
+     3.9
+    ]
+   ],
+   "items": [
+    [
+     0.2,
+     "chip",
+     "DOMINGO"
+    ],
+    [
+     0.4,
+     "Sara",
+     "viste este? T2 em Campanhã, 195 mil",
+     "22:14"
+    ],
+    [
+     1.6,
+     "Sara",
+     "dá 2 600 €/m², parece barato",
+     "22:14"
+    ],
+    [
+     2.7,
+     "Tu",
+     "barato comparado com quê? 😅",
+     "22:16"
+    ],
+    [
+     3.9,
+     "Sara",
+     "e depois ainda há impostos, escritura…",
+     "22:17"
+    ],
+    [
+     5.1,
+     "Tu",
+     "vou fazer as contas na folha. outra vez 😮‍💨",
+     "22:18"
+    ]
+   ]
+  },
+  {
+   "t0": 8.2,
+   "title": "Alertas de casas 🏠",
+   "sub": "automação",
+   "avatar": {
+    "svg": "<svg viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect width=\"100\" height=\"100\" fill=\"#FF6B35\"/><path d=\"M22 52 L50 28 L78 52 V76 H22z\" fill=\"#fff\"/><rect x=\"44\" y=\"58\" width=\"12\" height=\"18\" fill=\"#FF6B35\"/></svg>"
+   },
+   "items": [
+    [
+     8.5,
+     "chip",
+     "SEGUNDA-FEIRA"
+    ],
+    [
+     8.8,
+     "Alertas",
+     {
+      "text": "Novo anúncio: T2 em Campanhã",
+      "rows": [
+       "💶 195 000 € · 2 600 €/m²",
+       "📍 média da zona: 2 950 €/m²",
+       "✅ 12% abaixo da zona",
+       "🧾 além do preço: ~7 000 €",
+       "= ~202 000 € no total"
+      ],
+      "rowsAt": 0.8,
+      "rowStep": 0.55
+     },
+     "08:02"
+    ]
+   ]
+  },
+  {
+   "t0": 13.4,
+   "title": "Sara",
+   "sub": "online",
+   "avatar": {
+    "face": "sara.jpg"
+   },
+   "typing": [
+    [
+     14.9,
+     15.6
+    ]
+   ],
+   "items": [
+    [
+     13.45,
+     "Tu",
+     "vou fazer as contas na folha. outra vez 😮‍💨",
+     "22:18"
+    ],
+    [
+     13.8,
+     "Tu",
+     "esquece a folha: já chegou com as contas feitas 😎 12% abaixo da zona, ~202 mil com tudo",
+     "08:05"
+    ],
+    [
+     15.6,
+     "Sara",
+     "a sério?? marca a visita 🙌",
+     "08:06"
+    ],
+    [
+     16.6,
+     "Sara",
+     "e o domingo à noite volta a ser nosso",
+     "08:06"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "top": 1180,
+   "text": "procurar casa\nao domingo à noite"
+  },
+  {
+   "t0": 6.2,
+   "t1": 8.0,
+   "top": 780,
+   "text": "e se as contas\nchegassem feitas?"
+  }
+ ],
+ "end": {
+  "t0": 18.4,
+  "kicker": "Sem Suor",
+  "title": "Isto faz-se\n*sozinho.*",
+  "url": "semsuor.ai",
+  "q": "Que conta fazes à mão todas as semanas?"
+ }
+}

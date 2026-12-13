@@ -13,7 +13,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
 <script>
 const S=window.SPEC, th=S.theme;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\n/g,'<br>');
-const hl=(s,c)=>esc(s).replace(/\*(.+?)\*/g,`<span style="color:${c}${th.hlItalic?';font-family:ETI;font-style:italic':''}">$1</span>`);
+const hl=(s,c)=>esc(s).replace(/\*(.+?)\*/g,th.hlPill?`<span style="background:${th.accent};color:${th.onAccent};border-radius:22px;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone">$1</span>`:`<span style="color:${c}${th.hlItalic?';font-family:ETI;font-style:italic':''}">$1</span>`);
 const B=document.getElementById('beats');
 const ink=b=>b.bg==='accent'?th.onAccent:th.fg, acc=b=>b.bg==='accent'?th.onAccent:th.accent;
 S.beats.forEach((b,i)=>{const d=document.createElement('div'); d.className='beat'; d.id='b'+i;
@@ -27,7 +27,7 @@ const fmt=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
 window.setT=function(t){
   let bg=th.bg;
   S.beats.forEach((b,i)=>{const e=document.getElementById('b'+i); const on=t>=b.t0&&t<b.t1; e.style.display=on?'flex':'none'; if(!on) return;
-    const u=t-b.t0; if(b.bg==='accent') bg=th.accent;
+    const u=t-b.t0; if(b.bg==='accent') bg=th.accentBg||th.accent;
     const an=b.anim||'pop';
     if(an==='pop'||an==='count'){const a=ease(u/0.18); e.style.transform=`scale(${1.18-0.18*a})`; e.style.transformOrigin='0 45%'; e.style.opacity=a;}
     if(an==='shake'){const k=Math.max(0,1-u/0.5); e.style.transform=`translate(${Math.sin(u*70)*18*k}px,${Math.cos(u*55)*10*k}px) rotate(${Math.sin(u*40)*2*k}deg)`; e.style.opacity=1;}
