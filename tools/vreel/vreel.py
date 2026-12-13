@@ -8,7 +8,7 @@ FB='/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 MUSIC='/home/claude/ig-media/tools/reels/music2.py'
 W,H,FGH=1080,1920,1000
 def overlay(seg, path, end=False):
-    im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im); y=230
+    im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im); y=seg.get('ty',230)
     if end:
         im=Image.new('RGBA',(W,H),(12,12,14,235)); d=ImageDraw.Draw(im); y=760
     if seg.get('kicker'):
@@ -22,7 +22,7 @@ def overlay(seg, path, end=False):
     d.text((92,1790),'@invicta.porto.game',font=ImageFont.truetype(FB,32),fill=(255,255,255,220),stroke_width=2,stroke_fill=(0,0,0,140))
     im.save(path)
 def probe(src):
-    w,h=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',src]).decode().strip().split(',')
+    w,h=subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',src]).decode().strip().strip(',').split(',')[:2]
     return int(w),int(h)
 def main():
     spec=json.load(open(sys.argv[1])); out=sys.argv[2]; work=pathlib.Path(tempfile.mkdtemp()); parts=[]
@@ -33,11 +33,15 @@ def main():
             src=segs[i-1]; st=src['start']+src['dur']; s2=dict(src,start=st-0.05)
             s2.update(dur=s['dur']); s=dict(s2,_end=True)
         w,h=probe(s['src']); xo=s.get('x_off',0)
-        if h>w:
+        if h>w and abs(w/h-W/H)<0.02:
             fc=f"[0:v]fps=30,scale={W}:{H},setsar=1[v0]"
+        elif h>w:
+            fh=min(int(h*W/w)//2*2,1300); y0=max((H-fh)//2,430) if fh<=1260 else (H-fh)//2
+            fc=(f"[0:v]fps=30,split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=28:4,eq=brightness=-0.12[bg];"
+                f"[b]scale={W}:-2,crop={W}:{fh}[fg];[bg][fg]overlay=0:{y0},setsar=1[v0]")
         else:
             fc=(f"[0:v]fps=30,split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=28:4,eq=brightness=-0.12[bg];"
-                f"[b]scale=-2:{FGH},crop={W}:{FGH}:(iw-{W})/2+{xo}:0[fg];[bg][fg]overlay=0:{(H-FGH)//2},setsar=1[v0]")
+                f"[b]scale=-2:{int(FGH*s.get('zoom',1))//2*2},crop={W}:{FGH}:(iw-{W})/2+{xo}:(ih-{FGH})/2[fg];[bg][fg]overlay=0:{(H-FGH)//2},setsar=1[v0]")
         fc+=";[v0][1:v]overlay=0:0,format=yuv420p"
         if s.get('_end'): fc=fc.replace("[v0][1:v]","[v0]boxblur=20:3[vb];[vb][1:v]")
         subprocess.run(['ffmpeg','-y','-loglevel','error','-ss',str(s['start']),'-t',str(s['dur']),'-i',s['src'],'-loop','1','-i',str(png),

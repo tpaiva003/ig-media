@@ -1,0 +1,37 @@
+[
+ {
+  "id": "IN-027",
+  "mp4": "invicta/IN-027.mp4",
+  "brand": "invicta",
+  "texts": [
+   "Rua do Almada:",
+   "3,5 m de faixa.",
+   "MEDIDO, NÃO ADIVINHADO",
+   "Rua de Ceuta: estava",
+   "3 m fora do meio.",
+   "MEDIDO, NÃO ADIVINHADO",
+   "54 ruas medidas",
+   "no LiDAR, lancil a lancil.",
+   "Que rua do Porto",
+   "ainda está mal?"
+  ],
+  "caption": "Ruas medidas, não adivinhadas. 📏\n\nNos mapas abertos, quase todas as ruas do centro do Porto tinham 4 m de faixa, postos em massa. Agora o jogo mede cada uma no LiDAR da DGT: procura o degrau do lancil de 2 em 2 metros. A Rua do Almada ficou com 3,5 m, a de 31 de Janeiro com 4,5 m e a dos Clérigos com 11 m. E a Rua de Ceuta, que tinha o eixo 3 m fora do sítio, voltou para o meio entre as fachadas.\n\nQue rua do Porto achas que ainda está mal? 👇\n\nEN: Street widths are now measured kerb to kerb on LiDAR, and streets sit in the true middle between their facades.\n\nMúsica original. Dados: © contribuidores do OpenStreetMap (ODbL), Overture Maps. LiDAR © Direção-Geral do Território (CC BY 4.0).\n\n#buildinpublic #gamedev #porto #opendata #invicta"
+ },
+ {
+  "id": "IN-028",
+  "mp4": "invicta/IN-028.mp4",
+  "brand": "invicta",
+  "texts": [
+   "Aqui fala-se",
+   "com as mãos.",
+   "GENTE DO PORTO",
+   "Anda-se aos pares,",
+   "ao mesmo passo.",
+   "E nas caves de Gaia",
+   "convidam-te a entrar.",
+   "Que portuense",
+   "falta no jogo?"
+  ],
+  "caption": "Gente do Porto, como ela é. 🗣️\n\nDuas pessoas param no cais da Ribeira e conversam com as mãos. Outras duas andam lado a lado, ao mesmo passo. E à porta de uma cave de Gaia, um empregado vira-se e convida quem passa a entrar.\n\nQue tipo de portuense ainda falta no jogo? 👇\n\nEN: Porto people as they are: talking with their hands, walking in step, and a wine lodge worker inviting you in.\n\nMúsica original. Dados: © contribuidores do OpenStreetMap (ODbL), Overture Maps.\n\n#buildinpublic #gamedev #porto #openworld #invicta"
+ }
+]
