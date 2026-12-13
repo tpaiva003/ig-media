@@ -1,0 +1,69 @@
+[
+ {
+  "id": "IN-023",
+  "mp4": "/home/claude/var/IN-023.mp4",
+  "brand": "invicta",
+  "texts": [
+   "Desce comigo",
+   "até ao Douro.",
+   "NO CAIS DA RIBEIRA",
+   "Do empedrado do cais,",
+   "pela rampa, até ao pontão.",
+   "Qual é o teu sítio",
+   "junto ao rio?"
+  ],
+  "caption": "Desce comigo do empedrado do cais da Ribeira, pela rampa, até ao pontão. Tudo a pé, no jogo do Porto que estou a construir.\n\nQual é o teu sítio junto ao rio?\n\nEN: Walking down from the Ribeira cobbles to a river pontoon, in the open-world Porto game I'm building.\n\nDados: © contribuidores do OpenStreetMap (ODbL), Overture Maps.\n\n#buildinpublic #gamedev #porto #openworld #invicta"
+ },
+ {
+  "id": "IN-024",
+  "mp4": "/home/claude/var/IN-024.mp4",
+  "brand": "invicta",
+  "texts": [
+   "O Douro",
+   "no jogo.",
+   "ANTES E DEPOIS",
+   "ANTES",
+   "Com reflexos, ondas",
+   "e o rasto dos barcos.",
+   "ANTES E DEPOIS",
+   "DEPOIS",
+   "Que barco queres",
+   "ver a seguir no rio?"
+  ],
+  "caption": "O Douro, antes e depois. Agora com reflexos, ondulação e o rasto dos barcos.\n\nQue barco queres ver a seguir no rio?\n\nEN: The Douro, before and after: reflections, ripples and boat wakes.\n\nMúsica original. Dados: © contribuidores do OpenStreetMap (ODbL), Overture Maps.\n\n#buildinpublic #gamedev #porto #openworld #invicta"
+ },
+ {
+  "id": "IN-025",
+  "mp4": "/home/claude/var/IN-025.mp4",
+  "brand": "invicta",
+  "texts": [
+   "O cais",
+   "com gente.",
+   "UM DIA NA RIBEIRA",
+   "Tripulações",
+   "nos pontões.",
+   "O táxi fluvial",
+   "a passar.",
+   "E a Ponte Luiz I",
+   "ao fundo.",
+   "O que falta",
+   "no cais?"
+  ],
+  "caption": "Um dia no cais da Ribeira: gente a passear, tripulações nos pontões, o táxi fluvial a passar e a Ponte Luiz I ao fundo.\n\nO que falta no cais?\n\nEN: A day on the Ribeira quay: people strolling, crews on the pontoons, the river taxi passing and the Luiz I bridge behind.\n\nMúsica original. Dados: © contribuidores do OpenStreetMap (ODbL), Overture Maps.\n\n#buildinpublic #gamedev #porto #openworld #invicta"
+ },
+ {
+  "id": "IN-023-sm",
+  "mp4": "/home/claude/var/IN-023-sem-musica.mp4",
+  "brand": "invicta",
+  "texts": [
+   "Desce comigo",
+   "até ao Douro.",
+   "NO CAIS DA RIBEIRA",
+   "Do empedrado do cais,",
+   "pela rampa, até ao pontão.",
+   "Qual é o teu sítio",
+   "junto ao rio?"
+  ],
+  "caption": "Desce comigo do empedrado do cais da Ribeira, pela rampa, até ao pontão. Tudo a pé, no jogo do Porto que estou a construir.\n\nQual é o teu sítio junto ao rio?\n\nEN: Walking down from the Ribeira cobbles to a river pontoon, in the open-world Porto game I'm building.\n\nDados: © contribuidores do OpenStreetMap (ODbL), Overture Maps.\n\n#buildinpublic #gamedev #porto #openworld #invicta"
+ }
+]
