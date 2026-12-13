@@ -18,3 +18,5 @@
 - 2026-12-08 | walk-ribeira.mp4 | 14.0 | Passeio a pé pela Ribeira, vista pelos próprios olhos (gravado na nuvem, dados do mundo provisórios). | df7186a
 - 2026-12-08 | river-douro.mp4 | 14.0 | Voo baixo sobre o Douro até à Ponte Luiz I, de manhã (gravado na nuvem, dados do mundo provisórios). | 7e630e8
 - 2026-12-09 | city-alive.mp4 | 13.0 | Cidade viva: cais com gente, elétrico e metro na ponte (gravado na nuvem, dados do mundo provisórios). | b2d306e
+- 2026-12-08 | old-man-quay-hands-behind-back.mp4 | 6.6 | Um senhor de idade a passear no cais da Ribeira com as mãos atrás das costas | f76f13b
+- 2026-12-08 | ribeira-pair-walking-together.mp4 | 7.7 | Duas pessoas a caminhar lado a lado na Ribeira, ao mesmo passo | e06ebec
