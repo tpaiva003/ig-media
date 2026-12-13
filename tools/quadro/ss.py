@@ -5,7 +5,7 @@ s.scene(hold=0.8,speed=2.4).T(90,250,"9h00.",100).T(90,370,"O Rui abre o email."
 s.rect(330,700,420,280,"#EEF2F7").L([(290,1000),(790,1000)],None,INK,5).person(540,560,0.9,'c','flat','#3FA7E0')
 s.T(540,1200,"63 por ler.",96,PK,"middle")
 s.scene(hold=1.0,speed=2.8).T(90,240,"A maioria é isto:",80)
-for k,t in enumerate(["Encomenda enviada","Candidatura recebida","A sua fatura está disponível","Novidades da semana"]):
+for k,t in enumerate(["Encomenda enviada","Candidatura recebida","A sua fatura está disponível","Pagamento recebido"]):
     y=380+k*190; s.envelope(90,y,130,86).T(260,y+68,t,56)
 s.T(90,1220,"…e mais 48 iguais.",70,GREY)
 s.T(90,1360,"Só 11 precisam de resposta.",70,OR)
@@ -13,7 +13,7 @@ s.scene(hold=0.9,speed=2.8).T(90,300,"E se as confirmações",80).T(90,410,"se a
 s.envelope(110,700,180,118).arrow(320,760,450,760,OR).rect(470,700,200,120,"#FFE3D6").T(570,780,"etiqueta",44,INK,"middle")
 s.arrow(690,760,820,760,OR).rect(840,690,150,140,"#EEF2F7").L([(840,730),(990,730)]).T(915,880,"arquivo",44,INK,"middle")
 s.T(90,1080,"Uma regra. Corre sozinha.",70)
-s.scene(hold=1.0,speed=2.8).T(90,250,"9h00, no dia seguinte.",80)
+s.scene(hold=1.0,speed=2.8).T(90,250,"Com a regra ligada,",80).T(90,360,"às 9h00:",80)
 s.rect(330,700,420,280,"#EEF2F7").L([(290,1000),(790,1000)],None,INK,5).person(540,560,0.9,'c','happy','#3FA7E0','up')
 s.T(540,1200,"11 por ler.",96,OR,"middle").T(540,1320,"Todos precisam dele.",64,GREY,"middle")
 s.scene(hold=1.8,speed=3.4).T(90,320,"Isto faz-se",100).T(90,440,"sozinho.",100,PK)

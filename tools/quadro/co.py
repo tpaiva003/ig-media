@@ -15,7 +15,7 @@ s.rect(70,760,940,240,None,BRASS,6).T(540,1390,"A Sofia aposta nesta.",60,BRASS,
 # 4
 s.scene(hold=1.4,speed=3.3).T(90,230,"Cada hora do salão",76).T(90,330,"custa 20 €.",76,BRASS)
 s.T(90,480,"preço − materiais − horas",50,"#6B6F80")
-rows=[("Corte","25 − 0 − 10","15 €",GRN),("Coloração","60 − 18 − 40","2 €",NEG),("Tratamento","40 − 22 − 20","−2 €",NEG)]
+rows=[("Corte","25 − 1 − 10","14 €",GRN),("Coloração","60 − 18 − 40","2 €",NEG),("Tratamento","40 − 22 − 20","−2 €",NEG)]
 for k,(n,c,v,col) in enumerate(rows):
     y=650+k*230; s.T(90,y,n,64).T(90,y+80,c,54,"#6B6F80").T(990,y+40,v,84,col,"end")
 # 5
