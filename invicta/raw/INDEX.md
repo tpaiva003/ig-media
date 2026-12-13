@@ -26,3 +26,32 @@
 - 2026-12-12 | entreparedes-paving-before.mp4 | 12 | Rua de Entreparedes antes: lancil ondulado e passeios de granito cinzento | 2f387d0
 - 2026-12-12 | entreparedes-paving-after.mp4 | 12 | Rua de Entreparedes com passeios direitos dos dois lados e a fila de S pretos na calçada | b70b77e
 - 2026-12-12 | entreparedes-paving-before-after.mp4 | 12 | Antes e depois dos passeios da Rua de Entreparedes, com o mesmo percurso de câmara | b70b77e
+- 2026-12-08 | versions/version-01-phase1-viewer-dusk-timelapse.mp4 | 11 | Versão 1 do jogo (2026-12-04, Fase 1: o Porto em 3D a partir de dados abertos): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 3bd7208
+- 2026-12-08 | versions/version-01-phase1-viewer-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 1 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 3bd7208
+- 2026-12-08 | versions/version-02-phase2-playable-dusk-timelapse.mp4 | 11 | Versão 2 do jogo (2026-12-04, Fase 2: a pé e de carro): time-lapse do fim da tarde à noite, câmara parada sobre o rio | cf2c0c7
+- 2026-12-08 | versions/version-02-phase2-playable-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 2 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | cf2c0c7
+- 2026-12-08 | versions/version-03-quality-pass-dusk-timelapse.mp4 | 11 | Versão 3 do jogo (2026-12-04, Fachadas, telhados e noite): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 536439d
+- 2026-12-08 | versions/version-03-quality-pass-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 3 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 536439d
+- 2026-12-08 | versions/version-04-traffic-dusk-timelapse.mp4 | 11 | Versão 4 do jogo (2026-12-04, Trânsito e semáforos): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 6223a2b
+- 2026-12-08 | versions/version-04-traffic-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 4 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 6223a2b
+- 2026-12-08 | versions/version-05-people-dusk-timelapse.mp4 | 11 | Versão 5 do jogo (2026-12-04, Peões nos passeios): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 4dac2e5
+- 2026-12-08 | versions/version-05-people-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 5 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 4dac2e5
+- 2026-12-08 | versions/version-06-trams-metro-dusk-timelapse.mp4 | 11 | Versão 6 do jogo (2026-12-04, Elétricos, metro e a Ponte Luiz I): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 2ecbda5
+- 2026-12-08 | versions/version-06-trams-metro-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 6 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 2ecbda5
+- 2026-12-08 | versions/version-07-police-fire-dusk-timelapse.mp4 | 11 | Versão 7 do jogo (2026-12-05, Polícia, perseguições e fogo): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 24d4f13
+- 2026-12-08 | versions/version-07-police-fire-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 7 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 24d4f13
+- 2026-12-08 | versions/version-08-story-dusk-timelapse.mp4 | 11 | Versão 8 do jogo (2026-12-05, História com 40 missões): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 6971886
+- 2026-12-08 | versions/version-08-story-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 8 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 6971886
+- 2026-12-08 | versions/version-09-river-walls-dusk-timelapse.mp4 | 11 | Versão 9 do jogo (2026-12-05, Muralhas, rabelos e névoa do rio): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 468a6c1
+- 2026-12-08 | versions/version-09-river-walls-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 9 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 468a6c1
+- 2026-12-08 | versions/version-10-lidar-ortho-dusk-timelapse.mp4 | 11 | Versão 10 do jogo (2026-12-06, Terreno LiDAR de 50 cm e ortofoto de 2025): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 46abf2a
+- 2026-12-08 | versions/version-10-lidar-ortho-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 10 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 46abf2a
+- 2026-12-08 | versions/version-11-lidar-heights-dusk-timelapse.mp4 | 11 | Versão 11 do jogo (2026-12-06, Alturas reais dos edifícios): time-lapse do fim da tarde à noite, câmara parada sobre o rio | 51cbe48
+- 2026-12-08 | versions/version-11-lidar-heights-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 11 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | 51cbe48
+- 2026-12-08 | versions/version-12-latest-dusk-timelapse.mp4 | 11 | Versão 12 do jogo (2026-12-07, Primeira pessoa, passos e burburinho): time-lapse do fim da tarde à noite, câmara parada sobre o rio | a9159af
+- 2026-12-08 | versions/version-12-latest-viewpoint-1..6.jpg + start-screen.jpg | foto | Versão 12 do jogo: seis vistas fixas em 4:5 (rio e ponte, tabuleiro, Gaia, encosta, cais, cidade de cima) e o ecrã inicial | a9159af
+- 2026-12-08 | evolution/dusk-timelapse-12-versions-grid.mp4 | 10 | Os 12 time-lapses lado a lado numa grelha, da versão 1 à 12 | 99b9467
+- 2026-12-08 | evolution/dusk-timelapse-versions-01-06-12.mp4 | 11 | Time-lapses das versões 1, 6 e 12 lado a lado | f937a90
+- 2026-12-08 | evolution/river-bridge-12-versions-grid.jpg + city-aerial-12-versions-grid.jpg + versões 01-06-12 | foto | Grelhas com a mesma vista nas 12 versões (e nas versões 1, 6 e 12) | 99b9467
+- 2026-12-08 | post-evolution/reel-12-versions.mp4 | 22 | Reel vertical: a vista do rio a passar pelas 12 versões, com data e nome, e o time-lapse da versão atual | 99b9467
+- 2026-12-08 | post-evolution/carousel-01..08.jpg | foto | Carrossel "O mesmo sítio, 4 dias depois." com antes e depois e cinco versões | 99b9467
