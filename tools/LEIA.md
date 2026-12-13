@@ -1,3 +1,20 @@
+# Motores de reels (todas as contas)
+
+Estilos validados pelo Tiago (lista de aprovados em `aprovados.md`). Varia o estilo: nunca dois reels seguidos do mesmo estilo na mesma conta, e nenhum reel repete o assunto de um post da mesma conta.
+
+| Estilo | Pasta | Como |
+|---|---|---|
+| Conversa de grupo (tipo chat) | `tools/reels` | `chat.html` com spec em `specs/` (ex.: RA-007, NV-reel-versoes, WO-reel-pedidos); ver `tools/reels/LEIA.md` |
+| Tipografia rápida | `tools/reels` | `kinetic.html` (ex.: RA-008) |
+| Quadro branco desenhado à mão | `tools/quadro` | `wbkit.py`, exemplos `co.py`, `fw.py`, `ss.py`, `ra_ferias.py`; ver `tools/quadro/LEIA.md` |
+| Vídeo real com texto (jogo, gravações de ecrã) | `tools/vreel` | `python3 vreel.py spec.json saida.mp4`; exemplos `in023.json` a `in025.json` |
+| Montagem de fotos (antes e depois, dia e noite) | `tools` | `render.py spec.json` (secção abaixo) |
+
+- Música original diferente em cada reel: `tools/reels/music2.py <duração> <saída.wav> <id> <calm|warm|upbeat|drive>`. Reels publicados à mão pelo Tiago (música em tendência na app) vão também numa versão `<id>-sem-musica.mp4` (`ffmpeg -an -c:v copy`).
+- QA obrigatório antes de publicar: `python3 tools/qa_reels.py lista.json` (lista: id, mp4, brand, texts, caption, math). Só avança o que der OK.
+- Vídeos do jogo em bruto: `invicta/raw/AAAA-MM-DD/`, índice em `invicta/raw/INDEX.md`.
+- Pastas de saída: semsuor, fwc, contasorg, rachar, onervo, weddingos, invicta. Link: https://cdn.jsdelivr.net/gh/tpaiva003/ig-media@<commit curto>/<pasta>/<id>.mp4
+
 # Reels automáticos da Invicta
 
 - `render.py spec.json` gera `<out>.mp4` (1080x1920, 30 fps, H.264, AAC) a partir de fotos, com música original
