@@ -67,3 +67,4 @@
 - 2026-12-13 | almada-carriageway-width-before.mp4 | 12 | Rua do Almada antes: faixa de rodagem com a largura típica, quase até às fachadas | 73f1e2d
 - 2026-12-13 | almada-carriageway-width-after.mp4 | 12 | Rua do Almada com a largura da faixa medida no LiDAR (3,5 m) e passeio dos dois lados | 24f6b9b
 - 2026-12-13 | almada-carriageway-width-before-after.mp4 | 12 | Antes e depois da largura medida da Rua do Almada, com o mesmo percurso de câmara | 24f6b9b
+- 2026-12-13 | funicular-station-passengers.mp4 | 12 | Passageiros saem do funicular e descem a escada da estação de baixo até à rua | 8eb569e
