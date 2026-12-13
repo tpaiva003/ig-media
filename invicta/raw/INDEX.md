@@ -55,3 +55,5 @@
 - 2026-12-08 | evolution/river-bridge-12-versions-grid.jpg + city-aerial-12-versions-grid.jpg + versões 01-06-12 | foto | Grelhas com a mesma vista nas 12 versões (e nas versões 1, 6 e 12) | 99b9467
 - 2026-12-08 | post-evolution/reel-12-versions.mp4 | 22 | Reel vertical: a vista do rio a passar pelas 12 versões, com data e nome, e o time-lapse da versão atual | 99b9467
 - 2026-12-08 | post-evolution/carousel-01..08.jpg | foto | Carrossel "O mesmo sítio, 4 dias depois." com antes e depois e cinco versões | 99b9467
+- 2026-12-13 | people-walk-new-actor-before.mp4 | 6 | Peões a andar antes da troca de captura: o passo antigo cruza os pés à frente um do outro | 359b525
+- 2026-12-13 | people-walk-new-actor-after.mp4 | 6 | Peões a andar com a captura de outro ator: cada pé do seu lado e roupa nova de duas peças | 076c8a2
