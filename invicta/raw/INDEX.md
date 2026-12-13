@@ -20,3 +20,9 @@
 - 2026-12-09 | city-alive.mp4 | 13.0 | Cidade viva: cais com gente, elétrico e metro na ponte (gravado na nuvem, dados do mundo provisórios). | b2d306e
 - 2026-12-08 | old-man-quay-hands-behind-back.mp4 | 6.6 | Um senhor de idade a passear no cais da Ribeira com as mãos atrás das costas | f76f13b
 - 2026-12-08 | ribeira-pair-walking-together.mp4 | 7.7 | Duas pessoas a caminhar lado a lado na Ribeira, ao mesmo passo | e06ebec
+- 2026-12-12 | santa-catarina-paving-before.mp4 | 12 | Rua de Santa Catarina antes: faixa fora do centro, passeios estreitos e desenho que não é o da rua | 2f387d0
+- 2026-12-12 | santa-catarina-paving-after.mp4 | 12 | Rua de Santa Catarina com as medidas reais e a calçada de volutas e folhas como na rua | b70b77e
+- 2026-12-12 | santa-catarina-paving-before-after.mp4 | 12 | Antes e depois da calçada da Rua de Santa Catarina, com o mesmo percurso de câmara | b70b77e
+- 2026-12-12 | entreparedes-paving-before.mp4 | 12 | Rua de Entreparedes antes: lancil ondulado e passeios de granito cinzento | 2f387d0
+- 2026-12-12 | entreparedes-paving-after.mp4 | 12 | Rua de Entreparedes com passeios direitos dos dois lados e a fila de S pretos na calçada | b70b77e
+- 2026-12-12 | entreparedes-paving-before-after.mp4 | 12 | Antes e depois dos passeios da Rua de Entreparedes, com o mesmo percurso de câmara | b70b77e
