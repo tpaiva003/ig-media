@@ -1,0 +1,248 @@
+{
+ "id": "RA-008",
+ "style": "kinetic",
+ "duration": 22,
+ "music": "drive",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "space-grotesk-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "inter-latin-400-normal.woff2"
+   }
+  },
+  "bg": "#08080A",
+  "fg": "#F3F2EE",
+  "accent": "#62D196",
+  "onAccent": "#08080A",
+  "neg": "#F0746F",
+  "muted": "#A3A29C"
+ },
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 0.85,
+   "lines": [
+    {
+     "t": "6 amigos.",
+     "k": "big"
+    }
+   ]
+  },
+  {
+   "t0": 0.85,
+   "t1": 1.7,
+   "lines": [
+    {
+     "t": "1 casa.",
+     "k": "big"
+    }
+   ]
+  },
+  {
+   "t0": 1.7,
+   "t1": 2.55,
+   "lines": [
+    {
+     "t": "7 dias.",
+     "k": "big"
+    }
+   ]
+  },
+  {
+   "t0": 2.55,
+   "t1": 4.2,
+   "lines": [
+    {
+     "t": "0 €",
+     "k": "big",
+     "c": "accent",
+     "id": "cnt"
+    },
+    {
+     "t": "em despesas",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "anim": "count",
+   "count": {
+    "id": "cnt",
+    "to": 1500,
+    "suffix": " €"
+   }
+  },
+  {
+   "t0": 4.2,
+   "t1": 5.6,
+   "lines": [
+    {
+     "t": "Quem\npagou\no quê?",
+     "k": "big"
+    }
+   ],
+   "bg": "accent"
+  },
+  {
+   "t0": 5.6,
+   "t1": 8.9,
+   "lines": [],
+   "anim": "list",
+   "rows": [
+    [
+     "Marta",
+     "900 €"
+    ],
+    [
+     "Rita",
+     "240 €"
+    ],
+    [
+     "Pedro",
+     "180 €"
+    ],
+    [
+     "João",
+     "120 €"
+    ],
+    [
+     "Luís",
+     "60 €"
+    ],
+    [
+     "Ana",
+     "0 €",
+     1
+    ]
+   ]
+  },
+  {
+   "t0": 8.9,
+   "t1": 9.75,
+   "lines": [
+    {
+     "t": "Eu devo-te?",
+     "k": "mid"
+    }
+   ],
+   "anim": "shake"
+  },
+  {
+   "t0": 9.75,
+   "t1": 10.6,
+   "lines": [
+    {
+     "t": "Tu deves-me?",
+     "k": "mid"
+    }
+   ],
+   "anim": "shake"
+  },
+  {
+   "t0": 10.6,
+   "t1": 11.7,
+   "lines": [
+    {
+     "t": "E os cafés\nque eu paguei?",
+     "k": "mid",
+     "c": "neg"
+    }
+   ],
+   "anim": "shake"
+  },
+  {
+   "t0": 11.7,
+   "t1": 12.6,
+   "lines": [
+    {
+     "t": "Calma.",
+     "k": "big"
+    }
+   ],
+   "bg": "accent"
+  },
+  {
+   "t0": 12.6,
+   "t1": 14.2,
+   "lines": [
+    {
+     "t": "No Rachar:",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "Cada um:",
+     "k": "mid"
+    },
+    {
+     "t": "250 €",
+     "k": "big",
+     "c": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 17.0,
+   "lines": [],
+   "anim": "list",
+   "rows": [
+    [
+     "Ana → Marta",
+     "250 €"
+    ],
+    [
+     "Luís → Marta",
+     "190 €"
+    ],
+    [
+     "João → Marta",
+     "130 €"
+    ],
+    [
+     "Pedro → Marta",
+     "70 €"
+    ],
+    [
+     "Rita → Marta",
+     "10 €"
+    ]
+   ]
+  },
+  {
+   "t0": 17.0,
+   "t1": 18.4,
+   "lines": [
+    {
+     "t": "5 transferências.",
+     "k": "mid"
+    },
+    {
+     "t": "Feito.",
+     "k": "mid",
+     "c": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 18.4,
+   "t1": 22,
+   "lines": [
+    {
+     "t": "Divide sem *discutir.*",
+     "k": "big"
+    },
+    {
+     "t": "rachar.pt",
+     "k": "sm"
+    },
+    {
+     "t": "Qual é o amigo do teu grupo que nunca paga?",
+     "k": "tx",
+     "c": "muted"
+    }
+   ]
+  }
+ ]
+}

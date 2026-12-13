@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/*FONTS*/
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#bg{position:absolute;inset:0}
+.beat{position:absolute;left:90px;top:0;width:900px;height:1920px;display:none;flex-direction:column;justify-content:center;padding-bottom:180px;box-sizing:border-box}
+.big{font-family:ET;font-size:180px;line-height:.98}
+.mid{font-family:ET;font-size:116px;line-height:1.02}
+.sm{font-family:EB;font-size:52px;margin-top:24px}
+.tx{font-family:EB;font-size:46px;line-height:1.3;margin-top:24px}
+.row{display:flex;justify-content:space-between;font-family:ET;font-size:76px;line-height:1.25}
+#ex{position:absolute;left:90px;top:1700px;font:400 28px EB}
+</style></head><body><div id="bg"></div><div id="beats"></div><div id="ex"></div>
+<script>
+const S=window.SPEC, th=S.theme;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\n/g,'<br>');
+const hl=(s,c)=>esc(s).replace(/\*(.+?)\*/g,`<span style="color:${c}${th.hlItalic?';font-family:ETI;font-style:italic':''}">$1</span>`);
+const B=document.getElementById('beats');
+const ink=b=>b.bg==='accent'?th.onAccent:th.fg, acc=b=>b.bg==='accent'?th.onAccent:th.accent;
+S.beats.forEach((b,i)=>{const d=document.createElement('div'); d.className='beat'; d.id='b'+i;
+  let h=(b.lines||[]).map(l=>{const col=l.c==='accent'?acc(b):l.c==='neg'?th.neg:l.c==='muted'?(b.bg==='accent'?th.onAccent:th.muted):ink(b);
+    const big=l.k==='big'||l.k==='mid'; return `<div class="${l.k||'mid'}" ${l.id?`id="${l.id}"`:''} style="color:${col};${big?`font-weight:${th.weight||700};letter-spacing:${l.k==='big'?th.lsBig||'-6px':th.lsMid||'-3px'}`:''}">${hl(l.t,acc(b))}</div>`}).join('');
+  if(b.rows) h+=b.rows.map(r=>`<div class="row" style="color:${ink(b)};font-weight:${th.weight||700};letter-spacing:-1px"><span>${esc(r[0])}</span><span style="color:${r[2]?th.neg:acc(b)}">${esc(r[1])}</span></div>`).join('');
+  d.innerHTML=h; B.appendChild(d);});
+document.getElementById('ex').textContent=S.note||'Exemplo ilustrativo.';
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+const fmt=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+window.setT=function(t){
+  let bg=th.bg;
+  S.beats.forEach((b,i)=>{const e=document.getElementById('b'+i); const on=t>=b.t0&&t<b.t1; e.style.display=on?'flex':'none'; if(!on) return;
+    const u=t-b.t0; if(b.bg==='accent') bg=th.accent;
+    const an=b.anim||'pop';
+    if(an==='pop'||an==='count'){const a=ease(u/0.18); e.style.transform=`scale(${1.18-0.18*a})`; e.style.transformOrigin='0 45%'; e.style.opacity=a;}
+    if(an==='shake'){const k=Math.max(0,1-u/0.5); e.style.transform=`translate(${Math.sin(u*70)*18*k}px,${Math.cos(u*55)*10*k}px) rotate(${Math.sin(u*40)*2*k}deg)`; e.style.opacity=1;}
+    if(an==='list'){e.style.transform=''; e.style.opacity=1; const rows=[...e.querySelectorAll('.row,.tx')]; const head=e.children.length-rows.length; const step=(b.t1-b.t0-0.6)/Math.max(1,rows.length);
+      rows.forEach((r,k)=>{const a=ease((u-0.15-k*step)/0.15); r.style.opacity=a; r.style.transform=`translateX(${(1-a)*-60}px)`});}
+    if(an==='count'&&b.count){const c=document.getElementById(b.count.id); c.textContent=(b.count.prefix||'')+fmt(Math.round(b.count.to*ease((u-0.1)/(b.count.dur||1.0))))+(b.count.suffix||'');}
+  });
+  document.getElementById('bg').style.background=bg;
+  document.getElementById('ex').style.color=bg===th.bg?th.muted:th.onAccent;
+  return S.duration;
+};
+</script></body></html>

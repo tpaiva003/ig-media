@@ -1,0 +1,202 @@
+{
+ "id": "NV-reel-versoes",
+ "style": "chat",
+ "duration": 22,
+ "music": "calm",
+ "me": "Tu",
+ "clock": "09:12",
+ "note": "Exemplo ilustrativo.",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "space-grotesk-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "space-grotesk-latin-500-normal.woff2"
+   },
+   "OV": {
+    "file": "space-grotesk-latin-700-normal.woff2"
+   }
+  },
+  "endBg": "#060606",
+  "endFg": "#ECECEC",
+  "endAccent": "#E8D044",
+  "endMuted": "#858585",
+  "preview": {
+   "bg": "#060606",
+   "fg": "#ECECEC",
+   "muted": "#858585",
+   "accent": "#2EAC4E"
+  }
+ },
+ "people": {
+  "Carla": {
+   "color": "#C2185B",
+   "face": "carla.jpg"
+  },
+  "Rui": {
+   "color": "#1F7AEC",
+   "face": "rui.jpg"
+  },
+  "Sónia": {
+   "color": "#E5730B",
+   "face": "sonia.jpg"
+  },
+  "Miguel": {
+   "color": "#06A77D",
+   "face": "miguel.jpg"
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "group": true,
+   "title": "Direção 2027 📊",
+   "sub": "Carla, Miguel, Rui, Sónia, Tu",
+   "avatar": {
+    "svg": "<svg viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect width=\"100\" height=\"100\" fill=\"#2E4A62\"/><rect x=\"24\" y=\"52\" width=\"12\" height=\"24\" fill=\"#fff\"/><rect x=\"44\" y=\"38\" width=\"12\" height=\"38\" fill=\"#fff\"/><rect x=\"64\" y=\"28\" width=\"12\" height=\"48\" fill=\"#fff\"/></svg>"
+   },
+   "typing": [
+    [
+     1.2,
+     1.8,
+     "Rui"
+    ],
+    [
+     2.3,
+     2.9,
+     "Sónia"
+    ],
+    [
+     7.0,
+     7.6,
+     "Sónia"
+    ],
+    [
+     8.0,
+     9.6,
+     "Rui"
+    ],
+    [
+     13.2,
+     13.8,
+     "Carla"
+    ]
+   ],
+   "items": [
+    [
+     0.2,
+     "chip",
+     "HOJE"
+    ],
+    [
+     0.4,
+     "Carla",
+     "quem mexeu no orçamento? as vendas de março mudaram",
+     "09:12"
+    ],
+    [
+     1.8,
+     "Rui",
+     "fui eu, pus lá a encomenda nova",
+     "09:14"
+    ],
+    [
+     2.9,
+     "Sónia",
+     "em que ficheiro? eu estou no orcamento_2027_v7_FINAL.xlsx",
+     "09:15"
+    ],
+    [
+     4.2,
+     "Rui",
+     "eu estou no v8 😬",
+     "09:15"
+    ],
+    [
+     5.1,
+     "Miguel",
+     "eu ainda tenho o v6 aberto",
+     "09:17"
+    ],
+    [
+     6.2,
+     "Carla",
+     "e os 3% de aumento de preço? quem decidiu isso e porquê?",
+     "09:18"
+    ],
+    [
+     7.6,
+     "Sónia",
+     "acho que estava num email…",
+     "09:21"
+    ],
+    [
+     11.0,
+     "chip",
+     "SEGUNDA-FEIRA"
+    ],
+    [
+     11.3,
+     "Tu",
+     {
+      "link": {
+       "brand": "O *Nervo*",
+       "sub": "Orçamento 2027",
+       "title": "Orçamento 2027",
+       "desc": "O orçamento da empresa num só sítio.",
+       "domain": "onervo.pt"
+      },
+      "text": "passei o orçamento para o O Nervo. um só orçamento para todos, sempre a versão certa, e o desvio de cada mês à vista"
+     },
+     "09:05"
+    ],
+    [
+     13.8,
+     "Carla",
+     "finalmente 🙏",
+     "09:07"
+    ],
+    [
+     14.6,
+     "Miguel",
+     "posso fechar o v6? 😂",
+     "09:08"
+    ],
+    [
+     15.4,
+     "Sónia",
+     "fecha. e apaga 😂",
+     "09:08"
+    ],
+    [
+     16.3,
+     "Rui",
+     "e março já lá está: acima do orçamento 📈",
+     "09:10"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "top": 1180,
+   "text": "a reunião de orçamento\nlá da empresa"
+  },
+  {
+   "t0": 9.2,
+   "t1": 10.8,
+   "top": 780,
+   "text": "2 horas de reunião\npara achar a versão certa"
+  }
+ ],
+ "end": {
+  "t0": 17.6,
+  "kicker": "O Nervo",
+  "title": "Um orçamento.\n*Uma versão.*",
+  "url": "onervo.pt",
+  "q": "Em que versão do Excel está a tua empresa?"
+ }
+}
