@@ -39,7 +39,7 @@ function build(){{
    }} else if(e.k==='glyphs'){{
      e.g.forEach(d0=>{{ const p=document.createElementNS(NS,'path'); p.setAttribute('d',d0); p.setAttribute('fill',e.c); p.setAttribute('stroke',e.c);
        p.setAttribute('stroke-width',1.6); p.setAttribute('stroke-linejoin','round'); g.appendChild(p);
-       const L=p.getTotalLength(); const d=Math.max(0.035,L/(2600*sc.speed)); p.style.strokeDasharray=L; p.style.strokeDashoffset=L; p.style.fillOpacity=0;
+       const L=p.getTotalLength(); const d=Math.max(S.gmin||0.035,L/(2600*sc.speed)); p.style.strokeDasharray=L; p.style.strokeDashoffset=L; p.style.fillOpacity=0;
        items.push({{kind:'p',el:p,L,s:t,d,fill:true,ff:0.08}}); t+=d*0.85; }});
    }} else {{
      const tx=document.createElementNS(NS,'text'); tx.setAttribute('x',e.x); tx.setAttribute('y',e.y); tx.setAttribute('text-anchor',e.a);

@@ -1,0 +1,502 @@
+[
+ {
+  "id": "IN-018",
+  "mp4": "/home/claude/var/v2/IN-018.mp4",
+  "brand": "invicta",
+  "texts": [
+   "IN-018",
+   "xfade",
+   "INVICTA",
+   "O Porto do jogo,",
+   "do dia à noite.",
+   "Ponte Luiz I, vista da Serra do Pilar",
+   "fill",
+   "Feito com dados",
+   "abertos reais.",
+   "Segue a construção."
+  ]
+ },
+ {
+  "id": "IN-019",
+  "mp4": "/home/claude/var/v2/IN-019.mp4",
+  "brand": "invicta",
+  "texts": [
+   "IN-019",
+   "ba",
+   "ANTES E DEPOIS",
+   "Uma semana a fazer",
+   "pessoas do Porto.",
+   "ba",
+   "Casacos de inverno",
+   "e mãos nos bolsos.",
+   "ba",
+   "Quem anda",
+   "de olhos no telemóvel.",
+   "ba",
+   "E quem passeia",
+   "de mãos atrás das costas.",
+   "ba",
+   "Caras e corpos",
+   "todos diferentes."
+  ]
+ },
+ {
+  "id": "IN-020",
+  "mp4": "/home/claude/var/v2/IN-020.mp4",
+  "brand": "invicta",
+  "texts": [
+   "IN-020",
+   "card",
+   "NO PORTO DO JOGO",
+   "Já dá para entrar.",
+   "card",
+   "Nos cafés,",
+   "card",
+   "nas padarias,",
+   "card",
+   "nas mercearias",
+   "card",
+   "e nas farmácias.",
+   "card",
+   "Mais de 500 portas.",
+   "Qual é o teu café?"
+  ]
+ },
+ {
+  "id": "RA-007",
+  "mp4": "/home/claude/var/v2/RA-007.mp4",
+  "brand": "rachar",
+  "texts": [
+   "Algarve 2026 🏖️",
+   "Ana, João, Luís, Pedro, Rita, Tu",
+   "HOJE",
+   "malta já cheguei a casa 😮‍💨 a casa ficou em 900€, paguei eu",
+   "depois acertamos 🙏",
+   "eu paguei o super do primeiro dia, 240€",
+   "o jantar de sábado fui eu, 180",
+   "+120 da gasolina ⛽",
+   "espera, então eu devo a quem?? 😅",
+   "eu paguei os cafés a semana toda, 60€. isso conta??",
+   "conta 😂😂",
+   "alguém faz um excel?",
+   "QUARTA-FEIRA",
+   "rachar*.pt*",
+   "Algarve 2026 · 6 pessoas",
+   "Algarve 2026: 1 500 € em despesas",
+   "Cada um: 250 €. Vê quem paga a quem.",
+   "rachar.pt",
+   "pus tudo aqui, cafés incluídos 😉 cada um fica a 250€, é só transferir:",
+   "Ana → eu: 250€",
+   "Luís → eu: 190€",
+   "João → eu: 130€",
+   "Pedro → eu: 70€",
+   "Rita → eu: 10€",
+   "feito ✅",
+   "feito. afinal os cafés contaram 😌",
+   "enviado",
+   "lá vão os meus 10€ 😂",
+   "isto devia ter sido feito no 1º dia",
+   "na próxima criamos logo o grupo lá",
+   "o grupo das férias\nno dia a seguir 😅",
+   "3 dias depois…\nninguém fez as contas",
+   "Divide sem\n*discutir.*",
+   "rachar.pt",
+   "Qual é o amigo do teu grupo que nunca paga?"
+  ],
+  "math": [
+   [
+    "900+240+180+120+60+0",
+    1500,
+    0
+   ],
+   [
+    "1500/6",
+    250,
+    0
+   ],
+   [
+    "250-0",
+    250,
+    0
+   ],
+   [
+    "250-60",
+    190,
+    0
+   ],
+   [
+    "250-120",
+    130,
+    0
+   ],
+   [
+    "250-180",
+    70,
+    0
+   ],
+   [
+    "250-240",
+    10,
+    0
+   ],
+   [
+    "900-250",
+    650,
+    0
+   ],
+   [
+    "250+190+130+70+10",
+    650,
+    0
+   ]
+  ]
+ },
+ {
+  "id": "RA-008",
+  "mp4": "/home/claude/var/v2/RA-008.mp4",
+  "brand": "rachar",
+  "texts": [
+   "6 amigos.",
+   "1 casa.",
+   "7 dias.",
+   "0 €",
+   "em despesas",
+   " €",
+   "Quem\npagou\no quê?",
+   "900 €",
+   "240 €",
+   "180 €",
+   "120 €",
+   "60 €",
+   "0 €",
+   "Eu devo-te?",
+   "Tu deves-me?",
+   "E os cafés\nque eu paguei?",
+   "Calma.",
+   "No Rachar:",
+   "Cada um:",
+   "250 €",
+   "Ana → Marta",
+   "250 €",
+   "Luís → Marta",
+   "190 €",
+   "João → Marta",
+   "130 €",
+   "Pedro → Marta",
+   "70 €",
+   "Rita → Marta",
+   "10 €",
+   "5 transferências.",
+   "Feito.",
+   "Divide sem *discutir.*",
+   "rachar.pt",
+   "Qual é o amigo do teu grupo que nunca paga?"
+  ],
+  "math": [
+   [
+    "900+240+180+120+60+0",
+    1500,
+    0
+   ],
+   [
+    "1500/6",
+    250,
+    0
+   ],
+   [
+    "250-0",
+    250,
+    0
+   ],
+   [
+    "250-60",
+    190,
+    0
+   ],
+   [
+    "250-120",
+    130,
+    0
+   ],
+   [
+    "250-180",
+    70,
+    0
+   ],
+   [
+    "250-240",
+    10,
+    0
+   ],
+   [
+    "900-250",
+    650,
+    0
+   ],
+   [
+    "250+190+130+70+10",
+    650,
+    0
+   ]
+  ]
+ },
+ {
+  "id": "NV-003",
+  "mp4": "/home/claude/var/v2/NV-003.mp4",
+  "brand": "onervo",
+  "texts": [
+   "Direção 2027 📊",
+   "Carla, Miguel, Rui, Sónia, Tu",
+   "HOJE",
+   "quem mexeu no orçamento? as vendas de março mudaram",
+   "fui eu, pus lá a encomenda nova",
+   "em que ficheiro? eu estou no orcamento_2027_v7_FINAL.xlsx",
+   "eu estou no v8 😬",
+   "eu ainda tenho o v6 aberto",
+   "e os 3% de aumento de preço? quem decidiu isso e porquê?",
+   "acho que estava num email…",
+   "SEGUNDA-FEIRA",
+   "O *Nervo*",
+   "Orçamento 2027",
+   "Orçamento 2027",
+   "O orçamento da empresa num só sítio.",
+   "onervo.pt",
+   "passei o orçamento para O Nervo. um só orçamento para todos, sempre a versão certa, e o desvio de cada mês à vista",
+   "finalmente 🙏",
+   "posso fechar o v6? 😂",
+   "fecha. e apaga 😂",
+   "e março já lá está: acima do orçamento 📈",
+   "a reunião de orçamento\nlá da empresa",
+   "2 horas de reunião\npara achar a versão certa",
+   "O Nervo",
+   "Um orçamento.\n*Uma versão.*",
+   "onervo.pt",
+   "Em que versão do Excel está a tua empresa?",
+   "Exemplo ilustrativo."
+  ]
+ },
+ {
+  "id": "WO-006",
+  "mp4": "/home/claude/var/v2/WO-006.mp4",
+  "brand": "weddingos",
+  "texts": [
+   "Joana Faculdade",
+   "online",
+   "HOJE",
+   "confirmadíssimo 🥂 posso levar o Tomás?",
+   "ah e sou vegetariana, não sei se já te tinha dito 🙈",
+   "claro que sim! anotado ❤️",
+   "online",
+   "querida, o tio já não ouve muito bem. dá para ficarmos longe das colunas? 😊",
+   "claro tia, fica tratado ❤️",
+   "online",
+   "vamos com a bebé 👶 há sítio para o carrinho e para lhe dar de comer?",
+   "vamos arranjar 🙏",
+   "online",
+   "So excited! Will I understand the ceremony? My Portuguese is terrible 😅",
+   "don't worry, there will be live translation 😉",
+   "Amor ❤️",
+   "online",
+   "onde anotaste o pedido da tia? e quem era vegetariano?",
+   "estava numa nota… acho 😰",
+   "Wedding*OS*",
+   "O nosso casamento",
+   "Os nossos convidados",
+   "Cada convidado e o que precisa, num só sítio.",
+   "weddingos.pt",
+   "pus tudo aqui: a Joana e o Tomás, os tios longe das colunas, o carrinho da Inês e a tradução para o Mark 🙏",
+   "assim ninguém fica esquecido ❤️",
+   "e nós dormimos descansados 😴",
+   "cada convidado\ntem um pedido ❤️",
+   "120 convidados.\n120 pedidos diferentes.",
+   "a 3 semanas do casamento… 😰",
+   "WeddingOS",
+   "Cada convidado\n*bem recebido.*",
+   "weddingos.pt",
+   "Qual foi o pedido mais inesperado de um convidado vosso?",
+   "Exemplo ilustrativo."
+  ],
+  "tags_in_comment": true
+ },
+ {
+  "id": "CO-015 (margem)",
+  "mp4": "/home/claude/var/v2/CO-reel-margem.mp4",
+  "brand": "contasorg",
+  "texts": [
+   "A Sofia tem um salão.",
+   "Está sempre cheio.",
+   "Mas no fim do mês",
+   "sobra pouco.",
+   "Porquê?",
+   "Três serviços.",
+   "Qual deixa mais?",
+   "A Sofia aposta nesta.",
+   "Cada hora do salão",
+   "custa 20 €.",
+   "preço − materiais − horas",
+   "A coloração, a mais cara,",
+   "deixa só 2 €.",
+   "E o tratamento",
+   "dá prejuízo.",
+   "Faturar muito não é ganhar muito.",
+   "Cada número",
+   "no seu lugar.",
+   "contasorganizadas.com",
+   "Sabe quanto lhe deixa",
+   "cada serviço?"
+  ],
+  "caption": "A Sofia tem o salão sempre cheio. E no fim do mês sobra pouco.\n\nNeste exemplo, cada hora do salão custa 20 €. Feitas as contas por serviço, o corte deixa 14 €, a coloração, que é o serviço mais caro, deixa só 2 €, e o tratamento dá prejuízo.\n\nFaturar muito não é o mesmo que ganhar muito. Saber a margem de cada serviço ajuda a decidir preços, tempos e o que vale a pena promover.\n\nSabe quanto lhe deixa cada serviço? Fale connosco.\n\nExemplo ilustrativo. Este conteúdo é informativo e não dispensa a análise do seu caso concreto.\n#contasorganizadas #gestao #pme #margem",
+  "math": [
+   [
+    "25-1-0.5*20",
+    14,
+    0
+   ],
+   [
+    "60-18-2*20",
+    2,
+    0
+   ],
+   [
+    "40-22-1*20",
+    -2,
+    0
+   ]
+  ]
+ },
+ {
+  "id": "FW-008 (corrida)",
+  "mp4": "/home/claude/var/v2/FW-reel-corrida.mp4",
+  "brand": "fwc",
+  "texts": [
+   "Duas amigas.",
+   "A mesma ideia: poupar.",
+   "Inês",
+   "Carla",
+   "A Inês começa aos 25.",
+   "100 € por mês.",
+   "Inês",
+   "Aos 35, para.",
+   "Nunca mais põe um cêntimo.",
+   "Inês",
+   "A Carla começa aos 35.",
+   "100 € por mês até aos 65.",
+   "Carla",
+   "A Inês pôs 12 000 €.",
+   "A Carla pôs 36 000 €.",
+   "Aos 65,",
+   "quem tem mais?",
+   "12 000 €",
+   "36 000 €",
+   "Inês",
+   "Carla",
+   "Quase o mesmo.",
+   "Com um terço do dinheiro.",
+   "+86 700 €",
+   "+64 500 €",
+   "98 700 €",
+   "100 500 €",
+   "Inês",
+   "Carla",
+   "12 000 €",
+   "36 000 €",
+   "o que pôs",
+   "o que os juros deram",
+   "E se a Carla também",
+   "só poupasse 10 anos?",
+   "Inês: 100 € por mês,",
+   "dos 25 aos 35",
+   "Carla: 182 € por mês,",
+   "dos 35 aos 45",
+   "Aos 65, as duas têm",
+   "cerca de 98 700 €.",
+   "A Inês pôs 12 000 €.",
+   "A Carla teria de pôr 21 840 €.",
+   "Começar 10 anos",
+   "mais tarde custa",
+   "quase o dobro.",
+   "É o juro sobre o juro.",
+   "Quando",
+   "começaste tu?",
+   "@financial_wellness_club"
+  ],
+  "caption": "Duas amigas, a mesma ideia: poupar. A Inês começa aos 25 e para aos 35. A Carla começa aos 35 e não para até aos 65.\n\nA Inês põe 12 000 €. A Carla põe 36 000 €. Aos 65, num exemplo a 6% ao ano, têm quase o mesmo: cerca de 98 700 € e 100 500 €.\n\nE se a Carla também só pudesse poupar 10 anos, dos 35 aos 45? Teria de pôr 182 € por mês, quase o dobro da Inês.\n\nQuando começaste tu? 👇\n\nContas: 100 € por mês com juro de 6% ao ano, capitalizado todos os meses.\n\nConteúdo educativo, não é recomendação financeira. O rendimento de 6% é um exemplo e não está garantido.\n\n#financialwellnessclub #jurocomposto #poupanca #financaspessoais",
+  "math": [
+   [
+    "100*((1+0.005)**120-1)/0.005*(1+0.005)**360",
+    98700,
+    60
+   ],
+   [
+    "100*((1+0.005)**360-1)/0.005",
+    100500,
+    60
+   ],
+   [
+    "100*((1+0.005)**120-1)/0.005*(1+0.005)**360-12000",
+    86700,
+    60
+   ],
+   [
+    "100*((1+0.005)**360-1)/0.005-36000",
+    64500,
+    60
+   ],
+   [
+    "182*((1+0.005)**120-1)/0.005*(1+0.005)**240",
+    98700,
+    100
+   ],
+   [
+    "182*120",
+    21840,
+    0
+   ],
+   [
+    "100*120",
+    12000,
+    0
+   ],
+   [
+    "100*360",
+    36000,
+    0
+   ]
+  ]
+ },
+ {
+  "id": "SS-021 (emails)",
+  "mp4": "/home/claude/var/v2/SS-reel-emails.mp4",
+  "brand": "semsuor",
+  "texts": [
+   "9h00.",
+   "O Rui abre o email.",
+   "63 por ler.",
+   "A maioria é isto:",
+   "…e mais 48 iguais.",
+   "Só 11 precisam de resposta.",
+   "E se as confirmações",
+   "se arrumassem sozinhas?",
+   "etiqueta",
+   "arquivo",
+   "Uma regra. Corre sozinha.",
+   "Com a regra ligada,",
+   "às 9h00:",
+   "11 por ler.",
+   "Todos precisam dele.",
+   "Isto faz-se",
+   "sozinho.",
+   "semsuor.ai",
+   "Quantos emails tens",
+   "por ler agora?"
+  ],
+  "caption": "O Rui abre o email às 9h00 e tem 63 por ler. Só 11 precisam mesmo dele.\n\nO resto são confirmações: encomendas, candidaturas, faturas disponíveis, pagamentos recebidos. Uma regra simples manda cada confirmação para uma etiqueta e tira-a da caixa de entrada. Na caixa fica só o que precisa de resposta.\n\nUso uma regra destas todos os dias. Corre sozinha e não falha.\n\nQuantos emails tens por ler agora? 👇\n\nExemplo ilustrativo. Música original.\n#semsuor #automação #email #produtividadecomAI",
+  "math": [
+   [
+    "63-(4+48)",
+    11,
+    0
+   ]
+  ]
+ }
+]

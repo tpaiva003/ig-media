@@ -9,7 +9,7 @@ Estilos ("style" no spec):
   kinetic  tipografia rápida: batidas com palavras grandes (pop, shake, list, count) e fundo de destaque.
 Tema ("theme"): cores e letras do cartão final e da pré-visualização; letras em fonts/.
 Caras em faces/: geradas por IA, pessoas que não existem, CC0 (github.com/faker-js/assets-person-portrait).
-Música original sintetizada (music.py) e um plim por mensagem no estilo chat.
+Música original sintetizada (music2.py), diferente para cada reel e um plim por mensagem no estilo chat.
 """
 import json, pathlib, subprocess, sys, wave, tempfile, shutil
 import numpy as np
@@ -50,7 +50,7 @@ def capture(html, outdir, times=None):
     return total
 
 def audio(spec, total, path):
-    subprocess.run([sys.executable, str(HERE / "music.py"), str(total), str(path), spec.get("music", "calm")], check=True)
+    subprocess.run([sys.executable, str(HERE / "music2.py"), str(total), str(path), spec["id"], spec.get("music", "calm")], check=True)
     if spec["style"] != "chat": return
     w = wave.open(str(path)); sr = w.getframerate(); ch = w.getnchannels()
     a = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, ch).astype(np.float32) * 0.55; w.close()

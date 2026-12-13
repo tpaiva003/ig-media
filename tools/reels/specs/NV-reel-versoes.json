@@ -1,8 +1,8 @@
 {
- "id": "NV-reel-versoes",
+ "id": "NV-003",
  "style": "chat",
  "duration": 22,
- "music": "calm",
+ "music": "warm",
  "me": "Tu",
  "clock": "09:12",
  "note": "Exemplo ilustrativo.",
@@ -142,12 +142,12 @@
      {
       "link": {
        "brand": "O *Nervo*",
-       "sub": "Orçamento 2027",
+       "sub": "Direção 2027 · 5 pessoas",
        "title": "Orçamento 2027",
        "desc": "O orçamento da empresa num só sítio.",
        "domain": "onervo.pt"
       },
-      "text": "passei o orçamento para o O Nervo. um só orçamento para todos, sempre a versão certa, e o desvio de cada mês à vista"
+      "text": "passei o orçamento para O Nervo. um só orçamento para todos, sempre a versão certa, e o desvio de cada mês à vista"
      },
      "09:05"
     ],
