@@ -7,6 +7,11 @@ Lista mantida para o resumo final dos testes de estilo. Cada linha: id, conta, e
 - NV-003, onervo.pt, aprovado a 2026-12-13, onervo/NV-003.mp4 (agendado 2026-12-16 13:00, versões do orçamento)
 - WO-006, weddingos.pt, aprovado a 2026-12-13, weddingos/WO-006.mp4 (agendado 2026-12-17 19:00, pedidos dos convidados)
 
+## Quadro branco (mão a desenhar e escrever)
+- SS-023, semsuor.ai, aprovado a 2026-12-13, semsuor/SS-023.mp4 (agendado 2026-12-17 13:00, emails que se arrumam)
+- FW-011, fwc, aprovado a 2026-12-13, fwc/FW-011.mp4 (agendado 2026-12-20 19:00, a corrida da Inês e da Carla)
+- CO-015, contasorganizadas, aprovado a 2026-12-13, contasorg/CO-015.mp4 (agendado 2026-12-21 13:00, a margem do salão)
+
 ## Tipografia rápida (palavras grandes, cortes curtos)
 - RA-008, rachar.pt, aprovado a 2026-12-12, rachar/RA-008.mp4 (agendado 2026-12-22 19:00)
 
