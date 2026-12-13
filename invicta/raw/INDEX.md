@@ -13,3 +13,8 @@
 - 2026-12-12 | ribeira-quay-eye-level-gangway-crews-after.mp4 | 8 | O cais ao nível dos olhos, com a rampa, os corrimãos e a tripulação no pontão | 1b90aa7
 - 2026-12-12 | ribeira-walk-down-gangway-from-cobbles.mp4 | 10 | A pé, do empedrado do cais pela rampa até ao pontão | f0633fa
 - 2026-12-12 | ribeira-walk-down-gangway-onto-pontoon.mp4 | 17 | A pé, a descer a rampa até ao pontão da Ribeira | 9dbf396
+- 2026-12-08 | drive-gaia.mp4 | 14.6 | Condução de carro em Gaia, com a câmara atrás do carro (gravado na nuvem, dados do mundo provisórios). | df7186a
+- 2026-12-08 | police-gaia.mp4 | 14.0 | Perseguição da polícia em Gaia (gravado na nuvem, dados do mundo provisórios). | df7186a
+- 2026-12-08 | walk-ribeira.mp4 | 14.0 | Passeio a pé pela Ribeira, vista pelos próprios olhos (gravado na nuvem, dados do mundo provisórios). | df7186a
+- 2026-12-08 | river-douro.mp4 | 14.0 | Voo baixo sobre o Douro até à Ponte Luiz I, de manhã (gravado na nuvem, dados do mundo provisórios). | 7e630e8
+- 2026-12-09 | city-alive.mp4 | 13.0 | Cidade viva: cais com gente, elétrico e metro na ponte (gravado na nuvem, dados do mundo provisórios). | b2d306e
