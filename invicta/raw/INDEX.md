@@ -67,7 +67,8 @@
 - 2026-12-13 | almada-carriageway-width-before.mp4 | 12 | Rua do Almada antes: faixa de rodagem com a largura típica, quase até às fachadas | 73f1e2d
 - 2026-12-13 | almada-carriageway-width-after.mp4 | 12 | Rua do Almada com a largura da faixa medida no LiDAR (3,5 m) e passeio dos dois lados | 24f6b9b
 - 2026-12-13 | almada-carriageway-width-before-after.mp4 | 12 | Antes e depois da largura medida da Rua do Almada, com o mesmo percurso de câmara | 24f6b9b
-- 2026-12-13 | funicular-station-passengers.mp4 | 12 | Passageiros saem do funicular e descem a escada da estação de baixo até à rua | 8eb569e
 - 2026-12-13 | ceuta-measured-kerbs-before.mp4 | 12 | Rua de Ceuta antes: faixa com a largura típica, sem os lancis do LiDAR | 24f6b9b
 - 2026-12-13 | ceuta-measured-kerbs-after.mp4 | 12 | Rua de Ceuta com os lancis medidos no LiDAR (10 m) e a forma do estacionamento | 09934b7
 - 2026-12-13 | ceuta-measured-kerbs-before-after.mp4 | 12 | Antes e depois dos lancis seguidos ao longo da Rua de Ceuta, com o mesmo percurso de câmara | 09934b7
+- 2026-12-13 | funicular-station-passengers.mp4 | 12 | Passageiros saem do funicular e descem a escada da estação de baixo, pelos torniquetes, até à rua | d47eed0
+- 2026-12-13 | funicular-top-station-passengers.mp4 | 12 | Na estação de cima, na Batalha, quem chega sobe no elevador, passa os torniquetes e sai para a rua | d47eed0
