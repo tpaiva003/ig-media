@@ -77,3 +77,4 @@
 - 2026-12-15 | carjack-pull-driver-out.mp4 | 7 | O ladrão abre a porta, puxa o condutor pelo braço e atira-o ao chão, visto de dois lados (pré-visualização sem cenário) | b52e96a
 - 2026-12-15 | funicular-car-interior-ride.mp4 | 12 | Viagem no funicular dos Guindais, sentado à janela do carro, com a Ponte Luiz I e o rio lá em baixo | 70ef614
 - 2026-12-15 | bikejack-pull-rider-off.mp4 | 6 | O ladrão arranca o condutor do selim da mota pelo braço e atira-o ao chão, visto de dois lados (pré-visualização sem cenário) | 1d2c615
+- 2026-12-15 | mission-banner-driving.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na marginal do Porto, mundo gerado sem o LiDAR da DGT | bc2da10
