@@ -72,3 +72,4 @@
 - 2026-12-13 | ceuta-measured-kerbs-before-after.mp4 | 12 | Antes e depois dos lancis seguidos ao longo da Rua de Ceuta, com o mesmo percurso de câmara | 09934b7
 - 2026-12-13 | funicular-station-passengers.mp4 | 12 | Passageiros saem do funicular e descem a escada da estação de baixo, pelos torniquetes, até à rua | d47eed0
 - 2026-12-13 | funicular-top-station-passengers.mp4 | 12 | Na estação de cima, na Batalha, quem chega sobe no elevador, passa os torniquetes e sai para a rua | d47eed0
+- 2026-12-15 | mission-banner-reveal.mp4 | 16 | Letreiro de missão: início, missão cumprida e missão falhada sobre a estação do funicular dos Guindais | bc2da10
