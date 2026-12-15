@@ -74,3 +74,4 @@
 - 2026-12-13 | funicular-top-station-passengers.mp4 | 12 | Na estação de cima, na Batalha, quem chega sobe no elevador, passa os torniquetes e sai para a rua | d47eed0
 - 2026-12-15 | mission-banner-reveal.mp4 | 16 | Letreiro de missão: início, missão cumprida e missão falhada sobre a estação do funicular dos Guindais | bc2da10
 - 2026-12-15 | people-walk-relaxed-hands-feet.mp4 | 7 | Pessoas a andar de lado com as mãos em repouso e os pés virados para fora | 4d2f2b2
+- 2026-12-15 | carjack-pull-driver-out.mp4 | 7 | O ladrão abre a porta, puxa o condutor pelo braço e atira-o ao chão, visto de dois lados (pré-visualização sem cenário) | b52e96a
