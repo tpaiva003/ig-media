@@ -85,3 +85,4 @@
 - 2026-12-15 | drive-rua-do-infante.mp4 | 12 | A subir a Rua do Infante, entre fachadas coloridas e com trânsito (vertical, sem interface) | 09934b7
 - 2026-12-15 | drive-praca-da-batalha.mp4 | 12 | A conduzir pela Batalha, com os carris do elétrico na rua (vertical, sem interface) | 09934b7
 - 2026-12-15 | drive-serra-do-pilar-upper-deck.mp4 | 12 | De Gaia junto à Serra do Pilar até ao tabuleiro de cima da Ponte Luiz I, com o Porto em frente (vertical, sem interface) | 09934b7
+- 2026-12-15 | mercado-before-after.mp4 | 10 | Mercado Ferreira Borges antes e depois: o edifício genérico passa a três naves de ferro vermelho e vidro | 43e8ecd
