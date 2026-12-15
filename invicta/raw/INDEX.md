@@ -78,3 +78,10 @@
 - 2026-12-15 | funicular-car-interior-ride.mp4 | 12 | Viagem no funicular dos Guindais, sentado à janela do carro, com a Ponte Luiz I e o rio lá em baixo | 70ef614
 - 2026-12-15 | bikejack-pull-rider-off.mp4 | 6 | O ladrão arranca o condutor do selim da mota pelo braço e atira-o ao chão, visto de dois lados (pré-visualização sem cenário) | 1d2c615
 - 2026-12-15 | mission-banner-driving.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na marginal do Porto, mundo gerado sem o LiDAR da DGT | bc2da10
+- 2026-12-15 | drive-gaia-hill-down-to-luiz-bridge.mp4 | 16 | A conduzir a descer a encosta de Gaia até à Ponte Luiz I, com a ponte sempre à frente, ao fim da tarde (vertical, sem interface) | 09934b7
+- 2026-12-15 | drive-gaia-hill-down-to-luiz-bridge-night.mp4 | 18 | A mesma descida de Gaia até à Ponte Luiz I à noite, com a ponte e a Ribeira iluminadas (vertical, sem interface) | 09934b7
+- 2026-12-15 | drive-gaia-quay-under-cable-car.mp4 | 14 | A conduzir pelo Cais de Gaia ao pôr do sol, por baixo do teleférico (vertical, sem interface) | 09934b7
+- 2026-12-15 | drive-avenida-dos-aliados.mp4 | 6 | A descer a Avenida dos Aliados entre as árvores (vertical, sem interface) | 09934b7
+- 2026-12-15 | drive-rua-do-infante.mp4 | 12 | A subir a Rua do Infante, entre fachadas coloridas e com trânsito (vertical, sem interface) | 09934b7
+- 2026-12-15 | drive-praca-da-batalha.mp4 | 12 | A conduzir pela Batalha, com os carris do elétrico na rua (vertical, sem interface) | 09934b7
+- 2026-12-15 | drive-serra-do-pilar-upper-deck.mp4 | 12 | De Gaia junto à Serra do Pilar até ao tabuleiro de cima da Ponte Luiz I, com o Porto em frente (vertical, sem interface) | 09934b7
