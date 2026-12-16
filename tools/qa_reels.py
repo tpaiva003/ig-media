@@ -48,7 +48,7 @@ def check(it):
         for w in BANNED.get(it["brand"], []) + BANNED["*"]:
             if re.search(r"\b" + re.escape(w) + r"\b", t.lower()): e.append(f"palavra proibida «{w}»: {t[:40]}")
         if any("  " in ln for ln in t.split("\n")): e.append("espaço duplo: " + t[:40])
-        if re.search(r"\b(\w+) \1\b", t, re.I): e.append("palavra repetida: " + t[:40])
+        if re.search(r"\b([^\W\d_]\w*) \1\b", t, re.I): e.append("palavra repetida: " + t[:40])
         if re.search(r"\b\d{4,}\s?€", t) and not re.search(r"\b\d{1,3}( \d{3})+\s?€", t): e.append("milhares sem espaço: " + t[:40])
         if re.search(r"\bclara\b", t, re.I): e.append("nome que não pode aparecer: " + t[:40])
     if it["brand"] == "contasorg":

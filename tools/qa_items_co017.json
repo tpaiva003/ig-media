@@ -1,0 +1,35 @@
+[
+ {
+  "id": "CO-017",
+  "mp4": "contasorg/CO-017.mp4",
+  "brand": "contasorganizadas",
+  "texts": [
+   "fechei o trimestre com 12 000 € de lucro e não tenho dinheiro para os salários 😩",
+   "como é que isto é possível?",
+   "Quanto tem por receber dos clientes?",
+   "uns 18 000 €… mas pagam sempre mais tarde",
+   "Não é só consigo. Em Portugal, só 1 em cada 5 empresas paga a horas.",
+   "E o lucro conta quando emite a fatura, não quando a recebe. No regime normal, até o IVA dessas faturas se entrega antes de as receber.",
+   "ou seja, paguei IVA de dinheiro que ainda não vi 🤯",
+   "Esta semana vemos três coisas: quem lhe deve há mais de 30 dias, que prazos dá aos clientes e quanto dinheiro vai ter nos próximos 3 meses.",
+   "isso também é trabalho do contabilista?",
+   "É. Os impostos são metade. A outra metade é não ser apanhado de surpresa.",
+   "o lucro está no papel.\no dinheiro, não.",
+   "Lucro não é\n*dinheiro na conta.*",
+   "Sabe quanto tem hoje por receber?"
+  ],
+  "caption": "Fechou o trimestre com lucro e não tem dinheiro para os salários? Lucro não é dinheiro na conta.\n\nO lucro conta quando emite a fatura, não quando a recebe. E em Portugal os clientes pagam tarde: segundo a Informa D&B (maio de 2026), só 20,2% das empresas pagam aos fornecedores dentro do prazo, o penúltimo lugar entre 37 países. No regime normal de IVA, o imposto dessas faturas entrega-se ao Estado mesmo antes de as receber.\n\nTrês coisas a ver já:\n1. Quem lhe deve há mais de 30 dias.\n2. Que prazos dá aos clientes.\n3. Quanto dinheiro vai ter nos próximos 3 meses.\n\nHá também um regime opcional, o IVA de caixa, em que o IVA só se entrega quando o cliente paga. Desde julho de 2025 abrange empresas que faturaram até 2 000 000 € no ano anterior. Veja connosco se compensa no seu caso.\n\nSabe quanto tem hoje por receber? Fale connosco.\n\nExemplo ilustrativo. Música original. Fontes: Informa D&B, estudo de comportamentos de pagamento (12.ª edição, maio de 2026); Decreto-Lei n.º 34/2025 (IVA de caixa). Este conteúdo é informativo e não dispensa a análise do seu caso concreto.\n#contasorganizadas #tesouraria #pme #gestao",
+  "math": [
+   [
+    "0.202*5",
+    1.01,
+    0.05
+   ],
+   [
+    "18000-12000",
+    6000,
+    0
+   ]
+  ]
+ }
+]
