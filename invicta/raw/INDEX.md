@@ -90,3 +90,5 @@
 - 2026-12-16 | funicular-passengers-holding-on.mp4 | 12 | Dentro do funicular a sair da estação de baixo: passageiros sentados no banco e de pé agarrados ao varão e à barra do teto | 02d9d1e
 - 2026-12-16 | river-launch-drive.mp4 | 12 | Lancha que sai do pontão da Ribeira e sobe o rio em direção à Ponte Luiz I, com esteira e a cidade refletida na água | 03130cd
 - 2026-12-16 | river-police-taxi-chase.mp4 | 12 | Táxi do rio roubado com duas lanchas da polícia a apanhá-lo e a encostar dos dois lados, a Ribeira e a Ponte Luiz I ao fundo | 03130cd
+- 2026-12-16 | carjack-in-game-driver-hauled-clear.mp4 | 6 | No jogo, o ladrão arranca a condutora pelo braço, ela cambaleia para fora e cai longe do carro | 1ba8094
+- 2026-12-16 | bikejack-in-game-rider-hauled-clear.mp4 | 6 | No jogo, o ladrão tira o condutor da scooter à força e ele cai de costas longe dela | 1ba8094
