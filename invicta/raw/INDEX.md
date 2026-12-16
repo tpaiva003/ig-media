@@ -87,3 +87,4 @@
 - 2026-12-15 | drive-serra-do-pilar-upper-deck.mp4 | 12 | De Gaia junto à Serra do Pilar até ao tabuleiro de cima da Ponte Luiz I, com o Porto em frente (vertical, sem interface) | 09934b7
 - 2026-12-15 | mercado-before-after.mp4 | 10 | Mercado Ferreira Borges antes e depois: o edifício genérico passa a três naves de ferro vermelho e vidro | 43e8ecd
 - 2026-12-16 | funicular-car-passengers-ride.mp4 | 12 | No funicular a subir, a olhar para trás: passageiros sentados no banco do compartimento de cima e outros de pé junto ao varão | 872a77e
+- 2026-12-16 | funicular-passengers-holding-on.mp4 | 12 | Dentro do funicular a sair da estação de baixo: passageiros sentados no banco e de pé agarrados ao varão e à barra do teto | 02d9d1e
