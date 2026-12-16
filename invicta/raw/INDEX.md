@@ -93,3 +93,11 @@
 - 2026-12-16 | carjack-in-game-driver-hauled-clear.mp4 | 6 | No jogo, o ladrão arranca a condutora pelo braço, ela cambaleia para fora e cai longe do carro | 1ba8094
 - 2026-12-16 | bikejack-in-game-rider-hauled-clear.mp4 | 6 | No jogo, o ladrão tira o condutor da scooter à força e ele cai de costas longe dela | 1ba8094
 - 2026-12-16 | funicular-passengers-holding-on-2.mp4 | 12 | Passageiros no funicular dos Guindais agarrados ao varão e ao corrimão do teto, segunda versão com as mãos corrigidas | 2f59bb0
+- 2026-12-16 | drive-radio-granito-fm-pop.mp4 | 8 | A conduzir junto ao rio com a Granito FM, a rádio pop inventada do jogo, a tocar (vertical, sem interface) | 21df389
+- 2026-12-16 | drive-radio-fundicao-rock.mp4 | 8 | A conduzir com a Fundição 91.2, a rádio de rock inventada do jogo (vertical, sem interface) | 21df389
+- 2026-12-16 | drive-radio-batida-norte-hiphop.mp4 | 8 | A conduzir com a Batida Norte, a rádio de hip-hop inventada do jogo (vertical, sem interface) | 21df389
+- 2026-12-16 | drive-radio-mare-electronic.mp4 | 8 | A conduzir junto ao Douro com a Maré 104, a rádio de eletrónica inventada do jogo (vertical, sem interface) | 21df389
+- 2026-12-16 | drive-radio-saudade-fado.mp4 | 8 | A conduzir com a Saudade 98.7, a rádio de fado inventada do jogo (vertical, sem interface) | 21df389
+- 2026-12-16 | drive-radio-arraial-popular.mp4 | 8 | A conduzir com o Arraial 88, a rádio de música popular inventada do jogo (vertical, sem interface) | 21df389
+- 2026-12-16 | drive-radio-douro-swing-jazz.mp4 | 8 | A conduzir com a Douro Swing, a rádio de jazz inventada do jogo (vertical, sem interface) | 21df389
+- 2026-12-16 | radio-dial-all-stations-drive.mp4 | 36 | Seletor de rádios a conduzir: as 7 rádios inventadas com a sua música e depois as 13 rádios reais mais ouvidas no Porto, só com o logótipo e o som do carro (vertical, com o seletor) | 21df389
