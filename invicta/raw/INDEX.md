@@ -88,3 +88,5 @@
 - 2026-12-15 | mercado-before-after.mp4 | 10 | Mercado Ferreira Borges antes e depois: o edifício genérico passa a três naves de ferro vermelho e vidro | 43e8ecd
 - 2026-12-16 | funicular-car-passengers-ride.mp4 | 12 | No funicular a subir, a olhar para trás: passageiros sentados no banco do compartimento de cima e outros de pé junto ao varão | 872a77e
 - 2026-12-16 | funicular-passengers-holding-on.mp4 | 12 | Dentro do funicular a sair da estação de baixo: passageiros sentados no banco e de pé agarrados ao varão e à barra do teto | 02d9d1e
+- 2026-12-16 | river-launch-drive.mp4 | 12 | Lancha que sai do pontão da Ribeira e sobe o rio em direção à Ponte Luiz I, com esteira e a cidade refletida na água | 03130cd
+- 2026-12-16 | river-police-taxi-chase.mp4 | 12 | Táxi do rio roubado com duas lanchas da polícia a apanhá-lo e a encostar dos dois lados, a Ribeira e a Ponte Luiz I ao fundo | 03130cd
