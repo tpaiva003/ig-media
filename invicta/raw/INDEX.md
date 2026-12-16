@@ -92,3 +92,4 @@
 - 2026-12-16 | river-police-taxi-chase.mp4 | 12 | Táxi do rio roubado com duas lanchas da polícia a apanhá-lo e a encostar dos dois lados, a Ribeira e a Ponte Luiz I ao fundo | 03130cd
 - 2026-12-16 | carjack-in-game-driver-hauled-clear.mp4 | 6 | No jogo, o ladrão arranca a condutora pelo braço, ela cambaleia para fora e cai longe do carro | 1ba8094
 - 2026-12-16 | bikejack-in-game-rider-hauled-clear.mp4 | 6 | No jogo, o ladrão tira o condutor da scooter à força e ele cai de costas longe dela | 1ba8094
+- 2026-12-16 | funicular-passengers-holding-on-2.mp4 | 12 | Passageiros no funicular dos Guindais agarrados ao varão e ao corrimão do teto, segunda versão com as mãos corrigidas | 2f59bb0
