@@ -101,3 +101,4 @@
 - 2026-12-16 | drive-radio-arraial-popular.mp4 | 8 | A conduzir com o Arraial 88, a rádio de música popular inventada do jogo (vertical, sem interface) | 21df389
 - 2026-12-16 | drive-radio-douro-swing-jazz.mp4 | 8 | A conduzir com a Douro Swing, a rádio de jazz inventada do jogo (vertical, sem interface) | 21df389
 - 2026-12-16 | radio-dial-all-stations-drive.mp4 | 36 | Seletor de rádios a conduzir: as 7 rádios inventadas com a sua música e depois as 13 rádios reais mais ouvidas no Porto, só com o logótipo e o som do carro (vertical, com o seletor) | 21df389
+- 2026-12-16 | mission-banner-driving-lidar.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na marginal do Porto, com o terreno LiDAR | 045b992
