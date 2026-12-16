@@ -125,4 +125,4 @@
 - 2026-12-16 | carjack-in-game-thief-gets-in.mp4 | 8 | No jogo, depois de arrancar a condutora, o ladrão vira as costas ao banco, senta-se e recolhe as pernas | 6d1130d
 - 2026-12-16 | bikejack-in-game-thief-swings-on.mp4 | 8 | No jogo, o ladrão passa a perna por cima do selim e arranca na scooter roubada | 6d1130d
 - 2026-12-16 | car-in-game-getting-in.mp4 | 4 | No jogo, a porta abre, a personagem senta-se na borda do banco e recolhe as pernas | 6d1130d
-- 2026-12-16 | radio-bridge-all-stations.mp4 | 33 | As vinte rádios do carro, sete inventadas e treze reais, a trocar de dois em dois segundos a caminho da Ponte Luiz I | 34c7921
+- 2026-12-16 | radio-bridge-all-stations.mp4 | 33 | As vinte rádios do carro, sete inventadas e treze reais, a trocar a cada segundo e meio a caminho da Ponte Luiz I | 34c7921
