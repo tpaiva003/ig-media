@@ -101,7 +101,7 @@
 - 2026-12-16 | drive-radio-arraial-popular.mp4 | 8 | A conduzir com o Arraial 88, a rádio de música popular inventada do jogo (vertical, sem interface) | 21df389
 - 2026-12-16 | drive-radio-douro-swing-jazz.mp4 | 8 | A conduzir com a Douro Swing, a rádio de jazz inventada do jogo (vertical, sem interface) | 21df389
 - 2026-12-16 | radio-dial-all-stations-drive.mp4 | 36 | Seletor de rádios a conduzir: as 7 rádios inventadas com a sua música e depois as 13 rádios reais mais ouvidas no Porto, só com o logótipo e o som do carro (vertical, com o seletor) | 21df389
-- 2026-12-16 | mission-banner-driving-lidar.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na marginal do Porto, com o terreno LiDAR | 045b992
+- 2026-12-16 | mission-banner-driving-lidar.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na Rua de Rodrigues de Freitas, em Vila Nova de Gaia, com o terreno LiDAR | 045b992
 - 2026-12-16 | radio-bridge-granito-fm-pop.mp4 | 7 | A conduzir na marginal de Gaia em direção à Ponte Luiz I com a Granito FM, a rádio pop inventada do jogo a tocar (vertical, seletor nos primeiros segundos) | 7046dc9
 - 2026-12-16 | radio-bridge-fundicao-91-2-rock.mp4 | 7 | A conduzir na marginal de Gaia em direção à Ponte Luiz I com a Fundição 91.2, a rádio de rock inventada do jogo a tocar (vertical, seletor nos primeiros segundos) | 7046dc9
 - 2026-12-16 | radio-bridge-batida-norte-hiphop.mp4 | 7 | A conduzir na marginal de Gaia em direção à Ponte Luiz I com a Batida Norte, a rádio de hip-hop inventada do jogo a tocar (vertical, seletor nos primeiros segundos) | 7046dc9
