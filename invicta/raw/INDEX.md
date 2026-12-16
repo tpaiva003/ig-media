@@ -122,3 +122,6 @@
 - 2026-12-16 | radio-bridge-real-antena-3.mp4 | 7 | A conduzir na marginal de Gaia em direção à Ponte Luiz I com a Antena 3 no seletor de rádios reais, só o logótipo e o som do carro (vertical) | 7046dc9
 - 2026-12-16 | radio-bridge-real-radio-observador.mp4 | 7 | A conduzir na marginal de Gaia em direção à Ponte Luiz I com a Rádio Observador no seletor de rádios reais, só o logótipo e o som do carro (vertical) | 7046dc9
 - 2026-12-16 | radio-bridge-real-radio-festival.mp4 | 7 | A conduzir na marginal de Gaia em direção à Ponte Luiz I com a Rádio Festival no seletor de rádios reais, só o logótipo e o som do carro (vertical) | 7046dc9
+- 2026-12-16 | carjack-in-game-thief-gets-in.mp4 | 8 | No jogo, depois de arrancar a condutora, o ladrão vira as costas ao banco, senta-se e recolhe as pernas | 6d1130d
+- 2026-12-16 | bikejack-in-game-thief-swings-on.mp4 | 8 | No jogo, o ladrão passa a perna por cima do selim e arranca na scooter roubada | 6d1130d
+- 2026-12-16 | car-in-game-getting-in.mp4 | 4 | No jogo, a porta abre, a personagem senta-se na borda do banco e recolhe as pernas | 6d1130d
