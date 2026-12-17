@@ -127,3 +127,4 @@
 - 2026-12-16 | car-in-game-getting-in.mp4 | 4 | No jogo, a porta abre, a personagem senta-se na borda do banco e recolhe as pernas | 6d1130d
 - 2026-12-16 | radio-bridge-all-stations.mp4 | 33 | As vinte rádios do carro, sete inventadas e treze reais, a trocar a cada segundo e meio a caminho da Ponte Luiz I | 34c7921
 - 2026-12-17 | river-jetski-rider.mp4 | 12 | Mota de água com o condutor montado a subir o Douro de manhã, com a esteira, Gaia e o teleférico ao fundo | 1795f09
+- 2026-12-16 | mission-banner-driving-ribeira-riverside.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na Rua do Infante Dom Henrique, junto ao rio na Ribeira, com o terreno LiDAR | 501ebeb
