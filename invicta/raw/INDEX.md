@@ -142,3 +142,6 @@
 - 2026-12-17 | head-board-car.mp4 | 8 | Entrar num carro vazio com a cabeça estável, vista da câmara do jogo | df943a4
 - 2026-12-17 | head-carjack.mp4 | 8 | Roubo do carro com a cabeça estável ao sentar | df943a4
 - 2026-12-17 | head-bike.mp4 | 7 | Subir para a mota com a cabeça estável e a volta sem pressa | df943a4
+- 2026-12-17 | luiz-bridge-pier-relief-before.mp4 | 8 | Pilares de granito da Ponte Luiz I do lado da Ribeira sem relevo, vistos de perto junto ao rio ao sol baixo da tarde, com o tabuleiro de baixo por cima | 80d24e4
+- 2026-12-17 | luiz-bridge-pier-relief-after.mp4 | 8 | Pilares de granito da Ponte Luiz I do lado da Ribeira com relevo por parallax e sombras próprias ao sol baixo da tarde, no mesmo caminho da câmara | 80d24e4
+- 2026-12-17 | luiz-bridge-pier-relief-before-after.mp4 | 16 | Pilares de granito da Ponte Luiz I antes e depois do relevo por parallax, o mesmo caminho da câmara junto ao rio ao sol baixo da tarde | 80d24e4
