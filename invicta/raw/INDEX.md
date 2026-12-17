@@ -138,3 +138,7 @@
 - 2026-12-17 | ribeira-quay-relief-after.mp4 | 8 | Muro de granito do Cais da Ribeira com relevo por parallax e sombras próprias ao sol baixo da tarde, com as fachadas por cima, no mesmo caminho da câmara | 80d24e4
 - 2026-12-17 | ribeira-quay-relief-before-after.mp4 | 16 | Muro de granito do Cais da Ribeira antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da tarde | 80d24e4
 - 2026-12-17 | river-jetski-jumps-spray.mp4 | 12 | Mota de água nova no Douro a fundo, com curvas, saltos e a água atirada pelo jato | 23afe6e
+- 2026-12-17 | head-board-car-closeup.mp4 | 8 | De perto: entrar num carro, a cabeça acompanha o corpo sem rodar sobre si própria | df943a4
+- 2026-12-17 | head-board-car.mp4 | 8 | Entrar num carro vazio com a cabeça estável, vista da câmara do jogo | df943a4
+- 2026-12-17 | head-carjack.mp4 | 8 | Roubo do carro com a cabeça estável ao sentar | df943a4
+- 2026-12-17 | head-bike.mp4 | 7 | Subir para a mota com a cabeça estável e a volta sem pressa | df943a4
