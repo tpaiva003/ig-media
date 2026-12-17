@@ -151,3 +151,6 @@
 - 2026-12-17 | fernandine-wall-relief-before.mp4 | 6 | Muralha Fernandina no troço de Santa Clara, junto aos Guindais, sem relevo, a câmara a subir rente à pedra ao sol baixo da tarde | 80d24e4
 - 2026-12-17 | fernandine-wall-relief-after.mp4 | 6 | Muralha Fernandina no troço de Santa Clara, junto aos Guindais, com relevo por parallax e sombras próprias na pedra e no chão, no mesmo caminho da câmara | 80d24e4
 - 2026-12-17 | fernandine-wall-relief-before-after.mp4 | 12 | Muralha Fernandina junto aos Guindais antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da tarde | 80d24e4
+- 2026-12-17 | bolsa-palace-relief-before.mp4 | 6 | Fachada principal de granito do Palácio da Bolsa sem relevo, virada para a Praça do Infante, ao sol baixo da manhã, a câmara a deslizar ao longo das arcadas | 39f7552
+- 2026-12-17 | bolsa-palace-relief-after.mp4 | 6 | Fachada principal de granito do Palácio da Bolsa com relevo por parallax e sombras próprias ao sol baixo da manhã, no mesmo caminho da câmara ao longo das arcadas | 39f7552
+- 2026-12-17 | bolsa-palace-relief-before-after.mp4 | 12 | Fachada principal do Palácio da Bolsa antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da manhã | 39f7552
