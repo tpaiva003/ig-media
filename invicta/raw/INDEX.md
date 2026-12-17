@@ -134,3 +134,6 @@
 - 2026-12-17 | board-empty-car-after.mp4 | 8 | Depois: o jogador para atrás da porta, abre-a, entra e a câmara desliza para trás do carro | f206643
 - 2026-12-17 | carjack-board-after.mp4 | 8 | Depois: roubo do carro, o ladrão puxa o condutor e entra sem saltos | f206643
 - 2026-12-17 | bike-board-after.mp4 | 7 | Depois: subir para a mota, a perna passa por cima do selim sem saltos | f206643
+- 2026-12-17 | ribeira-quay-relief-before.mp4 | 8 | Muro de granito do Cais da Ribeira sem relevo, com as fachadas por cima, ao sol baixo da tarde, a câmara a deslizar ao longo do muro junto à água | 80d24e4
+- 2026-12-17 | ribeira-quay-relief-after.mp4 | 8 | Muro de granito do Cais da Ribeira com relevo por parallax e sombras próprias ao sol baixo da tarde, com as fachadas por cima, no mesmo caminho da câmara | 80d24e4
+- 2026-12-17 | ribeira-quay-relief-before-after.mp4 | 16 | Muro de granito do Cais da Ribeira antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da tarde | 80d24e4
