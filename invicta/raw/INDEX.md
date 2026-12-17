@@ -148,3 +148,6 @@
 - 2026-12-17 | se-cathedral-relief-before.mp4 | 6 | Fachada de granito da Sé do Porto sem relevo, de perto junto à torre sul ao sol baixo da tarde, a câmara a deslizar ao longo da pedra | 80d24e4
 - 2026-12-17 | se-cathedral-relief-after.mp4 | 6 | Fachada de granito da Sé do Porto com relevo por parallax e sombras próprias ao sol baixo da tarde, no mesmo caminho da câmara junto à torre sul | 80d24e4
 - 2026-12-17 | se-cathedral-relief-before-after.mp4 | 12 | Fachada de granito da Sé do Porto antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da tarde | 80d24e4
+- 2026-12-17 | fernandine-wall-relief-before.mp4 | 6 | Muralha Fernandina no troço de Santa Clara, junto aos Guindais, sem relevo, a câmara a subir rente à pedra ao sol baixo da tarde | 80d24e4
+- 2026-12-17 | fernandine-wall-relief-after.mp4 | 6 | Muralha Fernandina no troço de Santa Clara, junto aos Guindais, com relevo por parallax e sombras próprias na pedra e no chão, no mesmo caminho da câmara | 80d24e4
+- 2026-12-17 | fernandine-wall-relief-before-after.mp4 | 12 | Muralha Fernandina junto aos Guindais antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da tarde | 80d24e4
