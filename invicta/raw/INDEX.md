@@ -129,3 +129,4 @@
 - 2026-12-17 | river-jetski-rider.mp4 | 12 | Mota de água com o condutor montado a subir o Douro de manhã, com a esteira, Gaia e o teleférico ao fundo | 1795f09
 - 2026-12-16 | mission-banner-driving-ribeira-riverside.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na Rua do Infante Dom Henrique, junto ao rio na Ribeira, com o terreno LiDAR | 501ebeb
 - 2026-12-17 | quay-wall-relief-parallax-pan.mp4 | 4 | Muro de granito do cais com relevo por parallax e sombras próprias ao sol baixo, a câmara a deslizar ao longo dele numa cena de teste | ef38475
+- 2026-12-17 | police-witnesses-explainer.mp4 | 51 | Vídeo animado: fuga à polícia na Ribeira vista de cima e explicação das testemunhas, da descrição do suspeito e do cadastro | 985513d
