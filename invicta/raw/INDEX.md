@@ -130,3 +130,7 @@
 - 2026-12-16 | mission-banner-driving-ribeira-riverside.mp4 | 14 | Letreiro de missão cumprida a aparecer enquanto se conduz na Rua do Infante Dom Henrique, junto ao rio na Ribeira, com o terreno LiDAR | 501ebeb
 - 2026-12-17 | quay-wall-relief-parallax-pan.mp4 | 4 | Muro de granito do cais com relevo por parallax e sombras próprias ao sol baixo, a câmara a deslizar ao longo dele numa cena de teste | ef38475
 - 2026-12-17 | police-witnesses-explainer.mp4 | 51 | Vídeo animado: fuga à polícia na Ribeira vista de cima e explicação das testemunhas, da descrição do suspeito e do cadastro | 985513d
+- 2026-12-17 | board-empty-car-before.mp4 | 6 | Antes: entrar num carro vazio, com a porta a atravessar o corpo e a câmara a cortar | 6d1130d
+- 2026-12-17 | board-empty-car-after.mp4 | 8 | Depois: o jogador para atrás da porta, abre-a, entra e a câmara desliza para trás do carro | f206643
+- 2026-12-17 | carjack-board-after.mp4 | 8 | Depois: roubo do carro, o ladrão puxa o condutor e entra sem saltos | f206643
+- 2026-12-17 | bike-board-after.mp4 | 7 | Depois: subir para a mota, a perna passa por cima do selim sem saltos | f206643
