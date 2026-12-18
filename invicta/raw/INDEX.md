@@ -154,3 +154,4 @@
 - 2026-12-17 | bolsa-palace-relief-before.mp4 | 6 | Fachada principal de granito do Palácio da Bolsa sem relevo, virada para a Praça do Infante, ao sol baixo da manhã, a câmara a deslizar ao longo das arcadas | 39f7552
 - 2026-12-17 | bolsa-palace-relief-after.mp4 | 6 | Fachada principal de granito do Palácio da Bolsa com relevo por parallax e sombras próprias ao sol baixo da manhã, no mesmo caminho da câmara ao longo das arcadas | 39f7552
 - 2026-12-17 | bolsa-palace-relief-before-after.mp4 | 12 | Fachada principal do Palácio da Bolsa antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da manhã | 39f7552
+- 2026-12-18 | clerigos-tower-flyby.mp4 | 8 | Volta de câmara à Torre dos Clérigos nova, com as varandas, os relógios do campanário e a cúpula, e a cidade ao fundo ao sol baixo da tarde | 5f5ecf4
