@@ -158,3 +158,4 @@
 - 2026-12-20 | carjack-victim-hurt-limp.mp4 | 24 | Vítima de um roubo de carro fica magoada no chão, levanta-se devagar e vai-se embora a coxear | 4641891
 - 2026-12-20 | carjack-victim-angry-rant.mp4 | 15 | Vítima de um roubo de carro levanta-se e gesticula furiosa contra o ladrão | 4641891
 - 2026-12-20 | car-get-out-door-shut.mp4 | 6 | Sair do carro com animação: a porta abre, a pessoa levanta-se, recua e a porta fecha | 4641891
+- 2026-12-20 | carjack-victim-chases-and-takes-car-back.mp4 | 25 | Vítima corre atrás do carro roubado a bater no vidro e, quando o carro para, tira o ladrão e vai-se embora nele | afba974
