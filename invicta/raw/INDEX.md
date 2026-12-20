@@ -155,3 +155,6 @@
 - 2026-12-17 | bolsa-palace-relief-after.mp4 | 6 | Fachada principal de granito do Palácio da Bolsa com relevo por parallax e sombras próprias ao sol baixo da manhã, no mesmo caminho da câmara ao longo das arcadas | 39f7552
 - 2026-12-17 | bolsa-palace-relief-before-after.mp4 | 12 | Fachada principal do Palácio da Bolsa antes e depois do relevo por parallax, o mesmo caminho da câmara ao sol baixo da manhã | 39f7552
 - 2026-12-18 | clerigos-tower-flyby.mp4 | 8 | Volta de câmara à Torre dos Clérigos nova, com as varandas, os relógios do campanário e a cúpula, e a cidade ao fundo ao sol baixo da tarde | 5f5ecf4
+- 2026-12-20 | carjack-victim-hurt-limp.mp4 | 24 | Vítima de um roubo de carro fica magoada no chão, levanta-se devagar e vai-se embora a coxear | 4641891
+- 2026-12-20 | carjack-victim-angry-rant.mp4 | 15 | Vítima de um roubo de carro levanta-se e gesticula furiosa contra o ladrão | 4641891
+- 2026-12-20 | car-get-out-door-shut.mp4 | 6 | Sair do carro com animação: a porta abre, a pessoa levanta-se, recua e a porta fecha | 4641891
