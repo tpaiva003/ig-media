@@ -159,3 +159,6 @@
 - 2026-12-20 | carjack-victim-angry-rant.mp4 | 15 | Vítima de um roubo de carro levanta-se e gesticula furiosa contra o ladrão | 4641891
 - 2026-12-20 | car-get-out-door-shut.mp4 | 6 | Sair do carro com animação: a porta abre, a pessoa levanta-se, recua e a porta fecha | 4641891
 - 2026-12-20 | carjack-victim-chases-and-takes-car-back.mp4 | 25 | Vítima corre atrás do carro roubado a bater no vidro e, quando o carro para, tira o ladrão e vai-se embora nele | afba974
+- 2026-12-20 | fernandine-wall-relief-before-v2.mp4 | 6 | Muralha Fernandina no troço de Santa Clara, junto aos Guindais, sem relevo, a câmara a subir rente à pedra ao sol baixo da tarde (segunda versão) | aeb966d
+- 2026-12-20 | fernandine-wall-relief-after-v2.mp4 | 6 | Muralha Fernandina junto aos Guindais com juntas largas e fundas, blocos em fiadas e sombras próprias, no mesmo caminho da câmara (segunda versão) | aeb966d
+- 2026-12-20 | fernandine-wall-relief-before-after-v2.mp4 | 12 | Muralha Fernandina junto aos Guindais antes e depois do relevo com juntas largas, o mesmo caminho da câmara ao sol baixo da tarde (segunda versão) | aeb966d
