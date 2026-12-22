@@ -1,0 +1,131 @@
+{
+ "id": "FW-016",
+ "brand": "fwc",
+ "label": "Reforma e pensões",
+ "accent": "#8B5CF6",
+ "accent_text": "#C4B1FA",
+ "accent_fg": "#FFFFFF",
+ "caption": "Mais um ano a trabalhar depois da idade da reforma pode valer +12% de pensão, para sempre. Ou só +4%. Depende de um número que já estás a construir hoje: os anos de descontos.\n\nA bonificação por cada mês a mais: 0,33% com 15 a 24 anos de descontos, 0,5% com 25 a 34, 0,65% com 35 a 39 e 1% com 40 ou mais.\n\nExemplo com uma pensão de 900 €: um ano depois, passa a 1 008 € com 40 anos de descontos, mas só a 935,64 € com 20.\n\nE há a outra metade da conta: nesse ano não recebes pensão, ou seja, 14 × 900 € = 12 600 €. Com 40 anos de descontos, o aumento paga isso em cerca de 8 anos. Com 20, em cerca de 25. (Sem contar o salário desse ano, os impostos nem as atualizações da pensão.)\n\nTrês limites: só contam meses com descontos registados, só até aos 70 anos, e a pensão bonificada tem um teto de 92% da melhor remuneração de referência.\n\nO que fazer hoje: entra na Segurança Social Direta, abre a tua carreira contributiva e procura meses sem descontos que deviam lá estar. Os anos que contam são os de agora.\n\nGuarda para fazer a conta e envia aos teus pais: para eles, esta decisão é já.\n\nSabes quantos anos de descontos tens? 👇\n\nFontes: Segurança Social, Guia Prático da Pensão de Velhice (21/05/2026); Decreto-Lei n.º 187/2007. Idade normal: 66 anos e 9 meses em 2026, 66 anos e 11 meses em 2027.\n\nConteúdo educativo, não é recomendação financeira. Exemplo ilustrativo.\n\n#financialwellnessclub #reforma #pensoes #literaciafinanceira",
+ "slides": [
+  {
+   "kicker": "Reforma",
+   "size": "m",
+   "title": "Mais um ano a trabalhar depois da reforma: *+12%* ou só +4%.",
+   "text": "Depende de um número que já estás a construir hoje.",
+   "chips": [
+    "40 anos de descontos: +12%",
+    "20 anos: +4%"
+   ]
+  },
+  {
+   "kicker": "A resposta",
+   "title": "O número: os *anos* de descontos.",
+   "ui": {
+    "title": "aumento por cada mês depois da idade",
+    "rows": [
+     [
+      "15 a 24 anos de descontos",
+      "0,33%"
+     ],
+     [
+      "25 a 34 anos",
+      "0,5%"
+     ],
+     [
+      "35 a 39 anos",
+      "0,65%"
+     ],
+     [
+      "40 anos ou mais",
+      "1%"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Exemplo ilustrativo",
+   "title": "Pensão de 900 €, *um ano* depois.",
+   "ui": {
+    "title": "anos de descontos e nova pensão",
+    "rows": [
+     [
+      "20 anos",
+      "935,64 €"
+     ],
+     [
+      "30 anos",
+      "954 €"
+     ],
+     [
+      "37 anos",
+      "970,20 €"
+     ],
+     [
+      "40 anos",
+      "1 008 €"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "A conta que falta",
+   "title": "Nesse ano, não recebes *12 600 €*.",
+   "text": "São 14 pensões de 900 €. Com poucos anos de descontos, quase não compensa.",
+   "ui": {
+    "title": "tempo até o aumento pagar esse ano",
+    "rows": [
+     [
+      "Com 40 anos de descontos",
+      "cerca de 8 anos"
+     ],
+     [
+      "Com 20 anos",
+      "cerca de 25 anos"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "O que vale para todos",
+   "title": "Os anos que contam são *os de agora*.",
+   "steps": [
+    [
+     "Só meses com descontos",
+     "Os que não estão registados ficam de fora."
+    ],
+    [
+     "Só até aos 70 anos",
+     "Depois, o aumento para."
+    ],
+    [
+     "Com teto",
+     "92% da melhor remuneração de referência."
+    ]
+   ]
+  },
+  {
+   "kicker": "Faz hoje",
+   "title": "Vê quantos *anos* tens.",
+   "steps": [
+    [
+     "Entra na Segurança Social Direta",
+     "Com a chave móvel digital ou a tua senha."
+    ],
+    [
+     "Abre a carreira contributiva",
+     "Estão lá os meses registados, ano a ano."
+    ],
+    [
+     "Procura buracos",
+     "Meses sem descontos que deviam lá estar."
+    ]
+   ]
+  },
+  {
+   "kicker": "Antes de fechares",
+   "title": "Envia aos teus pais. Para eles, a conta é *já*.",
+   "text": "Sabes quantos anos de descontos tens? Conta nos comentários.",
+   "cta": "Guarda para fazer a conta"
+  }
+ ]
+}
