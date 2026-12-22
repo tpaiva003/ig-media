@@ -1,9 +1,85 @@
-{"id":"IN-034","mood":"upbeat","segments":[
- {"src":"/home/claude/var/in34/cover.mp4","start":0,"dur":1.4,"title":[]},
- {"src":"/home/claude/ig-media/invicta/raw/2026-12-08/versions/version-01-phase1-viewer-dusk-timelapse.mp4","start":0.5,"dur":1.9,"kicker":"4 DE DEZEMBRO","title":["Há 3 semanas, o Porto","no jogo era isto."],"size":62},
- {"src":"/home/claude/ig-media/invicta/raw/2026-12-11/river-bridge-after.mp4","start":2,"dur":2.2,"kicker":"HOJE","title":["Hoje é isto."],"size":70},
- {"src":"/home/claude/ig-media/invicta/raw/2026-12-17/luiz-bridge-pier-relief-after.mp4","start":2,"dur":1.6,"title":["Os pilares da ponte,","pedra a pedra."],"size":62},
- {"src":"/home/claude/ig-media/invicta/raw/2026-12-12/santa-catarina-paving-after.mp4","start":3,"dur":1.8,"title":["A calçada de","Santa Catarina."],"size":62},
- {"src":"/home/claude/ig-media/invicta/raw/2026-12-17/bolsa-palace-relief-after.mp4","start":1,"dur":1.6,"title":["O Palácio da Bolsa."],"size":62},
- {"src":"/home/claude/ig-media/invicta/raw/2026-12-17/se-cathedral-relief-after.mp4","start":1,"dur":1.6,"title":["E a Sé."],"size":70}],
- "end":{"title":["O que queres no Porto","do jogo em 2027?"],"dur":2.3}}
+{
+ "id": "IN-034",
+ "mood": "upbeat",
+ "segments": [
+  {
+   "src": "/home/claude/var/in34/cover.mp4",
+   "start": 0,
+   "dur": 1.4,
+   "title": []
+  },
+  {
+   "src": "/home/claude/ig-media/invicta/raw/2026-12-08/versions/version-01-phase1-viewer-dusk-timelapse.mp4",
+   "start": 0.5,
+   "dur": 1.9,
+   "kicker": "4 DE DEZEMBRO",
+   "title": [
+    "Há 3 semanas, o Porto",
+    "no jogo era isto."
+   ],
+   "size": 62
+  },
+  {
+   "src": "/home/claude/ig-media/invicta/raw/2026-12-11/river-bridge-after.mp4",
+   "start": 1.5,
+   "dur": 2.6,
+   "kicker": "HOJE",
+   "title": [
+    "Hoje é isto."
+   ],
+   "size": 70,
+   "label": "Água com reflexos e ondulação"
+  },
+  {
+   "src": "/home/claude/ig-media/invicta/raw/2026-12-17/luiz-bridge-pier-relief-after.mp4",
+   "start": 1.5,
+   "dur": 2.6,
+   "zoom": 1.3,
+   "title": [
+    "Os pilares da ponte,",
+    "pedra a pedra."
+   ],
+   "size": 62,
+   "label": "Relevo em cada pedra"
+  },
+  {
+   "src": "/home/claude/ig-media/invicta/raw/2026-12-12/santa-catarina-paving-before-after.mp4",
+   "start": 2,
+   "dur": 2.8,
+   "title": [
+    "Santa Catarina:",
+    "antes e depois."
+   ],
+   "size": 62,
+   "label": "O desenho real da calçada"
+  },
+  {
+   "src": "/home/claude/ig-media/invicta/raw/2026-12-17/bolsa-palace-relief-after.mp4",
+   "start": 0.8,
+   "dur": 2.4,
+   "zoom": 1.3,
+   "title": [
+    "O Palácio da Bolsa."
+   ],
+   "size": 62,
+   "label": "Fachada com relevo"
+  },
+  {
+   "src": "/home/claude/ig-media/invicta/raw/2026-12-17/se-cathedral-relief-after.mp4",
+   "start": 1,
+   "dur": 2.4,
+   "title": [
+    "E a Sé."
+   ],
+   "size": 70,
+   "label": "Granito com volume"
+  }
+ ],
+ "end": {
+  "title": [
+   "O que queres no Porto",
+   "do jogo em 2027?"
+  ],
+  "dur": 2.3
+ }
+}
