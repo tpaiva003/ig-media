@@ -34,13 +34,13 @@
    "src": "/home/claude/ig-media/invicta/raw/2026-12-17/luiz-bridge-pier-relief-after.mp4",
    "start": 1.5,
    "dur": 2.6,
-   "zoom": 1.3,
    "title": [
     "Os pilares da ponte,",
     "pedra a pedra."
    ],
    "size": 62,
-   "label": "Relevo em cada pedra"
+   "label": "Relevo em cada pedra",
+   "fgh": 680
   },
   {
    "src": "/home/claude/ig-media/invicta/raw/2026-12-12/santa-catarina-paving-before-after.mp4",
@@ -57,12 +57,12 @@
    "src": "/home/claude/ig-media/invicta/raw/2026-12-17/bolsa-palace-relief-after.mp4",
    "start": 0.8,
    "dur": 2.4,
-   "zoom": 1.3,
    "title": [
     "O Palácio da Bolsa."
    ],
    "size": 62,
-   "label": "Fachada com relevo"
+   "label": "Fachada com relevo",
+   "fgh": 680
   },
   {
    "src": "/home/claude/ig-media/invicta/raw/2026-12-17/se-cathedral-relief-after.mp4",
@@ -72,7 +72,8 @@
     "E a Sé."
    ],
    "size": 70,
-   "label": "Granito com volume"
+   "label": "Granito com volume",
+   "fgh": 680
   }
  ],
  "end": {

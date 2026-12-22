@@ -39,6 +39,10 @@ def main():
             fh=min(int(h*W/w)//2*2,1300); y0=max((H-fh)//2,430) if fh<=1260 else (H-fh)//2
             fc=(f"[0:v]fps=30,split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=28:4,eq=brightness=-0.12[bg];"
                 f"[b]scale={W}:-2,crop={W}:{fh}[fg];[bg][fg]overlay=0:{y0},setsar=1[v0]")
+        elif s.get('fgh'):
+            g=int(s['fgh'])//2*2
+            fc=(f"[0:v]fps=30,split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=28:4,eq=brightness=-0.12[bg];"
+                f"[b]scale=-2:{g},crop={W}:{g}:(iw-{W})/2+{xo}:0[fg];[bg][fg]overlay=0:{(H-g)//2},setsar=1[v0]")
         else:
             fc=(f"[0:v]fps=30,split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=28:4,eq=brightness=-0.12[bg];"
                 f"[b]scale=-2:{int(FGH*s.get('zoom',1))//2*2},crop={W}:{FGH}:(iw-{W})/2+{xo}:(ih-{FGH})/2[fg];[bg][fg]overlay=0:{(H-FGH)//2},setsar=1[v0]")
