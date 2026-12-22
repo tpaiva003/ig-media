@@ -1,0 +1,58 @@
+[
+ {
+  "id": "NV-004",
+  "mp4": "onervo/NV-004.mp4",
+  "brand": "onervo",
+  "texts": [
+   "Dás 10%\nde desconto.",
+   "Quanto tens de\nvender a mais?",
+   "Exemplo ilustrativo",
+   "Vendes a 100 €.",
+   "Custa-te 80 €.",
+   "0 €",
+   "ganhas por unidade",
+   "Com 10% de desconto:",
+   "10 €",
+   "Metade.",
+   "Para ganhar o mesmo,\nvendes",
+   "o dobro.",
+   "Vendas a mais, por margem",
+   "E há pior.",
+   "Das subidas de\npreço planeadas,",
+   "só metade",
+   "chega ao cliente.",
+   "Simon-Kucher, Global Pricing Study 2025",
+   "O resto fica\npelo caminho.",
+   "Desconto?\nFaz a *conta.*",
+   "onervo.pt",
+   "Qual foi o último desconto que deste a olho?",
+   "Margem de 20% +100%",
+   "Margem de 30% +50%",
+   "Margem de 40% +33%",
+   "Margem de 50% +25%"
+  ],
+  "caption": "Um desconto de 10% pode obrigar-te a vender o dobro para ganhar o mesmo.\n\nA conta, num exemplo ilustrativo: vendes a 100 € um produto que te custa 80 €. Ganhas 20 €. Com 10% de desconto vendes a 90 € e ganhas 10 €. Metade da margem, por isso precisas do dobro das unidades. Com 30% de margem são mais 50% de vendas; com 50%, mais 25%.\n\nE o preço que se decide raramente é o que se cobra: no Global Pricing Study 2025 da Simon-Kucher, com mais de 2 000 empresas, só cerca de metade dos aumentos de preço planeados chegou mesmo ao cliente.\n\nAntes do próximo desconto, vê a margem desse produto e quantas unidades a mais ele te obriga a vender.\n\nQual foi o último desconto que deste sem fazer esta conta? 👇\n\nExemplo ilustrativo. Música original. Fonte: Simon-Kucher, State of Pricing 2025 (Global Pricing Study 2025).\n#onervo #pme #precos #gestao",
+  "math": [
+   [
+    "(20-10)/10",
+    1.0,
+    0
+   ],
+   [
+    "(30/20)-1",
+    0.5,
+    0
+   ],
+   [
+    "(40/30)-1",
+    0.333,
+    0.005
+   ],
+   [
+    "(50/40)-1",
+    0.25,
+    0
+   ]
+  ]
+ }
+]

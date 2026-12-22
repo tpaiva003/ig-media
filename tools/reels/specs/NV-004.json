@@ -1,0 +1,230 @@
+{
+ "id": "NV-004",
+ "style": "kinetic",
+ "duration": 24,
+ "music": "drive",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "space-grotesk-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "inter-latin-400-normal.woff2"
+   }
+  },
+  "bg": "#070707",
+  "fg": "#F2F2EE",
+  "accent": "#E5CF45",
+  "onAccent": "#070707",
+  "neg": "#F0746F",
+  "muted": "#9E9E98"
+ },
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 1.3,
+   "lines": [
+    {
+     "t": "Dás 10%\nde desconto.",
+     "k": "big"
+    }
+   ]
+  },
+  {
+   "t0": 1.3,
+   "t1": 2.6,
+   "lines": [
+    {
+     "t": "Quanto tens de\nvender a mais?",
+     "k": "mid"
+    }
+   ],
+   "anim": "shake"
+  },
+  {
+   "t0": 2.6,
+   "t1": 3.7,
+   "lines": [
+    {
+     "t": "Exemplo ilustrativo",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "Vendes a 100 €.",
+     "k": "big"
+    }
+   ]
+  },
+  {
+   "t0": 3.7,
+   "t1": 4.7,
+   "lines": [
+    {
+     "t": "Custa-te 80 €.",
+     "k": "big"
+    }
+   ]
+  },
+  {
+   "t0": 4.7,
+   "t1": 6.2,
+   "lines": [
+    {
+     "t": "0 €",
+     "k": "big",
+     "c": "accent",
+     "id": "cnt"
+    },
+    {
+     "t": "ganhas por unidade",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "anim": "count",
+   "count": {
+    "id": "cnt",
+    "to": 20,
+    "suffix": " €"
+   }
+  },
+  {
+   "t0": 6.2,
+   "t1": 7.6,
+   "lines": [
+    {
+     "t": "Com 10% de desconto:",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "10 €",
+     "k": "big",
+     "c": "neg"
+    }
+   ]
+  },
+  {
+   "t0": 7.6,
+   "t1": 8.7,
+   "lines": [
+    {
+     "t": "Metade.",
+     "k": "big"
+    }
+   ],
+   "bg": "accent"
+  },
+  {
+   "t0": 8.7,
+   "t1": 10.3,
+   "lines": [
+    {
+     "t": "Para ganhar o mesmo,\nvendes",
+     "k": "mid"
+    },
+    {
+     "t": "o dobro.",
+     "k": "big",
+     "c": "accent"
+    }
+   ]
+  },
+  {
+   "t0": 10.3,
+   "t1": 13.6,
+   "lines": [
+    {
+     "t": "Vendas a mais, por margem",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "anim": "list",
+   "rows": [
+    [
+     "Margem de 20%",
+     "+100%"
+    ],
+    [
+     "Margem de 30%",
+     "+50%"
+    ],
+    [
+     "Margem de 40%",
+     "+33%"
+    ],
+    [
+     "Margem de 50%",
+     "+25%"
+    ]
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 15.0,
+   "lines": [
+    {
+     "t": "E há pior.",
+     "k": "big"
+    }
+   ],
+   "bg": "accent"
+  },
+  {
+   "t0": 15.0,
+   "t1": 18.6,
+   "lines": [
+    {
+     "t": "Das subidas de\npreço planeadas,",
+     "k": "mid"
+    },
+    {
+     "t": "só metade",
+     "k": "big",
+     "c": "accent"
+    },
+    {
+     "t": "chega ao cliente.",
+     "k": "mid"
+    },
+    {
+     "t": "Simon-Kucher, Global Pricing Study 2025",
+     "k": "tx",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 18.6,
+   "t1": 20.0,
+   "lines": [
+    {
+     "t": "O resto fica\npelo caminho.",
+     "k": "mid",
+     "c": "neg"
+    }
+   ]
+  },
+  {
+   "t0": 20.0,
+   "t1": 24,
+   "lines": [
+    {
+     "t": "Desconto?\nFaz a *conta.*",
+     "k": "big"
+    },
+    {
+     "t": "onervo.pt",
+     "k": "sm"
+    },
+    {
+     "t": "Qual foi o último desconto que deste a olho?",
+     "k": "tx",
+     "c": "muted"
+    }
+   ]
+  }
+ ]
+}
