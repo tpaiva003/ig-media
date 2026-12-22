@@ -1,0 +1,67 @@
+{
+ "id": "FW-015",
+ "brand": "fwc",
+ "label": "Macro e economia",
+ "accent": "#306BEB",
+ "accent_text": "#86A6F5",
+ "accent_fg": "#FFFFFF",
+ "caption": "1 700 € por mês na Alemanha parece mais do que 1 500 € em Portugal. Por ano, em bruto, pode ser menos.\n\nCá, o salário paga-se 14 vezes: 1 500 € × 14 = 21 000 €.\nNum contrato alemão sem subsídio de Natal: 1 700 € × 12 = 20 400 €.\n(Exemplo ilustrativo.)\n\nNa Alemanha, o subsídio de Natal não é obrigatório por lei. Num inquérito de 2026 a cerca de 36 mil trabalhadores, 52% disseram recebê-lo: 78% com contrato coletivo, 42% sem.\n\nE cá também não era para todos. Até 1996 dependia da contratação coletiva de cada setor. Foi o Decreto-Lei 88/96 que o alargou a todos os trabalhadores.\n\nA regra para qualquer proposta: salário bruto mensal × número de pagamentos. Abaixo de 1 750 € por mês, uma proposta em 12 pagamentos paga menos do que 1 500 € em 14.\n\nDepois vem o resto: impostos, descontos e custo de vida. Esta conta é o primeiro filtro, não a decisão.\n\nJá te propuseram salário em 12 pagamentos? Conta nos comentários e envia a quem está a pensar emigrar. 👇\n\nFontes: Decreto-Lei n.º 88/96, de 3 de julho; Código do Trabalho, artigo 263.º; WSI, Fundação Hans Böckler, 13/11/2026 (inquérito online a 36 026 trabalhadores, entre novembro de 2025 e outubro de 2026, não representativo).\n\nConteúdo educativo, não é recomendação financeira.\n\n#financialwellnessclub #salarios #subsidiodenatal #literaciafinanceira",
+ "slides": [
+  {
+   "kicker": "Salários",
+   "title": "1 700 € na Alemanha podem pagar *menos* do que 1 500 € cá.",
+   "text": "Em bruto, por ano. Exemplo ilustrativo.",
+   "chips": [
+    "Portugal: 14 pagamentos",
+    "Alemanha: depende"
+   ]
+  },
+  {
+   "kicker": "A conta",
+   "title": "Quem ganha mais *por ano*?",
+   "text": "Portugal: 1 500 € × 14 = 21 000 €.\nAlemanha: 1 700 € × 12 = 20 400 €.",
+   "stat": {
+    "value": "600 €",
+    "caption": "a menos por ano na proposta alemã, sem subsídio de Natal. Exemplo ilustrativo."
+   }
+  },
+  {
+   "kicker": "Alemanha, 2026",
+   "title": "Lá, o subsídio de Natal *não é lei*.",
+   "stat": {
+    "value": "52%",
+    "caption": "dos inquiridos recebe. Com contrato coletivo, 78%. Sem ele, 42%."
+   }
+  },
+  {
+   "kicker": "Portugal, antes de 1996",
+   "title": "Cá também não era. Até *1996*.",
+   "text": "Dependia da contratação coletiva de cada setor. Uma lei alargou-o a todos os trabalhadores.",
+   "chips": [
+    "Decreto-Lei 88/96, de 3 de julho"
+   ]
+  },
+  {
+   "kicker": "A regra",
+   "title": "Compara sempre *por ano*.",
+   "text": "E pergunta se o 13.º é garantido por contrato ou só uma prática da empresa.",
+   "formula": "salário bruto mensal\n× número de pagamentos\n= salário anual"
+  },
+  {
+   "kicker": "Atenção",
+   "title": "Bruto não é *líquido*.",
+   "text": "Impostos, descontos e custo de vida mudam a conta. Esta é o primeiro filtro, não a decisão.",
+   "chips": [
+    "Impostos",
+    "Descontos",
+    "Custo de vida"
+   ]
+  },
+  {
+   "kicker": "Antes de aceitares",
+   "title": "Pergunta sempre: *14 ou 12*?",
+   "text": "Já te propuseram salário em 12 pagamentos? Conta nos comentários.",
+   "cta": "Envia a quem pensa emigrar"
+  }
+ ]
+}
