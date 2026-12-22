@@ -1,0 +1,131 @@
+{
+ "id": "RA-009",
+ "brand": "rachar",
+ "label": "Lado a lado",
+ "caption": "Comparámos o Rachar com o Splitwise, só com o que cada um diz no próprio site. Em dois pontos, perdemos.\n\nDepois das festas vem sempre a pergunta: quem deve a quem? As duas apps respondem a isso. Por isso comparámos o resto, em 6 rondas.\n\n1. Dividir: empate. As duas fazem partes iguais, percentagens, valores exatos, quotas e despesas recorrentes.\n2. Extratos: ponto para o Rachar. No Splitwise, ligar um cartão é do plano Pro e só nos Estados Unidos. O Rachar lê o Excel ou CSV do teu banco e o PDF do cartão de crédito.\n3. Anúncios: ponto para o Rachar. No Splitwise, a versão sem anúncios é a Pro. O Rachar não tem anúncios.\n4. Tudo num sítio: ponto para o Rachar. Despesas, contas, investimentos e crédito à habitação no mesmo ecrã. O Splitwise dedica-se a dividir despesas.\n5. Sem internet: ponto para o Splitwise, que regista despesas offline. No Rachar ainda está a caminho.\n6. Várias moedas: ponto para o Splitwise, que aceita mais de 100 moedas. O Rachar ainda não converte moedas nas despesas.\n\nResultado: 3 a 2. Numa viagem lá fora, o Splitwise serve melhor. Para a casa toda, foi para isso que fizemos o Rachar.\n\nO que te faz mais falta numa app destas? 👇\n\nInformação recolhida a 20/12/2026 em splitwise.com/pro, na página do Splitwise na App Store e em rachar.pt. Splitwise é uma marca da Splitwise, Inc., sem ligação ao Rachar.\n\n#rachar #dividircontas #financaspessoais #casapartilhada",
+ "slides": [
+  {
+   "kicker": "Splitwise e Rachar, lado a lado",
+   "size": "m",
+   "title": "Comparámos com o Splitwise. Em *dois* pontos, perdemos.",
+   "text": "Só factos dos dois sites, recolhidos a 20/12/2026.",
+   "chips": [
+    "Dividir",
+    "Extratos",
+    "Anúncios",
+    "Tudo num sítio",
+    "Offline",
+    "Moedas"
+   ]
+  },
+  {
+   "kicker": "Porque comparámos",
+   "title": "Depois das festas: *quem deve a quem*?",
+   "text": "As duas apps respondem a isto. Por isso comparámos o resto, em 6 rondas.",
+   "ui": {
+    "title": "contas das festas, exemplo ilustrativo",
+    "rows": [
+     [
+      "Jantar de Natal",
+      "120 €"
+     ],
+     [
+      "Prendas",
+      "85 €"
+     ],
+     [
+      "Quem deve a quem",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Ronda 1 de 6 · 0 a 0",
+   "title": "Dividir: *empate*.",
+   "ui": {
+    "title": "splitwise e rachar",
+    "rows": [
+     [
+      "Partes iguais",
+      "as duas"
+     ],
+     [
+      "Percentagens e quotas",
+      "as duas"
+     ],
+     [
+      "Valores exatos",
+      "as duas"
+     ],
+     [
+      "Despesas recorrentes",
+      "as duas"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Ronda 2 de 6 · Rachar 1, Splitwise 0",
+   "title": "Extratos: ponto para o *Rachar*.",
+   "steps": [
+    [
+     "Splitwise",
+     "Liga um cartão no plano Pro, só nos Estados Unidos."
+    ],
+    [
+     "Rachar",
+     "Lê Excel e CSV do banco e o PDF do cartão de crédito."
+    ]
+   ]
+  },
+  {
+   "kicker": "Ronda 3 de 6 · Rachar 2, Splitwise 0",
+   "title": "Anúncios: ponto para o *Rachar*.",
+   "steps": [
+    [
+     "Splitwise",
+     "Sem anúncios só no plano Pro."
+    ],
+    [
+     "Rachar",
+     "Sem anúncios."
+    ]
+   ]
+  },
+  {
+   "kicker": "Ronda 4 de 6 · Rachar 3, Splitwise 0",
+   "title": "Tudo num sítio: ponto para o *Rachar*.",
+   "steps": [
+    [
+     "Splitwise",
+     "Dedica-se a dividir despesas."
+    ],
+    [
+     "Rachar",
+     "Despesas, contas, investimentos e crédito à habitação."
+    ]
+   ]
+  },
+  {
+   "kicker": "Rondas 5 e 6 · Rachar 3, Splitwise 2",
+   "title": "Aqui ganha o *Splitwise*.",
+   "steps": [
+    [
+     "Sem internet",
+     "O Splitwise regista offline. No Rachar, está a caminho."
+    ],
+    [
+     "Várias moedas",
+     "O Splitwise aceita mais de 100. O Rachar ainda não converte."
+    ]
+   ]
+  },
+  {
+   "kicker": "O veredicto",
+   "title": "Viagem lá fora? Splitwise. A casa toda? *Rachar*.",
+   "text": "Ou as duas, cada uma no seu sítio.",
+   "cta": "Envia a quem divide contas contigo"
+  }
+ ]
+}
