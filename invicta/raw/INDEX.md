@@ -173,3 +173,4 @@
 - 2026-12-23 | real-vs-game-luiz-bridge-ribeira.mp4 | 6 | Ponte Luiz I e Ribeira vistas de Gaia, junto ao tabuleiro de cima, no enquadramento da foto real | e86b6b0
 - 2026-12-23 | real-vs-game-bolsa-palace.mp4 | 6 | Palácio da Bolsa visto do jardim da Praça do Infante, no enquadramento da foto real | e86b6b0
 - 2026-12-23 | real-vs-game-se-cathedral.mp4 | 6 | Sé do Porto vista do Terreiro da Sé, a olhar para as duas torres e a rosácea, no enquadramento da foto real | e86b6b0
+- 2026-12-23 | metro-ride-dragao-bolhao.mp4 | 10 | Apanhar o metro no Dragão: desces a escada, o ecrã escurece e sais no Bolhão | bf7491c
