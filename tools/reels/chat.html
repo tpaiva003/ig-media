@@ -99,7 +99,7 @@ S.scenes.forEach((sc,si)=>{
       if(typeof body==='object'){const l=body.link; const th=S.theme.preview||{};
         b=`<div class="b lnk">${l?`<div class="lp"><div class="img" style="background:${th.bg}"><div class="w" style="font-family:ET;color:${th.fg}">${hl(l.brand)}</div><div class="s" style="font-family:EB;color:${th.muted}">${esc(l.sub||'')}</div></div><div class="tx"><div class="tt">${esc(l.title)}</div><div class="dd">${esc(l.desc||'')}</div><div class="dm">${esc(l.domain)}</div></div></div>`:''}<div class="body">${l?`<a>${esc(l.domain)}</a><br>`:''}${esc(body.text||'')}${(body.rows||[]).map((r,k)=>`<div class="rw" data-k="${k}">${esc(r)}</div>`).join('')}${tmh}</div></div>`;}
       else b=`<div class="b">${(sc.group&&!out&&first)?`<div class="who" style="color:${p.color||'#06A77D'}">${esc(who)}</div>`:''}${esc(body)}${tmh}</div>`;
-      d.innerHTML=((sc.group&&!out&&first)?`<div class="av" style="${AV(p)}"></div>`:'')+b;}
+      d.innerHTML=((sc.group&&!out&&first)?`<div class="av" style="${AV(p)}">${p.initials?`<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font:500 40px R;color:#fff">${esc(p.initials)}</div>`:''}</div>`:'')+b;}
     L.appendChild(d); items.push({el:d,t:m[0],tm:m[3],typing:false,obj:typeof body==='object'?body:null});});
   scenes.push({el,sc,L,items,sub:el.querySelector('.gsub')});
 });

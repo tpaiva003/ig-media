@@ -1,0 +1,220 @@
+{
+ "id": "SS-026",
+ "style": "chat",
+ "duration": 24.6,
+ "music": "drive",
+ "me": "Eu",
+ "clock": "12:46",
+ "note": "Baseado num erro real. Conversa ilustrativa.",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "poppins-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "dm-sans-latin-400-normal.woff2"
+   },
+   "OV": {
+    "file": "poppins-latin-700-normal.woff2"
+   }
+  },
+  "endBg": "#0C0614",
+  "endFg": "#F0EEF5",
+  "endAccent": "#FF6B35",
+  "endMuted": "#8B82A0",
+  "endHlCss": "background:linear-gradient(135deg,#FF6B35,#FF3366);-webkit-background-clip:text;background-clip:text;color:transparent",
+  "preview": {
+   "bg": "#0C0614",
+   "fg": "#F0EEF5",
+   "muted": "#8B82A0",
+   "accent": "#FF6B35"
+  },
+  "endSize": 96
+ },
+ "people": {
+  "Automação 1": {
+   "color": "#E5730B",
+   "initials": "1"
+  },
+  "Automação 2": {
+   "color": "#7B4BD4",
+   "initials": "2"
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "group": true,
+   "title": "As minhas automações 🤖",
+   "sub": "Automação 1, Automação 2, Eu",
+   "avatar": {
+    "color": "#E5482E",
+    "initials": "🤖"
+   },
+   "typing": [
+    [
+     1.1,
+     1.6,
+     "Automação 2"
+    ],
+    [
+     2.3,
+     2.8,
+     "Automação 1"
+    ],
+    [
+     3.4,
+     3.9,
+     "Automação 2"
+    ],
+    [
+     4.5,
+     5.0,
+     "Automação 1"
+    ],
+    [
+     5.6,
+     6.1,
+     "Automação 2"
+    ],
+    [
+     8.1,
+     8.6,
+     "Automação 1"
+    ],
+    [
+     9.2,
+     9.7,
+     "Automação 2"
+    ],
+    [
+     15.8,
+     16.3,
+     "Automação 1"
+    ],
+    [
+     18.1,
+     18.6,
+     "Automação 2"
+    ]
+   ],
+   "items": [
+    [
+     0.2,
+     "chip",
+     "HOJE"
+    ],
+    [
+     0.5,
+     "Automação 1",
+     "li a folha. a linha 83 está vazia",
+     "12:46"
+    ],
+    [
+     1.7,
+     "Automação 2",
+     "eu também li. a 83 está vazia",
+     "12:46"
+    ],
+    [
+     2.9,
+     "Automação 1",
+     "então vou escrever na 83",
+     "12:46"
+    ],
+    [
+     4.0,
+     "Automação 2",
+     "e eu na 83",
+     "12:46"
+    ],
+    [
+     5.1,
+     "Automação 1",
+     "feito ✅",
+     "12:47"
+    ],
+    [
+     6.2,
+     "Automação 2",
+     "feito ✅ zero erros",
+     "12:47"
+    ],
+    [
+     7.2,
+     "chip",
+     "MAIS TARDE"
+    ],
+    [
+     7.5,
+     "Eu",
+     "onde está o trabalho que estava na linha 83?",
+     "18:05"
+    ],
+    [
+     8.7,
+     "Automação 1",
+     "escrevi lá. não deu erro",
+     "18:05"
+    ],
+    [
+     9.8,
+     "Automação 2",
+     "eu também. por cima 😬",
+     "18:05"
+    ],
+    [
+     14.200000000000001,
+     "Eu",
+     "regras novas:\n1. nunca escrever numa linha só porque parece vazia\n2. acrescentar sempre no fim\n3. reler a folha depois de escrever",
+     "18:12"
+    ],
+    [
+     16.4,
+     "Automação 1",
+     "e se parecer mesmo vazia?",
+     "18:13"
+    ],
+    [
+     17.5,
+     "Eu",
+     "no fim. 😅",
+     "18:13"
+    ],
+    [
+     18.7,
+     "Automação 2",
+     "acrescentei. e reli ✅",
+     "18:14"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "top": 1180,
+   "text": "duas automações.\nzero erros.\ne perdi trabalho."
+  },
+  {
+   "t0": 10.4,
+   "t1": 12.2,
+   "top": 780,
+   "text": "nenhuma falhou.\ne eu perdi trabalho."
+  },
+  {
+   "t0": 12.2,
+   "t1": 14.2,
+   "top": 780,
+   "text": "tem nome:\ncondição de corrida."
+  }
+ ],
+ "end": {
+  "t0": 20.2,
+  "kicker": "Sem Suor",
+  "title": "Sem erros não é\n*sem problemas.*",
+  "url": "@semsuor.ai",
+  "q": "Já perdeste trabalho numa folha partilhada?"
+ }
+}
