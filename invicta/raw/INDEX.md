@@ -162,3 +162,4 @@
 - 2026-12-20 | fernandine-wall-relief-before-v2.mp4 | 6 | Muralha Fernandina no troço de Santa Clara, junto aos Guindais, sem relevo, a câmara a subir rente à pedra ao sol baixo da tarde (segunda versão) | aeb966d
 - 2026-12-20 | fernandine-wall-relief-after-v2.mp4 | 6 | Muralha Fernandina junto aos Guindais com juntas largas e fundas, blocos em fiadas e sombras próprias, no mesmo caminho da câmara (segunda versão) | aeb966d
 - 2026-12-20 | fernandine-wall-relief-before-after-v2.mp4 | 12 | Muralha Fernandina junto aos Guindais antes e depois do relevo com juntas largas, o mesmo caminho da câmara ao sol baixo da tarde (segunda versão) | aeb966d
+- 2026-12-23 | river-police-jetski-chase.mp4 | 31 | Mota de água a fugir da lancha da polícia no Douro, a saltar as esteiras ao fim da tarde | 963af01
