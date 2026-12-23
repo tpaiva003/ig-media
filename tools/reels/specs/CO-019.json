@@ -1,0 +1,161 @@
+{
+ "id": "CO-019",
+ "style": "kinetic",
+ "duration": 21.0,
+ "music": "calm",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "fraunces-latin-400-normal.woff2"
+   },
+   "ETI": {
+    "file": "fraunces-latin-400-italic.woff2",
+    "style": "italic"
+   },
+   "EB": {
+    "file": "inter-latin-400-normal.woff2"
+   }
+  },
+  "bg": "#f8f5ef",
+  "fg": "#16204a",
+  "accent": "#8f7043",
+  "onAccent": "#f8f5ef",
+  "accentBg": "#16204a",
+  "neg": "#b45309",
+  "muted": "#4a5070",
+  "weight": 400,
+  "lsBig": "-5px",
+  "lsMid": "-2px",
+  "hlItalic": true
+ },
+ "note": "Fonte: CIRC, art. 123.º, e DL 28/2019, art. 19.º e 23.º.",
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "lines": [
+    {
+     "t": "Arrumações de\nfim de ano.",
+     "k": "mid"
+    },
+    {
+     "t": "Que papéis da empresa\npode deitar fora?",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 2.6,
+   "t1": 4.8,
+   "lines": [
+    {
+     "t": "10 anos.",
+     "k": "big",
+     "c": "accent"
+    },
+    {
+     "t": "É quanto a lei manda guardar\nfaturas, extratos e registos.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 4.8,
+   "t1": 7.4,
+   "lines": [
+    {
+     "t": "Os de 2016\npodem sair\n*em 2027.*",
+     "k": "mid"
+    },
+    {
+     "t": "Em regra, acabam os 10 anos\nseguintes ao ano dos papéis.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 7.4,
+   "t1": 8.4,
+   "bg": "accent",
+   "anim": "shake",
+   "lines": [
+    {
+     "t": "Mas atenção.",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "t1": 12.4,
+   "anim": "list",
+   "lines": [
+    {
+     "t": "Guarde mais tempo se houver:",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "prejuízos ainda por deduzir",
+     "k": "tx"
+    },
+    {
+     "t": "bens ainda a amortizar",
+     "k": "tx"
+    },
+    {
+     "t": "inspeção ou processo em curso",
+     "k": "tx"
+    }
+   ]
+  },
+  {
+   "t0": 12.4,
+   "t1": 14.8,
+   "lines": [
+    {
+     "t": "Em papel ou\n*digitalizados.*",
+     "k": "mid"
+    },
+    {
+     "t": "A lei aceita o arquivo digital,\ncom imagens legíveis.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 14.8,
+   "t1": 17.2,
+   "bg": "accent",
+   "lines": [
+    {
+     "t": "Antes de deitar\nfora, pergunte\nao contabilista.",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "t1": 21.0,
+   "lines": [
+    {
+     "t": "Cada papel\nno seu *lugar.*",
+     "k": "mid"
+    },
+    {
+     "t": "Guarde este vídeo para as arrumações.",
+     "k": "sm"
+    },
+    {
+     "t": "contasorganizadas.com",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  }
+ ]
+}
