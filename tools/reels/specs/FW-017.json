@@ -1,7 +1,7 @@
 {
  "id": "FW-017",
  "style": "kinetic",
- "duration": 25.5,
+ "duration": 25.0,
  "music": "upbeat",
  "theme": {
   "fonts": {
@@ -23,21 +23,32 @@
   "lsMid": "-2px",
   "hlPill": true
  },
- "note": "Fonte: Eurostat (ilc_lvho02 e PIB por pessoa em PPC).",
+ "note": "Fonte: Eurostat, dados de 2021 e 2025.",
  "beats": [
   {
    "t0": 0,
-   "t1": 2.6,
+   "t1": 2.4,
    "lines": [
     {
-     "t": "A maior\neconomia da\nEuropa é um\npaís de\n*inquilinos.*",
+     "t": "Arrendar é\ndeitar dinheiro\n*fora?*",
      "k": "mid"
     }
    ]
   },
   {
-   "t0": 2.6,
-   "t1": 4.4,
+   "t0": 2.4,
+   "t1": 3.9,
+   "anim": "shake",
+   "lines": [
+    {
+     "t": "Então explica\na *Alemanha.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 3.9,
+   "t1": 6.0,
    "lines": [
     {
      "t": "53%",
@@ -45,19 +56,19 @@
      "c": "accent"
     },
     {
-     "t": "dos alemães vive\nem casa arrendada",
+     "t": "dos alemães vive\nem casa arrendada.",
      "k": "sm",
      "c": "muted"
     }
    ]
   },
   {
-   "t0": 4.4,
-   "t1": 8.0,
+   "t0": 6.0,
+   "t1": 9.4,
    "anim": "list",
    "lines": [
     {
-     "t": "Vivem em casa própria, 2025:",
+     "t": "Vivem em casa própria:",
      "k": "sm",
      "c": "muted"
     }
@@ -78,12 +89,12 @@
    ]
   },
   {
-   "t0": 8.0,
-   "t1": 11.6,
+   "t0": 9.4,
+   "t1": 12.8,
    "anim": "list",
    "lines": [
     {
-     "t": "PIB por pessoa, em poder\nde compra (UE = 100):",
+     "t": "PIB por pessoa\n(média da UE = 100):",
      "k": "sm",
      "c": "muted"
     }
@@ -104,19 +115,18 @@
    ]
   },
   {
-   "t0": 11.6,
-   "t1": 13.6,
-   "anim": "shake",
+   "t0": 12.8,
+   "t1": 15.0,
    "lines": [
     {
-     "t": "Mais donos\nnão quer dizer\nmais *riqueza.*",
+     "t": "Quem tem\nmais casas\nnão é o\nmais *rico.*",
      "k": "mid"
     }
    ]
   },
   {
-   "t0": 13.6,
-   "t1": 14.6,
+   "t0": 15.0,
+   "t1": 16.0,
    "bg": "accent",
    "lines": [
     {
@@ -126,8 +136,8 @@
    ]
   },
   {
-   "t0": 14.6,
-   "t1": 17.0,
+   "t0": 16.0,
+   "t1": 18.6,
    "anim": "list",
    "lines": [
     {
@@ -149,18 +159,8 @@
    ]
   },
   {
-   "t0": 17.0,
-   "t1": 19.0,
-   "lines": [
-    {
-     "t": "Menos 7\nem cada 100,\n*em 4 anos.*",
-     "k": "mid"
-    }
-   ]
-  },
-  {
-   "t0": 19.0,
-   "t1": 22.0,
+   "t0": 18.6,
+   "t1": 21.6,
    "lines": [
     {
      "t": "Não ter casa\n(ainda) não\né estar\n*atrasado.*",
@@ -174,15 +174,15 @@
    ]
   },
   {
-   "t0": 22.0,
-   "t1": 25.5,
+   "t0": 21.6,
+   "t1": 25.0,
    "lines": [
     {
-     "t": "Tens casa\nou *arrendas?*",
+     "t": "E tu: casa\nprópria ou\n*arrendada?*",
      "k": "mid"
     },
     {
-     "t": "Foi escolha ou foi o que deu?",
+     "t": "Envia a quem diz que arrendar\né deitar dinheiro fora.",
      "k": "sm"
     },
     {
