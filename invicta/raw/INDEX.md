@@ -170,3 +170,6 @@
 - 2026-12-23 | witness-call-escape.mp4 | 30 | Murro no cais da Ribeira, uma testemunha liga à polícia, o rádio acende com a descrição e o casaco risca a roupa | f44dc27
 - 2026-12-23 | river-arrest-hands-up.mp4 | 12 | Preso no rio: o condutor da mota de água levanta as mãos e o agente da lancha aponta da popa | 686bd21
 - 2026-12-23 | river-police-launch-arrest.mp4 | 11 | Prisão no rio com a lancha da polícia nova: balaustrada, casa do leme e agentes a apontar com as duas mãos | 4277e0d
+- 2026-12-23 | real-vs-game-luiz-bridge-ribeira.mp4 | 6 | Ponte Luiz I e Ribeira vistas de Gaia, junto ao tabuleiro de cima, no enquadramento da foto real | e86b6b0
+- 2026-12-23 | real-vs-game-bolsa-palace.mp4 | 6 | Palácio da Bolsa visto do jardim da Praça do Infante, no enquadramento da foto real | e86b6b0
+- 2026-12-23 | real-vs-game-se-cathedral.mp4 | 6 | Sé do Porto vista do Terreiro da Sé, a olhar para as duas torres e a rosácea, no enquadramento da foto real | e86b6b0
