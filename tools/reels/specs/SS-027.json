@@ -1,0 +1,140 @@
+{
+ "id": "SS-027",
+ "style": "chat",
+ "duration": 21.5,
+ "music": "drive",
+ "me": "Assistente",
+ "clock": "21:47",
+ "note": "Exemplo ilustrativo. Negócio e cliente inventados.",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "poppins-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "dm-sans-latin-400-normal.woff2"
+   },
+   "OV": {
+    "file": "poppins-latin-700-normal.woff2"
+   }
+  },
+  "endBg": "#0C0614",
+  "endFg": "#F0EEF5",
+  "endAccent": "#FF6B35",
+  "endMuted": "#8B82A0",
+  "endHlCss": "background:linear-gradient(135deg,#FF6B35,#FF3366);-webkit-background-clip:text;background-clip:text;color:transparent",
+  "preview": {
+   "bg": "#0C0614",
+   "fg": "#F0EEF5",
+   "muted": "#8B82A0",
+   "accent": "#FF6B35"
+  }
+ },
+ "people": {
+  "Cliente": {
+   "color": "#1F7AEC",
+   "initials": "C"
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "group": false,
+   "title": "Chamada de voz",
+   "sub": "transcrição em direto",
+   "avatar": {
+    "color": "#06A77D",
+    "initials": "📞"
+   },
+   "typing": [
+    [
+     1.4,
+     2.1
+    ],
+    [
+     3.4,
+     4.3
+    ],
+    [
+     6.0,
+     6.7
+    ]
+   ],
+   "items": [
+    [
+     0.2,
+     "chip",
+     "SEXTA · 21:47 · FORA DE HORAS"
+    ],
+    [
+     0.6,
+     "Cliente",
+     "boa noite, queria marcar uma revisão para o carro",
+     "21:47"
+    ],
+    [
+     2.2,
+     "Assistente",
+     "Boa noite! Fala o assistente da Oficina do Bairro. Tenho terça às 9h00 ou quarta às 14h00. Qual prefere?",
+     "21:47"
+    ],
+    [
+     4.4,
+     "Cliente",
+     "terça às 9h",
+     "21:48"
+    ],
+    [
+     5.6,
+     "Assistente",
+     "Combinado. Qual é a matrícula?",
+     "21:48"
+    ],
+    [
+     6.8,
+     "Cliente",
+     "12-AB-34",
+     "21:48"
+    ],
+    [
+     8.0,
+     "Assistente",
+     "Fica marcado: revisão, terça às 9h00. Vai receber a confirmação por mensagem.",
+     "21:48"
+    ],
+    [
+     12.2,
+     "chip",
+     "MENSAGEM ENVIADA · 21:49"
+    ],
+    [
+     12.6,
+     "Assistente",
+     "✅ Revisão marcada: terça, 9h00. Oficina do Bairro. Até terça!",
+     "21:49"
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "top": 1180,
+   "text": "21:47.\na oficina fechou.\nquem atende?"
+  },
+  {
+   "t0": 9.4,
+   "t1": 12.0,
+   "top": 780,
+   "text": "a IA sabe o horário,\nos serviços e a agenda.\ne marca sozinha."
+  }
+ ],
+ "end": {
+  "t0": 15.2,
+  "kicker": "Sem Suor",
+  "title": "Atende sempre.\n*Marca sozinho.*",
+  "url": "semsuor.ai",
+  "q": "Quantas chamadas perdes depois de fechar?"
+ }
+}
