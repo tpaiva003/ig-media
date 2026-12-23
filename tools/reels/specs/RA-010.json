@@ -1,0 +1,156 @@
+{
+ "id": "RA-010",
+ "style": "kinetic",
+ "duration": 20.2,
+ "music": "upbeat",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "space-grotesk-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "inter-latin-400-normal.woff2"
+   }
+  },
+  "bg": "#08080A",
+  "fg": "#F3F2EE",
+  "accent": "#62D196",
+  "onAccent": "#08080A",
+  "neg": "#F0746F",
+  "muted": "#A3A29C"
+ },
+ "note": "Exemplo ilustrativo.",
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "lines": [
+    {
+     "t": "Passagem\nde ano em casa\nda *Rita.*",
+     "k": "mid"
+    },
+    {
+     "t": "8 pessoas.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 6.0,
+   "anim": "list",
+   "lines": [
+    {
+     "t": "As compras:",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "rows": [
+    [
+     "Ceia",
+     "120 €"
+    ],
+    [
+     "Espumante",
+     "48 €"
+    ],
+    [
+     "Bolo-rei e passas",
+     "32 €"
+    ],
+    [
+     "Cada um",
+     "25 €"
+    ]
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.4,
+   "lines": [
+    {
+     "t": "E a Rita?",
+     "k": "big"
+    },
+    {
+     "t": "Pôs a casa, a loiça,\no forno e a limpeza.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "t1": 10.0,
+   "bg": "accent",
+   "anim": "shake",
+   "lines": [
+    {
+     "t": "Paga os 25 €\nou não paga?",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 11.2,
+   "lines": [
+    {
+     "t": "Sim: a festa\né de *todos.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 11.2,
+   "t1": 12.4,
+   "lines": [
+    {
+     "t": "Não: já deu\na *casa.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 12.4,
+   "t1": 13.6,
+   "lines": [
+    {
+     "t": "Ou paga só\na *ceia.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 16.0,
+   "lines": [
+    {
+     "t": "Seja qual for\na regra,\n*combinem antes.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 20.2,
+   "lines": [
+    {
+     "t": "Divide sem\n*discutir.*",
+     "k": "mid"
+    },
+    {
+     "t": "rachar.pt",
+     "k": "sm"
+    },
+    {
+     "t": "Quem recebe em casa paga a parte?",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  }
+ ]
+}
