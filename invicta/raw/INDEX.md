@@ -175,3 +175,5 @@
 - 2026-12-23 | real-vs-game-se-cathedral.mp4 | 6 | Sé do Porto vista do Terreiro da Sé, a olhar para as duas torres e a rosácea, no enquadramento da foto real | e86b6b0
 - 2026-12-23 | metro-ride-dragao-bolhao.mp4 | 10 | Apanhar o metro no Dragão: desces a escada, o ecrã escurece e sais no Bolhão | bf7491c
 - 2026-12-23 | francesinha-counter.mp4 | 18 | Pedir uma francesinha ao balcão de um restaurante, com batatas e um fino com gás, e comê-la até ao fim (vertical) | afd28ac
+- 2026-12-23 | ribeira-quay-granite-wall.mp4 | 15 | Muro do cais da Ribeira em granito com relevo, visto da água, com a Ponte Luiz I no fim (vertical) | 8b7c1e5
+- 2026-12-23 | ribeira-quay-granite-wall-relief-reveal.mp4 | 8 | Antes e depois do relevo no granito do muro do cais da Ribeira: uma cortina passa e as juntas ganham profundidade (vertical) | 8b7c1e5
