@@ -164,3 +164,4 @@
 - 2026-12-20 | fernandine-wall-relief-before-after-v2.mp4 | 12 | Muralha Fernandina junto aos Guindais antes e depois do relevo com juntas largas, o mesmo caminho da câmara ao sol baixo da tarde (segunda versão) | aeb966d
 - 2026-12-23 | river-police-jetski-chase.mp4 | 31 | Mota de água a fugir da lancha da polícia no Douro, a saltar as esteiras ao fim da tarde | 963af01
 - 2026-12-23 | river-arrest-scene.mp4 | 13 | A polícia do rio encosta à mota de água parada e prende o condutor, com o plano largo antes de ir para o cais | b8abc93
+- 2026-12-23 | ribeira-quay-stone-relief.mp4 | 14 | Relevo da pedra no cais da Ribeira: a calçada sem e com relevo, as arcadas e o cais até à Ponte Luiz I | f44dc27
