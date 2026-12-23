@@ -165,3 +165,5 @@
 - 2026-12-23 | river-police-jetski-chase.mp4 | 31 | Mota de água a fugir da lancha da polícia no Douro, a saltar as esteiras ao fim da tarde | 963af01
 - 2026-12-23 | river-arrest-scene.mp4 | 13 | A polícia do rio encosta à mota de água parada e prende o condutor, com o plano largo antes de ir para o cais | b8abc93
 - 2026-12-23 | ribeira-quay-stone-relief.mp4 | 14 | Relevo da pedra no cais da Ribeira: a calçada sem e com relevo, as arcadas e o cais até à Ponte Luiz I | f44dc27
+- 2026-12-17 | luiz-i-jumpers-cannonball.mp4 | 7 | Rapaz salta de bomba do tabuleiro de baixo da Ponte Luiz I para o Douro numa tarde quente de julho | aedacbe
+- 2026-12-17 | luiz-i-jumpers-somersault.mp4 | 7 | Salto com mortal do tabuleiro de baixo da Ponte Luiz I, com salpico e espuma no Douro | aedacbe
