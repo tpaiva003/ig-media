@@ -167,3 +167,4 @@
 - 2026-12-23 | ribeira-quay-stone-relief.mp4 | 14 | Relevo da pedra no cais da Ribeira: a calçada sem e com relevo, as arcadas e o cais até à Ponte Luiz I | f44dc27
 - 2026-12-17 | luiz-i-jumpers-cannonball.mp4 | 7 | Rapaz salta de bomba do tabuleiro de baixo da Ponte Luiz I para o Douro numa tarde quente de julho | aedacbe
 - 2026-12-17 | luiz-i-jumpers-somersault.mp4 | 7 | Salto com mortal do tabuleiro de baixo da Ponte Luiz I, com salpico e espuma no Douro | aedacbe
+- 2026-12-23 | witness-call-escape.mp4 | 30 | Murro no cais da Ribeira, uma testemunha liga à polícia, o rádio acende com a descrição e o casaco risca a roupa | f44dc27
