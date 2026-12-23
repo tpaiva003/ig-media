@@ -174,4 +174,4 @@
 - 2026-12-23 | real-vs-game-bolsa-palace.mp4 | 6 | Palácio da Bolsa visto do jardim da Praça do Infante, no enquadramento da foto real | e86b6b0
 - 2026-12-23 | real-vs-game-se-cathedral.mp4 | 6 | Sé do Porto vista do Terreiro da Sé, a olhar para as duas torres e a rosácea, no enquadramento da foto real | e86b6b0
 - 2026-12-23 | metro-ride-dragao-bolhao.mp4 | 10 | Apanhar o metro no Dragão: desces a escada, o ecrã escurece e sais no Bolhão | bf7491c
-- 2026-12-23 | francesinha-counter.mp4 | 18 | Pedir uma francesinha ao balcão de um restaurante, com batatas e um fino, e comê-la até ao fim (vertical) | afd28ac
+- 2026-12-23 | francesinha-counter.mp4 | 18 | Pedir uma francesinha ao balcão de um restaurante, com batatas e um fino com gás, e comê-la até ao fim (vertical) | afd28ac
