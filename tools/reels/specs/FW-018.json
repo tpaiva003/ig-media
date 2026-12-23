@@ -1,0 +1,152 @@
+{
+ "id": "FW-018",
+ "style": "kinetic",
+ "duration": 19.0,
+ "music": "calm",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "montserrat-latin-800-normal.woff2"
+   },
+   "EB": {
+    "file": "montserrat-latin-500-normal.woff2"
+   }
+  },
+  "bg": "linear-gradient(180deg,#1f2a3a 0%,#11151c 100%)",
+  "fg": "#FFFFFF",
+  "accent": "#4FD1C5",
+  "onAccent": "#0E141B",
+  "neg": "#F59AB6",
+  "muted": "#AEB4C0",
+  "weight": 800,
+  "lsBig": "-4px",
+  "lsMid": "-2px",
+  "hlPill": true
+ },
+ "note": "Fonte: Eurostat, 2025. Não é recomendação financeira.",
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 2.8,
+   "lines": [
+    {
+     "t": "3 em 10",
+     "k": "big",
+     "c": "accent"
+    },
+    {
+     "t": "vivem em casas que não\naguentam uma despesa\ninesperada.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 2.8,
+   "t1": 4.6,
+   "lines": [
+    {
+     "t": "O carro.\nO dentista.\nA máquina.",
+     "k": "mid"
+    },
+    {
+     "t": "Avaria sempre no pior mês.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 6.4,
+   "bg": "accent",
+   "lines": [
+    {
+     "t": "O primeiro\npasso não é\ninvestir.",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 6.4,
+   "t1": 8.4,
+   "lines": [
+    {
+     "t": "É ter uma\n*almofada.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "t1": 12.4,
+   "anim": "list",
+   "lines": [
+    {
+     "t": "Como começar:",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "1. Uma conta só para isto.",
+     "k": "tx"
+    },
+    {
+     "t": "2. Transferência automática.",
+     "k": "tx"
+    },
+    {
+     "t": "3. Meta: um mês de despesas.",
+     "k": "tx"
+    }
+   ]
+  },
+  {
+   "t0": 12.4,
+   "t1": 14.8,
+   "anim": "count",
+   "count": {
+    "id": "c1",
+    "to": 300,
+    "suffix": " €",
+    "dur": 1.0
+   },
+   "lines": [
+    {
+     "t": "25 € por mês",
+     "k": "mid"
+    },
+    {
+     "t": "0 €",
+     "k": "big",
+     "c": "accent",
+     "id": "c1"
+    },
+    {
+     "t": "ao fim de um ano.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 14.8,
+   "t1": 19.0,
+   "lines": [
+    {
+     "t": "Começa\n*pequeno.*\nMas começa.",
+     "k": "mid"
+    },
+    {
+     "t": "@financial_wellness_club",
+     "k": "sm",
+     "c": "muted"
+    },
+    {
+     "t": "Já tens almofada para imprevistos?",
+     "k": "sm"
+    }
+   ]
+  }
+ ]
+}
