@@ -1,0 +1,196 @@
+{
+ "id": "FW-017",
+ "style": "kinetic",
+ "duration": 25.5,
+ "music": "upbeat",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "montserrat-latin-800-normal.woff2"
+   },
+   "EB": {
+    "file": "montserrat-latin-500-normal.woff2"
+   }
+  },
+  "bg": "linear-gradient(180deg,#1f2a3a 0%,#11151c 100%)",
+  "fg": "#FFFFFF",
+  "accent": "#306BEB",
+  "onAccent": "#FFFFFF",
+  "neg": "#F59AB6",
+  "muted": "#AEB4C0",
+  "weight": 800,
+  "lsBig": "-4px",
+  "lsMid": "-2px",
+  "hlPill": true
+ },
+ "note": "Fonte: Eurostat (ilc_lvho02 e PIB por pessoa em PPC).",
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "lines": [
+    {
+     "t": "A maior\neconomia da\nEuropa é um\npaís de\n*inquilinos.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 2.6,
+   "t1": 4.4,
+   "lines": [
+    {
+     "t": "53%",
+     "k": "big",
+     "c": "accent"
+    },
+    {
+     "t": "dos alemães vive\nem casa arrendada",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 4.4,
+   "t1": 8.0,
+   "anim": "list",
+   "lines": [
+    {
+     "t": "Vivem em casa própria, 2025:",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "rows": [
+    [
+     "Roménia",
+     "93%"
+    ],
+    [
+     "Portugal",
+     "71%"
+    ],
+    [
+     "Alemanha",
+     "47%"
+    ]
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 11.6,
+   "anim": "list",
+   "lines": [
+    {
+     "t": "PIB por pessoa, em poder\nde compra (UE = 100):",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "rows": [
+    [
+     "Alemanha",
+     "115"
+    ],
+    [
+     "Portugal",
+     "81"
+    ],
+    [
+     "Roménia",
+     "79"
+    ]
+   ]
+  },
+  {
+   "t0": 11.6,
+   "t1": 13.6,
+   "anim": "shake",
+   "lines": [
+    {
+     "t": "Mais donos\nnão quer dizer\nmais *riqueza.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 14.6,
+   "bg": "accent",
+   "lines": [
+    {
+     "t": "E por cá?",
+     "k": "big"
+    }
+   ]
+  },
+  {
+   "t0": 14.6,
+   "t1": 17.0,
+   "anim": "list",
+   "lines": [
+    {
+     "t": "Portugal, em casa própria:",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "rows": [
+    [
+     "2021",
+     "78%"
+    ],
+    [
+     "2025",
+     "71%",
+     1
+    ]
+   ]
+  },
+  {
+   "t0": 17.0,
+   "t1": 19.0,
+   "lines": [
+    {
+     "t": "Menos 7\nem cada 100,\n*em 4 anos.*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 19.0,
+   "t1": 22.0,
+   "lines": [
+    {
+     "t": "Não ter casa\n(ainda) não\né estar\n*atrasado.*",
+     "k": "mid"
+    },
+    {
+     "t": "Ter casa não é a única\nmedida de estar bem.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.5,
+   "lines": [
+    {
+     "t": "Tens casa\nou *arrendas?*",
+     "k": "mid"
+    },
+    {
+     "t": "Foi escolha ou foi o que deu?",
+     "k": "sm"
+    },
+    {
+     "t": "@financial_wellness_club",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  }
+ ]
+}
