@@ -168,3 +168,4 @@
 - 2026-12-17 | luiz-i-jumpers-cannonball.mp4 | 7 | Rapaz salta de bomba do tabuleiro de baixo da Ponte Luiz I para o Douro numa tarde quente de julho | aedacbe
 - 2026-12-17 | luiz-i-jumpers-somersault.mp4 | 7 | Salto com mortal do tabuleiro de baixo da Ponte Luiz I, com salpico e espuma no Douro | aedacbe
 - 2026-12-23 | witness-call-escape.mp4 | 30 | Murro no cais da Ribeira, uma testemunha liga à polícia, o rádio acende com a descrição e o casaco risca a roupa | f44dc27
+- 2026-12-23 | river-arrest-hands-up.mp4 | 12 | Preso no rio: o condutor da mota de água levanta as mãos e o agente da lancha aponta da popa | 686bd21
