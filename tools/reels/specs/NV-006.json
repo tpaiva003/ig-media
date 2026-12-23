@@ -1,0 +1,158 @@
+{
+ "id": "NV-006",
+ "style": "kinetic",
+ "duration": 19.0,
+ "music": "upbeat",
+ "theme": {
+  "fonts": {
+   "ET": {
+    "file": "space-grotesk-latin-700-normal.woff2"
+   },
+   "EB": {
+    "file": "inter-latin-400-normal.woff2"
+   }
+  },
+  "bg": "#070707",
+  "fg": "#F2F2EE",
+  "accent": "#E5CF45",
+  "onAccent": "#070707",
+  "neg": "#F0746F",
+  "muted": "#9E9E98"
+ },
+ "note": "Fonte: Conselho de Ministros, 16/12/2026. Exemplo ilustrativo.",
+ "beats": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "anim": "count",
+   "count": {
+    "id": "c1",
+    "to": 970,
+    "suffix": " €",
+    "dur": 0.9
+   },
+   "lines": [
+    {
+     "t": "Salário mínimo\nem 2027:",
+     "k": "mid"
+    },
+    {
+     "t": "0 €",
+     "k": "big",
+     "c": "accent",
+     "id": "c1"
+    }
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 4.4,
+   "lines": [
+    {
+     "t": "+50 € por mês.",
+     "k": "mid"
+    },
+    {
+     "t": "No recibo, parece pouco.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 4.4,
+   "t1": 6.2,
+   "bg": "accent",
+   "anim": "shake",
+   "lines": [
+    {
+     "t": "Na empresa,\na conta é\noutra.",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 6.2,
+   "t1": 10.2,
+   "anim": "list",
+   "lines": [
+    {
+     "t": "Por trabalhador, num ano:",
+     "k": "sm",
+     "c": "muted"
+    }
+   ],
+   "rows": [
+    [
+     "14 salários",
+     "700 €"
+    ],
+    [
+     "TSU 23,75%",
+     "166 €"
+    ],
+    [
+     "Total",
+     "866 €"
+    ]
+   ]
+  },
+  {
+   "t0": 10.2,
+   "t1": 12.6,
+   "anim": "count",
+   "count": {
+    "id": "c2",
+    "to": 6930,
+    "suffix": " €",
+    "dur": 1.0
+   },
+   "lines": [
+    {
+     "t": "Com 8 pessoas\nno mínimo:",
+     "k": "mid"
+    },
+    {
+     "t": "0 €",
+     "k": "big",
+     "c": "accent",
+     "id": "c2"
+    },
+    {
+     "t": "a mais por ano.",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  },
+  {
+   "t0": 12.6,
+   "t1": 14.8,
+   "lines": [
+    {
+     "t": "Já está no\n*orçamento\nde 2027?*",
+     "k": "mid"
+    }
+   ]
+  },
+  {
+   "t0": 14.8,
+   "t1": 19.0,
+   "lines": [
+    {
+     "t": "Atualiza a linha\ndos salários\n*antes de janeiro.*",
+     "k": "mid"
+    },
+    {
+     "t": "onervo.pt",
+     "k": "sm"
+    },
+    {
+     "t": "Quantas pessoas da tua equipa\nganham o mínimo?",
+     "k": "sm",
+     "c": "muted"
+    }
+   ]
+  }
+ ]
+}
