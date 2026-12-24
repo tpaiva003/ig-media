@@ -177,3 +177,6 @@
 - 2026-12-23 | francesinha-counter.mp4 | 18 | Pedir uma francesinha ao balcão de um restaurante, com batatas e um fino com gás, e comê-la até ao fim (vertical) | afd28ac
 - 2026-12-23 | ribeira-quay-granite-wall.mp4 | 15 | Muro do cais da Ribeira em granito com relevo, visto da água, com a Ponte Luiz I no fim (vertical) | 8b7c1e5
 - 2026-12-23 | ribeira-quay-granite-wall-relief-reveal.mp4 | 8 | Antes e depois do relevo no granito do muro do cais da Ribeira: uma cortina passa e as juntas ganham profundidade (vertical) | 8b7c1e5
+- 2026-12-24 | real-vs-game-luiz-bridge-ribeira-v2.mp4 | 6 | Ponte Luiz I e a Ribeira vistas de Gaia, plano refeito para comparar com a fotografia real | 34e408f
+- 2026-12-24 | real-vs-game-bolsa-palace-v2.mp4 | 6 | Palácio da Bolsa e as palmeiras da Praça do Infante de manhã, plano refeito para comparar com a fotografia real | 34e408f
+- 2026-12-24 | real-vs-game-se-cathedral-v2.mp4 | 6 | As torres e a rosácea da Sé do Porto vistas de baixo, plano refeito para comparar com a fotografia real | 34e408f
