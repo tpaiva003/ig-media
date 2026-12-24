@@ -180,3 +180,4 @@
 - 2026-12-24 | real-vs-game-luiz-bridge-ribeira-v2.mp4 | 6 | Ponte Luiz I e a Ribeira vistas de Gaia, plano refeito para comparar com a fotografia real | 34e408f
 - 2026-12-24 | real-vs-game-bolsa-palace-v2.mp4 | 6 | Palácio da Bolsa e as palmeiras da Praça do Infante de manhã, plano refeito para comparar com a fotografia real | 34e408f
 - 2026-12-24 | real-vs-game-se-cathedral-v2.mp4 | 6 | As torres e a rosácea da Sé do Porto vistas de baixo, plano refeito para comparar com a fotografia real | 34e408f
+- 2026-12-24 | metro-dragao-train-stops.mp4 | 34 | Metro a parar no Estádio do Dragão: a trincheira com três vias, um comboio chega do túnel e para na plataforma | 9e95d60
