@@ -182,6 +182,6 @@
 - 2026-12-24 | real-vs-game-se-cathedral-v2.mp4 | 6 | As torres e a rosácea da Sé do Porto vistas de baixo, plano refeito para comparar com a fotografia real | 34e408f
 - 2026-12-24 | metro-dragao-train-stops.mp4 | 34 | Metro a parar no Estádio do Dragão: a trincheira com três vias, um comboio chega do túnel e para na plataforma | 9e95d60
 - 2026-12-25 | cable-car-cabin-going-down.mp4 | 8 | Cabine nova do teleférico de Gaia a descer para o cais, com passageiros sentados | e2dd10b
-- 2026-12-25 | cable-car-ride-on-board.mp4 | 8 | Viagem a bordo do teleférico de Gaia, a vista do rio pelos vidros da cabine | e2dd10b
 - 2026-12-25 | metro-crossing-luiz-bridge.mp4 | 8 | Metro da Linha D a atravessar o tabuleiro de cima da Ponte Luiz I, com a frente nova e passageiros | e2dd10b
 - 2026-12-26 | witness-call-escape-gpu.mp4 | 30 | Uma testemunha liga à polícia no cais da Ribeira, a descrição aparece no rádio e o casaco troca as voltas à patrulha | 984fe56
+- 2026-12-26 | cable-car-ride-on-board.mp4 | 12 | Viagem a bordo do teleférico de Gaia refeito, da estação do cais a subir sobre o rio | fe82489
