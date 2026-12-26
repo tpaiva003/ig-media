@@ -187,3 +187,4 @@
 - 2026-12-26 | cable-car-ride-on-board.mp4 | 12 | Viagem a bordo do teleférico de Gaia refeito, da estação do cais a subir sobre o rio | fe82489
 - 2026-12-26 | camara-night-flyby.mp4 | 8 | voo à noite à volta da nova Câmara Municipal no topo dos Aliados, com a árvore de Natal acesa | 38d0365
 - 2026-12-26 | sao-bento-front-dolly.mp4 | 6 | Passagem lenta em frente à Estação de São Bento refeita no Blender, dos torreões ao átrio | 6a4078f
+- 2026-12-26 | campanha-metro-train-arriving.mp4 | 20 | Estação de metro de Campanhã por dentro, um elétrico parado no cais e outro a chegar | a24bf61
