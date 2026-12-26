@@ -237,3 +237,5 @@
 - 2026-12-28 | zone-trindade-before.mp4 | 5 | Estação da Trindade, com o relvado por cima das linhas, antes das melhorias de dezembro | 0c997cb1
 - 2026-12-28 | zone-trindade-before-after.mp4 | 5 | Estação da Trindade, com o relvado por cima das linhas, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
 - 2026-12-28 | zone-lapa-before.mp4 | 5 | Igreja da Lapa, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-26 | se-terreiro-flight.mp4 | 10 | Voo do Terreiro da Sé até ao alto: a Sé e o Paço Episcopal refeitos, fim de tarde | dd09012
+- 2026-12-27 | francesinha-served-and-eaten.mp4 | 17 | A francesinha cozida no Blender servida ao balcão e comida fatia a fatia, com o corte a mostrar o pão de baixo e a salsicha | e168dfa
