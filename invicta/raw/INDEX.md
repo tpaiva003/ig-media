@@ -185,3 +185,4 @@
 - 2026-12-25 | metro-crossing-luiz-bridge.mp4 | 8 | Metro da Linha D a atravessar o tabuleiro de cima da Ponte Luiz I, com a frente nova e passageiros | e2dd10b
 - 2026-12-26 | witness-call-escape-gpu.mp4 | 30 | Uma testemunha liga à polícia no cais da Ribeira, a descrição aparece no rádio e o casaco troca as voltas à patrulha | 984fe56
 - 2026-12-26 | cable-car-ride-on-board.mp4 | 12 | Viagem a bordo do teleférico de Gaia refeito, da estação do cais a subir sobre o rio | fe82489
+- 2026-12-26 | camara-night-flyby.mp4 | 8 | voo à noite à volta da nova Câmara Municipal no topo dos Aliados, com a árvore de Natal acesa | 38d0365
