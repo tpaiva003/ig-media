@@ -184,3 +184,4 @@
 - 2026-12-25 | cable-car-cabin-going-down.mp4 | 8 | Cabine nova do teleférico de Gaia a descer para o cais, com passageiros sentados | e2dd10b
 - 2026-12-25 | cable-car-ride-on-board.mp4 | 8 | Viagem a bordo do teleférico de Gaia, a vista do rio pelos vidros da cabine | e2dd10b
 - 2026-12-25 | metro-crossing-luiz-bridge.mp4 | 8 | Metro da Linha D a atravessar o tabuleiro de cima da Ponte Luiz I, com a frente nova e passageiros | e2dd10b
+- 2026-12-26 | witness-call-escape-gpu.mp4 | 30 | Uma testemunha liga à polícia no cais da Ribeira, a descrição aparece no rádio e o casaco troca as voltas à patrulha | 984fe56
