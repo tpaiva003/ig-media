@@ -195,3 +195,4 @@
 - 2026-12-27 | trees-cordoaria-autumn-walk.mp4 | 4 | Passeio entre os plátanos velhos da Cordoaria no outono, com as árvores novas do jogo | e94e3b9
 - 2026-12-27 | cedofeita-street-walk.mp4 | 5 | Passeio pela Rua de Cedofeita, com a calçada branca de barras pretas e as casas de varandas de ferro | 858e0ac
 - 2026-12-27 | casa-musica-plaza-walk.mp4 | 5 | Volta à praça de travertino da Casa da Música, na Rotunda da Boavista | 7711f64
+- 2026-12-27 | republica-cedofeita-new-buildings.mp4 | 7 | Praça da República, o palacete amarelo das águias, e o largo da igreja de Cedofeita com a escada e a torre dos sinos | a2b29ce
