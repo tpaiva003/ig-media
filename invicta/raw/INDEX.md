@@ -193,3 +193,5 @@
 - 2026-12-27 | weapons-aim-fire-reload.mp4 | 12 | Armas inventadas no cais da Ribeira: apontar, disparar e recarregar, de lado, pelos próprios olhos e contra uma parede de granito | 61b61c9
 - 2026-12-27 | rotunda-monument-flyby.mp4 | 7 | Voo à volta do monumento da Rotunda da Boavista até à Casa da Música | 83d4e1c
 - 2026-12-27 | trees-cordoaria-autumn-walk.mp4 | 4 | Passeio entre os plátanos velhos da Cordoaria no outono, com as árvores novas do jogo | e94e3b9
+- 2026-12-27 | cedofeita-street-walk.mp4 | 5 | Passeio pela Rua de Cedofeita, com a calçada branca de barras pretas e as casas de varandas de ferro | 858e0ac
+- 2026-12-27 | casa-musica-plaza-walk.mp4 | 5 | Volta à praça de travertino da Casa da Música, na Rotunda da Boavista | 7711f64
