@@ -191,3 +191,4 @@
 - 2026-12-26 | gearbox-second-version-clean.mp4 | 35 | Versão de ensaio em 720p: condução na Rua Nova da Alfândega, do arranque suave ao pedal a fundo e à travagem, com a caixa automática nova | e6ee97c
 - 2026-12-26 | rua-clerigos-walk-up.mp4 | 12 | Subida da Rua dos Clérigos a pé, com a rua numa só rampa, carris escuros e menos fios | 7d40a14
 - 2026-12-27 | weapons-aim-fire-reload.mp4 | 12 | Armas inventadas no cais da Ribeira: apontar, disparar e recarregar, de lado, pelos próprios olhos e contra uma parede de granito | 61b61c9
+- 2026-12-27 | rotunda-monument-flyby.mp4 | 7 | Voo à volta do monumento da Rotunda da Boavista até à Casa da Música | 83d4e1c
