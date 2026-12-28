@@ -196,3 +196,17 @@
 - 2026-12-27 | cedofeita-street-walk.mp4 | 5 | Passeio pela Rua de Cedofeita, com a calçada branca de barras pretas e as casas de varandas de ferro | 858e0ac
 - 2026-12-27 | casa-musica-plaza-walk.mp4 | 5 | Volta à praça de travertino da Casa da Música, na Rotunda da Boavista | 7711f64
 - 2026-12-27 | republica-cedofeita-new-buildings.mp4 | 7 | Praça da República, o palacete amarelo das águias, e o largo da igreja de Cedofeita com a escada e a torre dos sinos | a2b29ce
+- 2026-12-28 | zone-aliados-camara-after.mp4 | 5 | Avenida dos Aliados e Câmara Municipal | 96b77093
+- 2026-12-28 | zone-carmo-after.mp4 | 5 | Igrejas do Carmo e Praça dos Leões | 96b77093
+- 2026-12-28 | zone-clerigos-street-after.mp4 | 5 | Rua dos Clérigos, a subir para a torre | 96b77093
+- 2026-12-28 | zone-cordoaria-after.mp4 | 5 | Jardim da Cordoaria e Cadeia da Relação | 96b77093
+- 2026-12-28 | zone-gaia-quay-after.mp4 | 5 | Cais de Gaia e encosta das caves | 96b77093
+- 2026-12-28 | zone-lapa-after.mp4 | 5 | Igreja da Lapa | 96b77093
+- 2026-12-28 | zone-liberdade-after.mp4 | 5 | Praça da Liberdade, com os Aliados ao fundo | 96b77093
+- 2026-12-28 | zone-palacio-cristal-after.mp4 | 5 | Palácio de Cristal | 96b77093
+- 2026-12-28 | zone-rivoli-after.mp4 | 5 | Praça D. João I e o Rivoli | 96b77093
+- 2026-12-28 | zone-rua-das-flores-after.mp4 | 5 | Rua das Flores | 96b77093
+- 2026-12-28 | zone-sao-bento-after.mp4 | 5 | Estação de São Bento | 96b77093
+- 2026-12-28 | zone-serra-do-pilar-after.mp4 | 5 | Igreja da Serra do Pilar | 96b77093
+- 2026-12-28 | zone-trindade-after.mp4 | 5 | Estação da Trindade, com o relvado por cima das linhas | 96b77093
+- 2026-12-28 | zone-virtudes-after.mp4 | 5 | Passeio das Virtudes, visto de baixo | 96b77093
