@@ -201,7 +201,7 @@
 - 2026-12-28 | zone-clerigos-street-after.mp4 | 5 | Rua dos Clérigos, a subir para a torre | 96b77093
 - 2026-12-28 | zone-cordoaria-after.mp4 | 5 | Jardim da Cordoaria e Cadeia da Relação | 96b77093
 - 2026-12-28 | zone-gaia-quay-after.mp4 | 5 | Cais de Gaia e encosta das caves | 96b77093
-- 2026-12-28 | zone-lapa-after.mp4 | 5 | Igreja da Lapa | 96b77093
+- 2026-12-28 | zone-lapa-after.mp4 | 5 | Igreja da Lapa (não usar: o prédio à direita pisca) | 96b77093
 - 2026-12-28 | zone-liberdade-after.mp4 | 5 | Praça da Liberdade, com os Aliados ao fundo | 96b77093
 - 2026-12-28 | zone-palacio-cristal-after.mp4 | 5 | Palácio de Cristal | 96b77093
 - 2026-12-28 | zone-rivoli-after.mp4 | 5 | Praça D. João I e o Rivoli | 96b77093
@@ -210,3 +210,30 @@
 - 2026-12-28 | zone-serra-do-pilar-after.mp4 | 5 | Igreja da Serra do Pilar | 96b77093
 - 2026-12-28 | zone-trindade-after.mp4 | 5 | Estação da Trindade, com o relvado por cima das linhas | 96b77093
 - 2026-12-28 | zone-virtudes-after.mp4 | 5 | Passeio das Virtudes, visto de baixo | 96b77093
+- 2026-12-28 | zone-liberdade-before.mp4 | 5 | Praça da Liberdade, com os Aliados ao fundo, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-liberdade-before-after.mp4 | 5 | Praça da Liberdade, com os Aliados ao fundo, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-rivoli-before.mp4 | 5 | Praça D. João I e o Rivoli, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-rivoli-before-after.mp4 | 5 | Praça D. João I e o Rivoli, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-clerigos-street-before.mp4 | 5 | Rua dos Clérigos, a subir para a torre, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-clerigos-street-before-after.mp4 | 5 | Rua dos Clérigos, a subir para a torre, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-carmo-before.mp4 | 5 | Igrejas do Carmo e Praça dos Leões, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-carmo-before-after.mp4 | 5 | Igrejas do Carmo e Praça dos Leões, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-cordoaria-before.mp4 | 5 | Jardim da Cordoaria e Cadeia da Relação, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-cordoaria-before-after.mp4 | 5 | Jardim da Cordoaria e Cadeia da Relação, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-rua-das-flores-before.mp4 | 5 | Rua das Flores, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-rua-das-flores-before-after.mp4 | 5 | Rua das Flores, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-palacio-cristal-before.mp4 | 5 | Palácio de Cristal, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-palacio-cristal-before-after.mp4 | 5 | Palácio de Cristal, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-virtudes-before.mp4 | 5 | Passeio das Virtudes, visto de baixo, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-virtudes-before-after.mp4 | 5 | Passeio das Virtudes, visto de baixo, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-sao-bento-before.mp4 | 5 | Estação de São Bento, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-sao-bento-before-after.mp4 | 5 | Estação de São Bento, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-aliados-camara-before.mp4 | 5 | Avenida dos Aliados e Câmara Municipal, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-aliados-camara-before-after.mp4 | 5 | Avenida dos Aliados e Câmara Municipal, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-serra-do-pilar-before.mp4 | 5 | Igreja da Serra do Pilar, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-serra-do-pilar-before-after.mp4 | 5 | Igreja da Serra do Pilar, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-gaia-quay-before.mp4 | 5 | Cais de Gaia e encosta das caves, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-gaia-quay-before-after.mp4 | 5 | Cais de Gaia e encosta das caves, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-trindade-before.mp4 | 5 | Estação da Trindade, com o relvado por cima das linhas, antes das melhorias de dezembro | 0c997cb1
+- 2026-12-28 | zone-trindade-before-after.mp4 | 5 | Estação da Trindade, com o relvado por cima das linhas, antes (em cima) e depois (em baixo) | 0c997cb1 e 96b77093
+- 2026-12-28 | zone-lapa-before.mp4 | 5 | Igreja da Lapa, antes das melhorias de dezembro | 0c997cb1
