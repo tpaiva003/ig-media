@@ -243,6 +243,9 @@
 - 2026-12-29 | stadium-night-arrival.mp4 | 8 | Noite de clássico: voo à volta do Estádio do Dragão, visitantes de vermelho em coluna para a sua porta, os da casa pelas outras e a estrada cheia de carros e motas | c3466bb4
 - 2026-12-29 | avenue-fans-walking.mp4 | 8 | Noite de clássico: a Alameda cheia de carros em para-arranca, motas pelo meio e adeptos a pé até ao estádio | c3466bb4
 - 2026-12-29 | gates-fans-entering.mp4 | 6 | Noite de clássico: adeptos passam as portas e sobem as escadas para a bancada | c3466bb4
-- 2026-12-29 | stands-full-wide.mp4 | 6 | Noite de clássico: bancada cheia de azul e branco com bandeiras, visitantes no canto do anel superior | c3466bb4
-- 2026-12-29 | match-action-goal.mp4 | 10 | Noite de clássico: a equipa da casa marca, a bancada salta e as bandeiras sobem | c3466bb4
 - 2026-12-29 | metro-stadium-fans-arriving.mp4 | 8 | Noite de clássico: o metro para na estação do estádio e saem adeptos de azul e branco | c3466bb4
+- 2026-12-29 | scoreboard-prematch.mp4 | 5 | Noite de clássico: placar antes do jogo, FCP 0 - 0 SLB, relógio a 00:00 | 6286fe68
+- 2026-12-29 | scoreboard-first-goal-1-0.mp4 | 5 | Noite de clássico: placar depois do primeiro golo da casa, FCP 1 - 0 SLB, relógio a 23:00 | 6286fe68
+- 2026-12-29 | scoreboard-final-2-1.mp4 | 5 | Noite de clássico: placar no fim, FCP 2 - 1 SLB, relógio a 90:00 | 6286fe68
+- 2026-12-29 | stands-full-wide.mp4 | 6 | Noite de clássico: bancada cheia de azul e branco com bandeiras e fumos das claques, visitantes no canto do anel superior com fumo vermelho | 6286fe68
+- 2026-12-29 | match-action-goal.mp4 | 10 | Noite de clássico: a equipa da casa marca, a bancada salta, as bandeiras sobem e as claques acendem fumos azuis e brancos | 6286fe68
