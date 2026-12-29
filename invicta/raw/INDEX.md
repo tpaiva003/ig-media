@@ -249,3 +249,5 @@
 - 2026-12-29 | scoreboard-final-2-1.mp4 | 5 | Noite de clássico: placar no fim, FCP 2 - 1 SLB, relógio a 90:00 | 6286fe68
 - 2026-12-29 | stands-full-wide.mp4 | 6 | Noite de clássico: bancada cheia de azul e branco com bandeiras e fumos das claques, visitantes no canto do anel superior com fumo vermelho | 6286fe68
 - 2026-12-29 | match-action-goal.mp4 | 10 | Noite de clássico: a equipa da casa marca, a bancada salta, as bandeiras sobem e as claques acendem fumos azuis e brancos | 6286fe68
+- 2026-12-29 | casa-musica-avenida-walk.mp4 | 6 | A praça de travertino da Casa da Música e as casas da Avenida da Boavista em frente | 336ba67
+- 2026-12-29 | goncalo-cristovao-street-flight.mp4 | 4 | Rua de Gonçalo Cristóvão entre prédios de varandas, com marquises, toldos e roupa a secar | 336ba67
