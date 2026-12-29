@@ -240,3 +240,9 @@
 - 2026-12-26 | se-terreiro-flight.mp4 | 10 | Voo do Terreiro da Sé até ao alto: a Sé e o Paço Episcopal refeitos, fim de tarde | dd09012
 - 2026-12-27 | francesinha-served-and-eaten.mp4 | 17 | A francesinha cozida no Blender servida ao balcão e comida fatia a fatia, com o corte a mostrar o pão de baixo e a salsicha | e168dfa
 - 2026-12-27 | luiz-i-jumpers-summer-afternoon.mp4 | 17 | Tarde de verão na Ponte Luiz I: rapazes sobem ao parapeito, saltam com mortal e de bomba para o Douro e saem da água pelo cais | 0139144
+- 2026-12-29 | stadium-night-arrival.mp4 | 8 | Noite de clássico: voo à volta do Estádio do Dragão, visitantes de vermelho em coluna para a sua porta, os da casa pelas outras e a estrada cheia de carros e motas | c3466bb4
+- 2026-12-29 | avenue-fans-walking.mp4 | 8 | Noite de clássico: a Alameda cheia de carros em para-arranca, motas pelo meio e adeptos a pé até ao estádio | c3466bb4
+- 2026-12-29 | gates-fans-entering.mp4 | 6 | Noite de clássico: adeptos passam as portas e sobem as escadas para a bancada | c3466bb4
+- 2026-12-29 | stands-full-wide.mp4 | 6 | Noite de clássico: bancada cheia de azul e branco com bandeiras, visitantes no canto do anel superior | c3466bb4
+- 2026-12-29 | match-action-goal.mp4 | 10 | Noite de clássico: a equipa da casa marca, a bancada salta e as bandeiras sobem | c3466bb4
+- 2026-12-29 | metro-stadium-fans-arriving.mp4 | 8 | Noite de clássico: o metro para na estação do estádio e saem adeptos de azul e branco | c3466bb4
