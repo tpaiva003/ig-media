@@ -239,3 +239,4 @@
 - 2026-12-28 | zone-lapa-before.mp4 | 5 | Igreja da Lapa, antes das melhorias de dezembro | 0c997cb1
 - 2026-12-26 | se-terreiro-flight.mp4 | 10 | Voo do Terreiro da Sé até ao alto: a Sé e o Paço Episcopal refeitos, fim de tarde | dd09012
 - 2026-12-27 | francesinha-served-and-eaten.mp4 | 17 | A francesinha cozida no Blender servida ao balcão e comida fatia a fatia, com o corte a mostrar o pão de baixo e a salsicha | e168dfa
+- 2026-12-27 | luiz-i-jumpers-summer-afternoon.mp4 | 17 | Tarde de verão na Ponte Luiz I: rapazes sobem ao parapeito, saltam com mortal e de bomba para o Douro e saem da água pelo cais | 0139144
