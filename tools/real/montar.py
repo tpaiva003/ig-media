@@ -24,12 +24,12 @@ def camadas(g):
         if 'balao' in p:b=p['balao'];j(f'b{i}',f"<div class='b {b['lado']}' style='top:{b['y']}px'>"+(f"<small>{b['quem']}</small>" if b.get('quem') else '')+b['x']+'</div>')
         for n,q in enumerate(p.get('quadro',[])):j(f'q{i}.{n}',f"<div class=q style='left:{q['px']}px;top:{q['py']}px;font-size:{q.get('s',120)}px;transform:rotate({q.get('r',-2)}deg)'>{q['x']}</div>")
     R={}
-    nav=os.environ.get('CHROME') or next((x for x in map(shutil.which,('google-chrome','chromium','chrome')) if x),None) or sorted(glob.glob('/ms-playwright/chromium-*/chrome-linux*/chrome')+glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome'))[-1]
+    nav=os.environ.get('CHROME') or (sorted(glob.glob('/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell')+glob.glob('/opt/pw-browsers/chromium_headless_shell-*/*/chrome-headless-shell')) or [shutil.which('google-chrome') or 'chromium'])[-1]
     with tempfile.TemporaryDirectory() as d:
         f=pathlib.Path(d)/'p.html';o=pathlib.Path(d)/'p.png'
         for k,h in X:
             f.write_text(f'<meta charset=utf-8><style>:root{{--ac:{ac}}}{CSS}</style>{h}')
-            subprocess.run([nav,'--headless=new','--no-sandbox','--disable-gpu','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={d}/u','--default-background-color=00000000',f'--window-size={W},{A+200}','--virtual-time-budget=800',f'--screenshot={o}',f'file://{f}'],check=True,capture_output=True)
+            subprocess.run([nav,'--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--single-process','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={d}/u','--default-background-color=00000000',f'--window-size={W},{A+200}',f'--screenshot={o}',f'file://{f}'],check=True,capture_output=True,timeout=40)
             R[k]=cv2.imread(str(o),cv2.IMREAD_UNCHANGED)[:A,:W].astype(np.float32);o.unlink()
     for k in R:R[k][...,3]/=255
     return R
