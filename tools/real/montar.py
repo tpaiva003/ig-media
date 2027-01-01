@@ -12,8 +12,8 @@ CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-no
 .t{{position:absolute;left:84px;right:118px;top:1130px;height:400px;display:flex;flex-direction:column;justify-content:flex-end;font:700 82px/1.1 T;letter-spacing:-.02em;color:#fff;text-wrap:balance;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 40px rgba(0,0,0,.75)}}.t b{{color:var(--ac)}}.t.p{{font-size:66px}}.t.a{{top:400px;justify-content:flex-start}}
 .m{{position:absolute;left:84px;top:236px;font:500 33px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
 .b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 31px/1 I;opacity:.62;margin-bottom:12px}}
-.b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px}}
-.e{{position:absolute;background:#fbf6ea;color:#2b2622;font:700 var(--s,120px)/1 M;padding:20px 34px 24px;border-radius:8px;box-shadow:0 18px 30px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.4);white-space:pre}}.e s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.e b{{color:#c8321f}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.34),transparent 20%,transparent 50%,rgba(0,0,0,.66) 88%)}}"""
+.b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px;font-size:61px;max-width:860px}}
+.et{{position:absolute;background:#fffaf0;color:#2b2622;font:700 var(--s,120px)/1 M;padding:20px 34px 24px;border-radius:8px;box-shadow:0 18px 30px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.4);white-space:pre}}.et s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.et b{{color:#c8321f}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.34),transparent 20%,transparent 50%,rgba(0,0,0,.66) 88%)}}"""
 def camadas(g):
     """desenha os textos como imagens transparentes"""
     X=[];ac=g['marca']['acento']
@@ -23,7 +23,7 @@ def camadas(g):
         for n,t in enumerate(p.get('textos',[])):j(f't{i}.{n}',f"<div class='t {t.get('c','')}'><span>{t['x']}</span></div>")
         if 'balao' in p:b=p['balao'];j(f'b{i}',f"<div class='b {b['lado']}' style='top:{b['y']}px'>"+(f"<small>{b['quem']}</small>" if b.get('quem') else '')+b['x']+'</div>')
         for n,q in enumerate(p.get('quadro',[])):j(f'q{i}.{n}',f"<div class=q style='left:{q['px']}px;top:{q['py']}px;font-size:{q.get('s',120)}px;transform:rotate({q.get('r',-2)}deg)'>{q['x']}</div>")
-        for n,q in enumerate(p.get('etiqueta',[])):j(f'e{i}.{n}',f"<div class=e style='--s:{q.get('s',120)}px;left:{q['px']}px;top:{q['py']}px;transform:rotate({q.get('r',-4)}deg)'>{q['x']}</div>")
+        for n,q in enumerate(p.get('etiqueta',[])):j(f'e{i}.{n}',f"<div class=et style='--s:{q.get('s',120)}px;left:{q['px']}px;top:{q['py']}px;transform:rotate({q.get('r',-4)}deg)'>{q['x']}</div>")
     R={}
     nav=os.environ.get('CHROME') or (sorted(glob.glob('/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell')+glob.glob('/opt/pw-browsers/chromium_headless_shell-*/*/chrome-headless-shell')) or [shutil.which('google-chrome') or 'chromium'])[-1]
     with tempfile.TemporaryDirectory() as d:
