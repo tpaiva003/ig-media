@@ -30,7 +30,10 @@ def camadas(g):
         f=pathlib.Path(d)/'p.html';o=pathlib.Path(d)/'p.png'
         for k,h in X:
             f.write_text(f'<meta charset=utf-8><style>:root{{--ac:{ac}}}{CSS}</style>{h}')
-            subprocess.run([nav,'--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--single-process','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={d}/u','--default-background-color=00000000',f'--window-size={W},{A+200}',f'--screenshot={o}',f'file://{f}'],check=True,capture_output=True,timeout=40)
+            for _ in range(6):  # o navegador leve cai de vez em quando: repetir
+                try:subprocess.run([nav,'--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--single-process','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={d}/u','--default-background-color=00000000',f'--window-size={W},{A+200}',f'--screenshot={o}',f'file://{f}'],capture_output=True,timeout=40)
+                except subprocess.TimeoutExpired:continue
+                if o.exists() and o.stat().st_size>500:break
             R[k]=cv2.imread(str(o),cv2.IMREAD_UNCHANGED)[:A,:W].astype(np.float32);o.unlink()
     for k in R:R[k][...,3]/=255
     return R
