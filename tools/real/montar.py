@@ -57,8 +57,8 @@ def plano(p,pasta):
 def main():
     g=json.load(open(sys.argv[1]));pasta,out=sys.argv[2],sys.argv[3];C=camadas(g);so=None
     if '--frames' in sys.argv:k=sys.argv.index('--frames');so=[round(float(x)*FPS) for x in sys.argv[k+1].split(',')];fd=pathlib.Path(sys.argv[k+2]);fd.mkdir(exist_ok=True,parents=True)
-    else:E=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{A}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','19','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-movflags','+faststart',out],stdin=subprocess.PIPE)
-    k=0;rng=np.random.default_rng(3);gr=[cv2.GaussianBlur(rng.normal(0,5.5,(A,W,1)).astype(np.float32),(3,3),0)[...,None] for _ in range(6)]
+    else:E=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{A}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','20','-maxrate','4300k','-bufsize','6M','-pix_fmt','yuv420p','-movflags','+faststart',out],stdin=subprocess.PIPE)
+    k=0;rng=np.random.default_rng(3);gr=[cv2.GaussianBlur(rng.normal(0,3,(A,W,1)).astype(np.float32),(3,3),0)[...,None] for _ in range(6)]
     for i,p in enumerate(g['planos']):
         ac=None;M=np.eye(3);n=round(p['ate']*FPS)-round(p['de']*FPS)
         if so is not None and not any(k<=x<k+n for x in so):k+=n;continue

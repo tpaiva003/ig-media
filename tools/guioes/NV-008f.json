@@ -1,7 +1,7 @@
 {
  "id": "NV-008",
  "versao": "f (filmagem real)",
- "dur": 29.4,
+ "dur": 30,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
   "acento": "#ffe24a"
@@ -16,12 +16,12 @@
   "estrutura": "MAS/LOGO",
   "batidas": {
    "gancho": 0,
-   "desejo": 2.3,
-   "problema": 5.1,
+   "desejo": 2,
+   "problema": 5.3,
    "pior": 10.8,
-   "viragem": 13.2,
-   "desfecho": 18.0,
-   "licao": 23.7
+   "viragem": 13,
+   "desfecho": 18,
+   "licao": 24
   },
   "partilha": "a um amigo que tem um negócio e diz sempre que sim aos descontos: é um aviso sem dar lições"
  },
@@ -87,7 +87,7 @@
   {
    "clip": 776,
    "de": 0,
-   "ate": 2.3,
+   "ate": 2,
    "in": 4.5,
    "cx": 0.72,
    "zoom": [
@@ -103,8 +103,8 @@
   },
   {
    "clip": 774,
-   "de": 2.3,
-   "ate": 5.1,
+   "de": 2,
+   "ate": 5.3,
    "in": 30.5,
    "cx": 0.47,
    "cy": 0.75,
@@ -122,8 +122,8 @@
   },
   {
    "clip": 4915,
-   "de": 5.1,
-   "ate": 8.0,
+   "de": 5.3,
+   "ate": 8.1,
    "in": 0.3,
    "cx": 0.5,
    "zoom": [
@@ -152,7 +152,7 @@
   },
   {
    "clip": 773,
-   "de": 8.0,
+   "de": 8.1,
    "ate": 10.8,
    "in": 4.6,
    "cx": 0.66,
@@ -176,7 +176,7 @@
   {
    "clip": 4915,
    "de": 10.8,
-   "ate": 13.2,
+   "ate": 13,
    "in": 9.5,
    "cx": 0.5,
    "base": 1.25,
@@ -207,8 +207,8 @@
   },
   {
    "clip": 771,
-   "de": 13.2,
-   "ate": 18.0,
+   "de": 13,
+   "ate": 18,
    "in": 6,
    "cx": 0.27,
    "zoom": [
@@ -238,12 +238,12 @@
      "x": "Mas 25% <b>não são 25 euros.</b>"
     }
    ],
-   "sombra_topo": 0.55
+   "sombra_topo": 0.72
   },
   {
    "clip": 778,
-   "de": 18.0,
-   "ate": 20.9,
+   "de": 18,
+   "ate": 21.3,
    "in": 24.6,
    "cx": 0.7,
    "cy": 0.62,
@@ -261,8 +261,8 @@
   },
   {
    "clip": 775,
-   "de": 20.9,
-   "ate": 23.7,
+   "de": 21.3,
+   "ate": 24,
    "in": 7,
    "cx": 0.5,
    "zoom": [
@@ -273,14 +273,14 @@
    "textos": [
     {
      "t": 0,
-     "x": "Trabalhou de graça. <b>E ainda pagou 2,50 €.</b>"
+     "x": "Trabalhou de graça.<br><b>E ainda pagou 2,50 €.</b>"
     }
    ]
   },
   {
    "clip": 776,
-   "de": 23.7,
-   "ate": 26.1,
+   "de": 24,
+   "ate": 26.6,
    "in": 17.5,
    "cx": 0.72,
    "zoom": [
@@ -296,8 +296,8 @@
   },
   {
    "clip": 774,
-   "de": 26.1,
-   "ate": 29.4,
+   "de": 26.6,
+   "ate": 30,
    "in": 8.5,
    "cx": 0.5,
    "cy": 0.75,
