@@ -1,0 +1,173 @@
+[
+ {
+  "id": "RA-012",
+  "mp4": "rachar/RA-012b.mp4",
+  "brand": "rachar",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "100/4",
+    25.0,
+    0.0
+   ],
+   [
+    "2+3.5+1.5",
+    7.0,
+    0.0
+   ],
+   [
+    "25-7",
+    18.0,
+    0.0
+   ],
+   [
+    "8+3.5+1.5+22+18+17+18+12",
+    100.0,
+    0.0
+   ]
+  ],
+  "pendente": [
+   "confirmar que o Rachar propõe a divisão a partir do talão",
+   "ouvir o som"
+  ],
+  "revisao": {
+   "id": "RA-012",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "91568945676ced3cb2cf4b975d6f3b58675558b17291c54214dcc8245d3b46c8",
+   "veredicto": "APROVA",
+   "notas": "Segunda revisão. Corrigido: a conta «100 ÷ 4 = 25 €» sai a verde, da cor do marcador, e as linhas sublinhadas ficam à vista enquanto se compara 7 € com 25 €. Contas certas. Sem bloquear: uma letra manuscrita convencia mais na conta; confirmar que o Rachar faz mesmo a proposta de divisão a partir do talão (só há apoio no RA-004)."
+  }
+ },
+ {
+  "id": "CO-022",
+  "mp4": "contasorg/CO-022b.mp4",
+  "brand": "contasorg",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "1000*1.23",
+    1230.0,
+    0.001
+   ],
+   [
+    "1000*.23",
+    230.0,
+    0.001
+   ]
+  ],
+  "pendente": [
+   "validar no gabinete",
+   "ouvir o som"
+  ],
+  "revisao": {
+   "id": "CO-022",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "41b6035d6fc9e431de8198f587e2f14f344290c43d9197be64c25318284634f6",
+   "veredicto": "APROVA",
+   "notas": "Segunda revisão. Corrigido: o cartão dos 1 000 € já não toca no título em nenhum dos fotogramas vistos, e o carimbo deixou de pisar «230 €». «Só quando o trabalho é feito» está mais claro. Sem bloquear: o aviso «Exemplo ilustrativo» continua a desaparecer dos 6 aos 9 s (está na legenda); o carimbo ainda toca no «IVA» do cartão; aos 11 a 13 s o € do cartão encosta à margem direita. Regime simplificado: fonte indicada por quem produziu (OCC, IRS declaração modelo 3, art. 3.º, n.º 6 do CIRS); confirmei que a página existe, não li o texto. Mantém-se a validação no gabinete."
+  }
+ },
+ {
+  "id": "SS-030",
+  "mp4": "semsuor/SS-030b.mp4",
+  "brand": "semsuor",
+  "tags_in_comment": false,
+  "math": [],
+  "pendente": [
+   "confirmar que a história é tua e pode ser contada",
+   "ouvir o som"
+  ],
+  "revisao": {
+   "id": "SS-030",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "880ec2907560d69ea3df6f0a5f6be27f5afedda3aa44deb6e2fb38f20d5bd920",
+   "veredicto": "APROVA",
+   "notas": "História com mistério e revelação, coerente com a nota do SS-028, que dá o episódio como real. Lê-se bem e a imagem de abertura é forte. Melhorias: «uma que avariou» não diz o quê, escrever «uma automação que avariou»; «Já te aconteceu?» é pergunta fraca para um caso tão raro; a revelação chega a meio (9 s de 18), podia vir mais tarde. Falta o Tiago confirmar que pode contar a história."
+  }
+ },
+ {
+  "id": "WO-011",
+  "mp4": "weddingos/WO-011b.mp4",
+  "brand": "weddingos",
+  "tags_in_comment": true,
+  "math": [],
+  "pendente": [
+   "ouvir o som"
+  ],
+  "revisao": {
+   "id": "WO-011",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "215f2ffbc6cc04ab635455d9b0a54eb07b20799ab6755a0cdfb2d898145b30d2",
+   "veredicto": "APROVA",
+   "notas": "Segunda revisão. Corrigido: a folha de trás é agora «Música», desviada e rodada, e a presença até à 01h00 faz sentido. O contrato lê-se como folha própria. Sem bloquear: a margem de cima do contrato continua pouco marcada contra a folha «Música»; na queda dos papéis (3,4 a 3,7 s) o contrato fica tapado por instantes, o que se lê como movimento; a caixa da legenda tapa parte da cláusula 5."
+  }
+ },
+ {
+  "id": "NV-008",
+  "mp4": "onervo/NV-008b.mp4",
+  "brand": "onervo",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "30/130*100",
+    23.1,
+    0.05
+   ],
+   [
+    "100/.7",
+    142.86,
+    0.01
+   ],
+   [
+    "130*.3",
+    39.0,
+    0.001
+   ],
+   [
+    "200000*(.3-30/130)",
+    13846.0,
+    1.0
+   ]
+  ],
+  "pendente": [
+   "ouvir o som"
+  ],
+  "revisao": {
+   "id": "NV-008",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "7fad49147077439a22aff9cd660638d028d1ea1799620ba72a079a9785913e3e",
+   "veredicto": "APROVA",
+   "notas": "Contas certas: 23,1%, 39 €, 142,86 €, 13 846 €. Gancho com conflito e resposta no fim. Melhorias: aos 6 a 9 s a faixa vermelha e o tracejado não dizem o que são, pôr «faltam 9 €»; nesse momento o título pousa no cartão e o amarelo perde contraste, afastar a câmara; no primeiro meio segundo a caixa «+30 €» está acima de y 220 e pode ficar sob a interface do Instagram; «39 €» e «+42,86 €» seguidos confundem, dizer «a 130 €, tinham de sobrar 39 €»."
+  }
+ },
+ {
+  "id": "FW-022",
+  "mp4": "fwc/FW-022b.mp4",
+  "brand": "fwc",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "25*12",
+    300.0,
+    0.0
+   ]
+  ],
+  "pendente": [
+   "rejeitar o FW-018 (mesmo dado, mesma hora)",
+   "ouvir o som"
+  ],
+  "revisao": {
+   "id": "FW-022",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "f5e9b64dd0838a686130008b14b798ad4c2b328369b2d7d15b81b194bcca7de8",
+   "veredicto": "APROVA",
+   "notas": "Números iguais aos da nota do FW-018 e frase correta (pessoas, não casas); 3 das 10 casas apagam-se, a imagem conta o dado. 25 x 12 = 300 certo. Melhorias: o ecrã não diz de que país, pôr «Em Portugal» no gancho; a fonte fica sobre as moedas e por cima dos 300 €, que não são do Eurostat, mostrar «Eurostat, 2025» só nos primeiros 6 s; no fim acendem todas as casas, o que promete mais do que 25 € resolvem; o meio é mais conselho do que história. Não publicar também o FW-018 agendado para 5/1: é o mesmo tema e o mesmo dado."
+  }
+ }
+]

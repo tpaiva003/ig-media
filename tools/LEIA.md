@@ -14,7 +14,7 @@ Estilos validados pelo Tiago (lista de aprovados em `aprovados.md`). Varia o est
 | Montagem de fotos (antes e depois, dia e noite) | `tools` | `render.py spec.json` (secção abaixo) |
 
 - Música original diferente em cada reel: `tools/reels/music2.py <duração> <saída.wav> <id> <calm|warm|upbeat|drive>`. Reels publicados à mão pelo Tiago (música em tendência na app) vão também numa versão `<id>-sem-musica.mp4` (`ffmpeg -an -c:v copy`).
-- QA obrigatório antes de publicar: `python3 tools/qa_reels.py lista.json` (lista: id, mp4, brand, texts, caption, math). Só avança o que der OK. Correr também `python3 tools/qa_abertura.py lista.json`.
+- QA obrigatório antes de publicar: `python3 tools/qa_reels.py lista.json` (lista: id, mp4, brand, texts, caption, math). Só avança o que der OK. A porta final é `python3 tools/selo.py lote.json` (ver MANUAL, secção Selo de qualidade).
 - Vídeos do jogo em bruto: `invicta/raw/AAAA-MM-DD/`, índice em `invicta/raw/INDEX.md`.
 - Pastas de saída: semsuor, fwc, contasorg, rachar, onervo, weddingos, invicta. Link: https://cdn.jsdelivr.net/gh/tpaiva003/ig-media@<commit curto>/<pasta>/<id>.mp4
 

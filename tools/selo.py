@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Selo de qualidade: a única porta antes de um reel ser aprovado.
+
+  python3 selo.py lote.json [--rever]      (--rever: cria folhas de fotogramas para o revisor)
+
+lote.json: [{id, mp4, brand, caption, texts?, math?, composicao?, tags_in_comment?, pendente?: [..],
+             revisao?: {por, data, sha256, veredicto: "APROVA"|"BLOQUEIA", notas}}]
+A revisão é de quem NÃO fez o vídeo e fica presa ao sha256 do ficheiro: se o vídeo mudar, deixa de valer.
+Resultado: SELO (pode ser aprovado) · CONDICIONADO (falta uma confirmação do Tiago) · SEM SELO (não mostrar para aprovação).
+"""
+import hashlib,json,pathlib,re,subprocess,sys
+H=pathlib.Path(__file__).resolve().parent;sys.path.insert(0,str(H))
+import qa_reels,qa_abertura
+FECHO=re.compile(r"(?i)\b(?:segue|siga|sigam): a seguir\b");SEGUE=re.compile(r"(?i)\b(?:segue|siga|sigam|segue-nos)\b")
+def sha(p):return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+def som(p):
+    x=subprocess.run(['ffmpeg','-hide_banner','-i',p,'-af','ebur128=peak=true,silencedetect=n=-45dB:d=0.7','-f','null','-'],capture_output=True,text=True).stderr
+    e=[];i=float(re.findall(r"I:\s+(-?[\d.]+) LUFS",x)[-1])
+    if not -19<=i<=-13:e.append(f'volume {i} LUFS (entre -19 e -13)')
+    m=[float(s) for s in re.findall(r"silence_start: (-?[\d.]+)",x)]
+    if m and m[0]<.3:e.append('começa em silêncio')
+    return e
+def ficha(it):
+    f=pathlib.Path(it['mp4']).with_suffix('.ficha.json');return json.loads(f.read_text()) if f.exists() else {}
+def um(it):
+    f=ficha(it);h=sha(it['mp4']);e=[];T=it.get('texts') or f.get('textos') or []
+    if f and f['sha256']!=h:e.append('a ficha é de outra versão do vídeo')
+    if not T:e.append('faltam os textos do ecrã (texts)')
+    e+=qa_reels.check({**it,'texts':T})[1]+qa_abertura.video(it['mp4'])+som(it['mp4'])
+    for nome,t in(('ecrã',' '.join(T)),('legenda',it.get('caption',''))):
+        b,a=qa_abertura.escrita(t);e+=[f'{x} ({nome})' for x in b]
+        if len(a)>=2:e.append(f'reescrever a {nome}: '+', '.join(a))
+        if FECHO.search(t):e.append(f'fecho proibido «Segue: a seguir» ({nome})')
+    if not SEGUE.search(' '.join(T)):e.append('não pede para seguir no ecrã')
+    it['composicao']=it.get('composicao') or f.get('composicao')
+    if not it['composicao']:e.append('falta a composição')
+    r=it.get('revisao')
+    if not r:e.append('falta a revisão independente')
+    elif r.get('sha256')!=h:e.append('o vídeo mudou depois da revisão: rever de novo')
+    elif r.get('veredicto')!='APROVA':e.append('revisor bloqueou: '+r.get('notas',''))
+    it['_ult']=(T or [''])[-1];return e,h
+def lote(L):
+    """regras do conjunto, com 4 ou mais reels: no máximo metade com a mesma composição e metade a acabar em pergunta"""
+    e=[]
+    if len(L)<4:return e
+    C=[i['composicao'] for i in L]
+    for c in set(C):
+        if C.count(c)>len(L)/2:e.append(f'{C.count(c)} de {len(L)} reels com a composição «{c}»')
+    p=sum('?' in i['_ult'] for i in L)
+    if p>len(L)/2:e.append(f'{p} de {len(L)} acabam em pergunta')
+    return e
+def folha(it,d):
+    d.mkdir(exist_ok=True);o=d/f"{it['id']}.jpg"
+    subprocess.run(['ffmpeg','-v','error','-y','-i',it['mp4'],'-vf','fps=1,scale=270:-1,tile=6x4','-frames:v','1',str(o)],check=True);print('ver',o,sha(it['mp4']))
+def main():
+    L=json.load(open(sys.argv[1]))
+    if '--rever' in sys.argv:
+        for i in L:folha(i,pathlib.Path(sys.argv[1]).resolve().parent/'revisao')
+        return
+    R=[];mau=0
+    for i in L:
+        e,h=um(i);s='SEM SELO' if e else 'CONDICIONADO' if i.get('pendente') else 'SELO';mau+=bool(e)
+        R.append({'id':i['id'],'selo':s,'sha256':h,'erros':e,'pendente':i.get('pendente',[])});print(f"{i['id']:8s} {s:13s}",'; '.join(e or i.get('pendente',[])))
+    g=lote(L)
+    if g:
+        mau+=1;print('LOTE SEM SELO:','; '.join(g))
+        for r in R:r['selo']='SEM SELO';r['erros'].append('lote: '+'; '.join(g))
+    else:print('LOTE OK')
+    pathlib.Path(sys.argv[1]).with_suffix('.selo.json').write_text(json.dumps(R,ensure_ascii=False,indent=1));sys.exit(bool(mau))
+if __name__=='__main__':main()

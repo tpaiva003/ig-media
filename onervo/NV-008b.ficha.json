@@ -1,0 +1,14 @@
+{
+ "cena": "nv008",
+ "composicao": "titulo-baixo",
+ "textos": [
+  "Somaste 30%. Ficaste com 23%.",
+  "Custou 100 €. Vendeste a 130 €.",
+  "Mas 30 em 130 são 23,1%. Para 30%, tinham de sobrar 39 €.",
+  "O preço certo era 142,86 €. Custo a dividir por 0,70.",
+  "Refaz a conta do teu último preço. Segue. Próximo: 1 200 € que viraram 1 000."
+ ],
+ "zonas": "OK",
+ "dur": 14.5,
+ "sha256": "7fad49147077439a22aff9cd660638d028d1ea1799620ba72a079a9785913e3e"
+}

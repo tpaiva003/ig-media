@@ -1,0 +1,60 @@
+[
+ {
+  "id": "RA-012",
+  "selo": "CONDICIONADO",
+  "sha256": "91568945676ced3cb2cf4b975d6f3b58675558b17291c54214dcc8245d3b46c8",
+  "erros": [],
+  "pendente": [
+   "confirmar que o Rachar propõe a divisão a partir do talão",
+   "ouvir o som"
+  ]
+ },
+ {
+  "id": "CO-022",
+  "selo": "CONDICIONADO",
+  "sha256": "41b6035d6fc9e431de8198f587e2f14f344290c43d9197be64c25318284634f6",
+  "erros": [],
+  "pendente": [
+   "validar no gabinete",
+   "ouvir o som"
+  ]
+ },
+ {
+  "id": "SS-030",
+  "selo": "CONDICIONADO",
+  "sha256": "880ec2907560d69ea3df6f0a5f6be27f5afedda3aa44deb6e2fb38f20d5bd920",
+  "erros": [],
+  "pendente": [
+   "confirmar que a história é tua e pode ser contada",
+   "ouvir o som"
+  ]
+ },
+ {
+  "id": "WO-011",
+  "selo": "CONDICIONADO",
+  "sha256": "215f2ffbc6cc04ab635455d9b0a54eb07b20799ab6755a0cdfb2d898145b30d2",
+  "erros": [],
+  "pendente": [
+   "ouvir o som"
+  ]
+ },
+ {
+  "id": "NV-008",
+  "selo": "CONDICIONADO",
+  "sha256": "7fad49147077439a22aff9cd660638d028d1ea1799620ba72a079a9785913e3e",
+  "erros": [],
+  "pendente": [
+   "ouvir o som"
+  ]
+ },
+ {
+  "id": "FW-022",
+  "selo": "CONDICIONADO",
+  "sha256": "f5e9b64dd0838a686130008b14b798ad4c2b328369b2d7d15b81b194bcca7de8",
+  "erros": [],
+  "pendente": [
+   "rejeitar o FW-018 (mesmo dado, mesma hora)",
+   "ouvir o som"
+  ]
+ }
+]

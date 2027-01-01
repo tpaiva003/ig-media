@@ -1,0 +1,15 @@
+{
+ "cena": "wo011",
+ "composicao": "titulo-baixo",
+ "textos": [
+  "A festa acaba à 01h00. Está no contrato.",
+  "É um por fornecedor. Quem lê todos?",
+  "Mais uma hora? Paga-se à parte.",
+  "Cancelar? O sinal não volta.",
+  "Hoje pedíamos um resumo à IA. E levávamos as dúvidas à reunião.",
+  "Leiam a segunda cláusula. Sigam. Próximo: o acesso que demos tarde."
+ ],
+ "zonas": "OK",
+ "dur": 17,
+ "sha256": "215f2ffbc6cc04ab635455d9b0a54eb07b20799ab6755a0cdfb2d898145b30d2"
+}

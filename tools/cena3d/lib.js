@@ -31,5 +31,6 @@ export function setup({bg='#0b0908',env=.35,exposure=1,fog}={}){
   const c=new THREE.PerspectiveCamera(32,1080/1920,.1,200);return{r,s,c}}
 export function spot(s,col,int,pos,tgt,{angle=.6,pen=.8,size=1024,bias=-.0004,radius=6}={}){const l=new THREE.SpotLight(col,int,0,angle,pen,1.6);l.position.set(...pos);l.target.position.set(...tgt);l.castShadow=true;l.shadow.mapSize.set(size,size);l.shadow.bias=bias;l.shadow.radius=radius;s.add(l,l.target);return l}
 // legendas: [{t0,t1,html,cls,y}] em HTML por cima do 3D. A primeira está visível no fotograma 0.
-export function captions(list){const root=document.getElementById('cap');const E=list.map(c=>{const d=document.createElement('div');d.className='c '+(c.cls||'');d.style.top=(c.y??(c.cls==='k'?232:284))+'px';d.innerHTML=c.html;root.appendChild(d);return d});
+// base: y do título. 284 = em cima; 1230 = em baixo (cena com baixo:true)
+export function captions(list,base=284){const root=document.getElementById('cap');const E=list.map(c=>{const d=document.createElement('div');d.className='c '+(c.cls||'');d.style.top=(c.y??(c.cls==='k'?base-(base>900?66:52):base))+'px';d.innerHTML=c.html;root.appendChild(d);return d});
   return t=>list.forEach((c,i)=>{const on=t>=c.t0&&t<c.t1;E[i].style.display=on?'block':'none';if(!on)return;const a=c.t0<=0?1:ease((t-c.t0)/.22),o=Math.min(1,(c.t1-t)/.12);E[i].style.opacity=Math.min(a,c.keep?1:o);E[i].style.transform=`translateY(${(1-a)*26}px)`})}

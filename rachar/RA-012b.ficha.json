@@ -1,0 +1,15 @@
+{
+ "cena": "ra012",
+ "composicao": "titulo-topo",
+ "textos": [
+  "Jantar de 4: 100 €. A Rita comeu sopa.",
+  "O dela são 7 €. Couvert 2 €, sopa 3,50 €, água 1,50 €.",
+  "Mas a dividir por 4, paga 25 €.",
+  "18 € a mais. E ela não disse nada.",
+  "Larga o talão no Rachar. Tens logo uma proposta de divisão.",
+  "Tu dizias alguma coisa? Segue. O próximo: 50/50 no casal."
+ ],
+ "zonas": "OK",
+ "dur": 17,
+ "sha256": "91568945676ced3cb2cf4b975d6f3b58675558b17291c54214dcc8245d3b46c8"
+}
