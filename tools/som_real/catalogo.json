@@ -421,5 +421,29 @@
   "licenca": "CC0-1.0",
   "origem": "gravacao",
   "obs": "resposta acustica medida numa sala real"
+ },
+ "lixadeira": {
+  "ficheiro": "audio/lixadeira.ogg",
+  "autor": "jameswrowles",
+  "fonte": "https://freesound.org/s/516579/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Orbital Sander"
+ },
+ "telemovel_vibra": {
+  "ficheiro": "audio/telemovel_vibra.ogg",
+  "autor": "steeltowngaming",
+  "fonte": "https://freesound.org/s/537738/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "iPhone Vibrate on Wood Table (microfone Sennheiser 416)"
+ },
+ "lapis_madeira": {
+  "ficheiro": "audio/lapis_madeira.ogg",
+  "autor": "hadescolossus",
+  "fonte": "https://freesound.org/s/703421/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "mark the tree with a pencil"
  }
 }
