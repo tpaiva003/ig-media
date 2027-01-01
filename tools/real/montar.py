@@ -52,7 +52,9 @@ def plano(p,pasta):
     """lê o trecho do clip já recortado ao alto, com folga para o movimento"""
     c=str(pathlib.Path(pasta)/f"{p['clip']}.mp4");w,h=map(int,subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',c],capture_output=True,text=True).stdout.strip().strip(',').split(',')[:2])
     z0=p.get('base',1);ch=int(h/z0)//2*2;cw=int(ch*9/16)//2*2;x=int(min(max(p.get('cx',.5)*w-cw/2,0),w-cw));y=int(min(max(p.get('cy',.5)*h-ch/2,0),h-ch));n=round(p['ate']*FPS)-round(p['de']*FPS)
-    P=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(p['in']),'-i',c,'-vf',f'crop={cw}:{ch}:{x}:{y},scale={W}:{A}:flags=lanczos'+(',hflip' if p.get('espelho') else ''),'-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
+    xe=str(x)
+    if 'cx_fim' in p:x1=min(max(p['cx_fim']*w-cw/2,0),w-cw);xe=f"'{x}+({x1-x:.1f})*min(t/{n/FPS:.3f},1)'"  # acompanha o objeto quando a câmara se mexe
+    P=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(p['in']),'-i',c,'-vf',f'crop={cw}:{ch}:{xe}:{y},scale={W}:{A}:flags=lanczos'+(',hflip' if p.get('espelho') else ''),'-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
     for i in range(n):
         b=P.stdout.read(W*A*3)
         if len(b)<W*A*3:raise SystemExit(f"clip {p['clip']} acabou antes do fim do plano")
