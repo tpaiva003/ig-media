@@ -22,13 +22,34 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 4. Um pedido: seguir, com o nome do próximo episódio. O próximo episódio tem de existir: registar em "Promessas" (separador Aprendizagens) e cumprir na semana seguinte.
 5. Séries: Sem Suor "Aconteceu-me"; FWC "A conta escondida"; Contas Organizadas "Este dinheiro é seu?"; Rachar "É justo?"; O Nervo "Onde foi o dinheiro?"; WeddingOS "Se fosse hoje"; Invicta: ação, pessoas e regras do Porto.
 
+## Estruturas e princípios (obrigatório no lote, campo `guiao`)
+Escolhe-se UMA estrutura por reel e marcam-se as seis batidas em segundos. O selo confirma a ordem e o sítio: desejo no fotograma 0, problema até aos 4 s, viragem entre 30% e 75%, desfecho entre 60% e 92%.
+- `MAS/LOGO` (ABT, Randy Olson): situação, MAS problema, LOGO ação. Por defeito, para histórias curtas.
+- `ESPINHA` (Story Spine, Kenn Adams): todos os dias..., até que um dia..., por causa disso..., até que finalmente... Para hábitos que mudam.
+- `CIRCULO` (Story Circle, Dan Harmon): sai do conforto e volta mudado; o último plano repete o primeiro com uma diferença. Para erros próprios (Sem Suor).
+Depois passa-se a história por quatro perguntas:
+1. *Curiosidade* (Loewenstein): que pergunta fica aberta aos 3 s, e só fecha no desfecho?
+2. *Colar na memória* (SUCCESs, Heath): há um objeto concreto que a pessoa consegue descrever amanhã?
+3. *Partilha* (STEPPS, Berger): a quem é que alguém envia isto, e o que diz dele próprio ao enviar? Escrever em `partilha`. O Instagram dá peso ao tempo de visualização e aos envios por alcance.
+4. *Carga* (Mayer): uma ideia de cada vez, texto curto ao lado do que mostra, nada no ecrã que não sirva a frase.
+Guião antes da imagem: `tools/guioes/<ID>.json`, com frase, plano e som de cada momento (exemplo: FW-022f).
+
+## Realismo
+- Pelo menos metade dos reels da semana usa imagem real: filmagem (`filmagem`) ou ecrã verdadeiro da app (`app`). Bonecos 3D (`3d`) são a exceção, para o que não se consegue filmar.
+- Filmagem só de banco com licença comercial confirmada na página do próprio clip, ou gravada pelo Tiago. Nunca gerada por IA: alguns bancos misturam as duas, por isso confirma-se clip a clip.
+- Mãos, objetos e lugares, sem caras reconhecíveis. Não se põe uma pessoa real a fazer de endividada, enganada ou desleixada.
+- Coerência: a mesma luz, a mesma cor e os mesmos objetos do princípio ao fim. Nada com dólares, matrículas ou letreiros estrangeiros visíveis. Um objeto repete-se (o frasco da Ana).
+- Cada vídeo leva `<video>.imagem.json`: tipo, sha256 e, nas filmagens, cada plano com id, fonte, licença, `ia: false`, `cara: false`.
+- Ritmo: plano novo a cada 1,5 a 3,5 s; grande plano no pior momento; o plano mais calmo vem logo antes da viragem.
+- Voz: só humana e gravada. Sem voz gravada, vai sem voz. Nunca voz sintética.
+
 ## Imagem
 6. Fotograma 0 completo: objeto, texto legível e valor final certo. Contadores nunca partem de zero no gancho.
    Etiqueta da marca sempre visível, com o que a conta é ("O Nervo · orçamentos para PME").
    Elenco: `cena3d/mundo.js` tem bonecos com humor, braços e olhar, mais cartões, lojas, carro, frasco e relógio. A cara mostra o que a pessoa sente em cada frase.
    Cartões: nunca por cima de caras, nunca cortados na margem, letra que se leia no telemóvel. Cada marca com a sua cor de cenário.
 7. Há sempre algo para ver: objeto 3D (`cena3d`), imagem real, ecrã real da app ou conversa. Texto sobre fundo liso não é um reel.
-8. Não repetir a mesma gramática (título em cima, objeto, pergunta) em mais de metade dos reels da semana. Alternar com conversa (`reels/chat.html`) e imagem real.
+8. Não repetir a mesma gramática (título em cima, objeto, pergunta) em mais de metade dos reels da semana. Alternar com conversa (`reels/chat.html`). Metade do lote tem imagem real (secção Realismo).
 9. Retirados: quadro branco, caras geradas por IA (usar iniciais), contadores no gancho.
 10. Texto entre y 220 e 1570 e até x 962. Nada tapa números. A porta só mede as legendas: o texto pousado nos objetos vê-se à mão.
 
@@ -55,6 +76,7 @@ Só gravações reais, feitas com microfone por pessoas. Nada sintetizado por c�
 
 0. **Espectador frio, antes de renderizar.** `python3 tools/cena3d/frio.py <pasta> <cena> ...` cria folhas com nomes neutros (para outros vídeos, `selo.py --rever` e mudar os nomes). Um subagente novo vê só as folhas, sem legenda, notas, marca ou objetivo, e responde: o que percebeu nos primeiros 2 s; a história em duas frases; quem é, o que queria, o que correu mal; em que segundo se perdeu; o que lhe pedem no fim; o que está feio ou tapado; notas de 0 a 10 de compreensão, vontade e beleza.
    São dois espectadores novos por volta: um de 35 anos a fazer scroll e outro de 55, pouco à vontade com contas e tecnologia (num modelo mais simples). Cada um diz também qual é a mensagem numa frase.
+   Cada um dá também notas de 0 a 10 a `vontade` ("via até ao fim e enviava a alguém?"), `beleza` e `realismo` ("parece feito por pessoas ou por uma máquina?"). Nenhuma abaixo de 6 e média de 7 ou mais em cada. Ser percebido deixou de chegar.
    Passa se os dois contarem a mesma história, acertarem na mensagem, nenhum der menos de 6 e a média for 7 ou mais. Uma pessoa real vale mais do que os dois: se alguém a sério não perceber, o reel volta atrás, diga o teste o que disser. Se não passar, reescreve-se a história (não só a frase) e testa-se com OUTRO subagente. Repete-se até passar, no máximo 4 voltas; depois disso a ideia cai.
    Mesmo quando passa, faz-se uma ronda de melhoria com as críticas de imagem. Depois de renderizar, o teste final é sobre o mp4 e fica em `compreensao` no lote, preso ao sha256.
 1. Quem produz corre `selo.py` e corrige tudo o que não depende do revisor.

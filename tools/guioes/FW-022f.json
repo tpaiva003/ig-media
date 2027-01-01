@@ -1,0 +1,82 @@
+{
+ "id": "FW-022",
+ "versao": "f (piloto com imagem real)",
+ "dur": 28.5,
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "desejo": 0,
+   "problema": 3,
+   "pior": 6.5,
+   "viragem": 10,
+   "desfecho": 19.5,
+   "licao": 22
+  },
+  "partilha": "a um amigo ou irmão que vive sempre até ao último euro: é mais fácil enviar a história da Ana do que dar um sermão"
+ },
+ "planos": [
+  [
+   0,
+   3,
+   "A Ana só queria chegar ao trabalho.",
+   "mãos no volante, chave a rodar, grande plano",
+   "motor de arranque que não pega"
+  ],
+  [
+   3,
+   6.5,
+   "Mas o carro não pegou. Arranjo: 280 €.",
+   "capô aberto, mãos de mecânico com ferramenta",
+   "oficina, metal, capô"
+  ],
+  [
+   6.5,
+   10,
+   "Não tinha o dinheiro. Teve de pedir emprestado.",
+   "carteira vazia a abrir, mãos paradas sobre a mesa",
+   "o ambiente apaga-se, fica o fecho da carteira"
+  ],
+  [
+   10,
+   13.5,
+   "Logo nesse mês, começou a guardar 25 €.",
+   "primeira moeda a cair num frasco vazio, visto de lado",
+   "uma moeda no vidro"
+  ],
+  [
+   13.5,
+   16.5,
+   "Todos os meses. Parecia pouco.",
+   "o mesmo frasco a encher",
+   "moedas, cada vez mais cheias"
+  ],
+  [
+   16.5,
+   19.5,
+   "Mas um dia avariou a máquina da roupa.",
+   "tambor parado, água, mãos a tirar roupa molhada",
+   "máquina a parar, água a pingar"
+  ],
+  [
+   19.5,
+   22,
+   "Desta vez tinha 300 €. Pagou ela.",
+   "mãos a contar o dinheiro e a pousá-lo na mesa",
+   "notas, moedas pousadas"
+  ],
+  [
+   22,
+   24.5,
+   "Começa com o que conseguires.",
+   "o frasco outra vez, com uma moeda a cair (fecha o círculo com o plano 4)",
+   "a mesma moeda no vidro"
+  ],
+  [
+   24.5,
+   28.5,
+   "Segue. O próximo: o mínimo do cartão sai caro?",
+   "mão a pousar um cartão ao lado do frasco",
+   "cartão na mesa"
+  ]
+ ]
+}

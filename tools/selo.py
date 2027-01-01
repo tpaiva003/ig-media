@@ -5,6 +5,8 @@
 
 lote.json: [{id, mp4, brand, caption, texts?, math?, composicao?, tags_in_comment?, pendente?: [..],
              compreensao?: [{por, data, sha256, imagem?, reconto, historia_certa: bool, mensagem, mensagem_certa: bool, compreensao: 0-10, perdeu_se?}, ...] (2 ou mais),
+             (cada espectador dá também vontade, beleza e realismo, 0-10)
+             guiao: {estrutura: "MAS/LOGO"|"ESPINHA"|"CIRCULO", batidas: {desejo,problema,pior,viragem,desfecho,licao: segundos}, partilha: "a quem se envia e porquê"},
              revisao?: {por, data, sha256, veredicto: "APROVA"|"BLOQUEIA", notas}}]
 A compreensão é do «espectador frio»: só vê os fotogramas, sem legenda nem contexto, e conta a história por palavras dele.
 A revisão é de quem NÃO fez o vídeo e fica presa ao sha256 do ficheiro: se o vídeo mudar, deixa de valer.
@@ -55,6 +57,47 @@ def compreensao(C,h,p):
     m=sum(c.get('compreensao',0) for c in C)/len(C)
     if m<MIN_COMPREENSAO:e.append(f'compreensão média {m:.1f}/10 (mínimo {MIN_COMPREENSAO})')
     return e
+def qualidade(C):
+    """ser percebido não chega: dá vontade de ver, é bonito e não parece artificial. Nenhum abaixo de 6, média de 7 ou mais"""
+    C=[C] if isinstance(C,dict) else C or [];e=[]
+    for k in('vontade','beleza','realismo'):
+        v=[c.get(k) for c in C]
+        if not v or any(not isinstance(x,(int,float)) for x in v):e.append(f'falta a nota de {k}');continue
+        m=sum(v)/len(v)
+        if min(v)<6 or m<7:e.append(f'{k}: {v}, média {m:.1f} (nenhum abaixo de 6, média 7)')
+    return e
+ESTRUTURAS=('MAS/LOGO','ESPINHA','CIRCULO');BATIDAS=('desejo','problema','pior','viragem','desfecho','licao')
+def guiao(g,D):
+    """a história está montada numa estrutura conhecida e as batidas caem no sítio certo"""
+    if not g:return ['falta o guião (estrutura, batidas e a quem se envia)']
+    e=[];b=g.get('batidas',{})
+    if g.get('estrutura') not in ESTRUTURAS:e.append('estrutura desconhecida: '+str(g.get('estrutura')))
+    if not str(g.get('partilha','')).strip():e.append('falta dizer a quem se envia e porquê')
+    f=[k for k in BATIDAS if not isinstance(b.get(k),(int,float))]
+    if f:return e+['faltam batidas: '+', '.join(f)]
+    t=[b[k] for k in BATIDAS]
+    if t!=sorted(t) or len(set(t))<len(t):e.append('batidas fora de ordem')
+    if b['desejo']>.5:e.append('o desejo não está no primeiro fotograma')
+    if b['problema']>4:e.append(f"o problema só chega aos {b['problema']} s (máximo 4)")
+    if not .3<=b['viragem']/D<=.75:e.append(f"viragem aos {b['viragem']/D:.0%} do vídeo (entre 30% e 75%)")
+    if not .6<=b['desfecho']/D<=.92:e.append(f"desfecho aos {b['desfecho']/D:.0%} do vídeo (entre 60% e 92%)")
+    return e
+TIPOS=('filmagem','app','3d','conversa')
+def origem_imagem(p,h):
+    """de onde vem a imagem. Filmagem real exige autor ou banco, página e licença; imagem gerada por IA não entra"""
+    f=pathlib.Path(p).with_suffix('.imagem.json')
+    if not f.exists():return ['imagem sem prova de origem (.imagem.json)'],None
+    d=json.loads(f.read_text());e=[]
+    if not mesma(d,h,p):e.append('a prova da imagem é de outra versão do vídeo')
+    if d.get('tipo') not in TIPOS:e.append('tipo de imagem desconhecido')
+    if d.get('tipo')=='filmagem':
+        if len(d.get('clips',[]))<4:e.append('menos de 4 planos filmados')
+        for c in d.get('clips',[]):
+            n=c.get('id','?')
+            if not str(c.get('fonte','')).startswith('http') or not c.get('licenca'):e.append(f'plano «{n}» sem página ou licença')
+            if c.get('ia') is not False:e.append(f'plano «{n}»: confirmar que não foi gerado por IA')
+            if c.get('cara') is not False:e.append(f'plano «{n}»: cara reconhecível (usar mãos, objetos e lugares)')
+    return e,d.get('tipo')
 def duracoes(p):
     x=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_type,duration','-of','json',p],capture_output=True,text=True).stdout)['streams'];d={s['codec_type']:float(s['duration']) for s in x}
     return [f"imagem acaba aos {d['video']:.1f} s e o som aos {d['audio']:.1f} s"] if abs(d['video']-d['audio'])>.2 else []
@@ -73,7 +116,9 @@ def um(it):
     if not SEGUE.search(' '.join(T)):e.append('não pede para seguir no ecrã')
     it['composicao']=it.get('composicao') or f.get('composicao')
     if not it['composicao']:e.append('falta a composição')
-    e+=compreensao(it.get('compreensao'),h,it['mp4'])
+    e+=compreensao(it.get('compreensao'),h,it['mp4'])+qualidade(it.get('compreensao'))
+    D=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',it['mp4']],capture_output=True,text=True).stdout)
+    e+=guiao(it.get('guiao'),D);o,it['_tipo']=origem_imagem(it['mp4'],h);e+=o
     r=it.get('revisao')
     if not r:e.append('falta a revisão independente')
     elif not mesma(r,h,it['mp4']):e.append('o vídeo mudou depois da revisão: rever de novo')
@@ -86,6 +131,8 @@ def lote(L):
     C=[i['composicao'] for i in L]
     for c in set(C):
         if C.count(c)>len(L)/2:e.append(f'{C.count(c)} de {len(L)} reels com a composição «{c}»')
+    r=sum(i.get('_tipo') in('filmagem','app') for i in L)
+    if r<len(L)/2:e.append(f'só {r} de {len(L)} reels têm imagem real (mínimo metade)')
     p=sum('?' in i['_ult'] for i in L)
     if p>len(L)/2:e.append(f'{p} de {len(L)} acabam em pergunta')
     return e
