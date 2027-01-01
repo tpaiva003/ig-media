@@ -239,6 +239,22 @@
   "origem": "gravacao",
   "obs": "hit - wooden spoon - dropped onto counter 04"
  },
+ "suspiro": {
+  "ficheiro": "audio/suspiro.ogg",
+  "autor": "ckvoiceover",
+  "fonte": "https://freesound.org/s/401333/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Man gasp of breath"
+ },
+ "risinho": {
+  "ficheiro": "audio/risinho.ogg",
+  "autor": "amoyssiadis",
+  "fonte": "https://freesound.org/s/397673/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "short - female - laugh - chuckle - giggle - AIFF 24 bits"
+ },
  "cartao1": {
   "ficheiro": "audio/cartao1.ogg",
   "autor": "Kenney",

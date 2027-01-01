@@ -1,6 +1,6 @@
 {
 "id": "WO-011",
-"dur": 21.8,
+"dur": 28,
 "camadas": [
 {
 "som": "batida_dj",
@@ -35,7 +35,6 @@
 {
 "som": "espanto",
 "t": 2.4,
-"de": 0.0,
 "dur": 2.3,
 "pico": -9,
 "fo": 1.2,
@@ -47,7 +46,7 @@
 "som": "burburinho",
 "t": 3.2,
 "dur": 8.2,
-"nivel": -44,
+"nivel": -42,
 "lp": 3500,
 "fi": 0.8,
 "fo": 0.6,
@@ -57,9 +56,16 @@
 {
 "som": "sala_329569",
 "t": 2.4,
-"dur": 16,
-"nivel": -54,
+"nivel": -52,
 "ciclo": 1
+},
+{
+"som": "trinco",
+"t": 5.75,
+"pico": -12,
+"pan": 0.4,
+"sala": "acustica_salao",
+"molhado": 0.5
 },
 {
 "som": "pagina1",
@@ -131,32 +137,50 @@
 "molhado": 0.25
 },
 {
-"som": "trinco",
-"t": 17.9,
-"pico": -12,
-"sala": "acustica_salao",
-"molhado": 0.5
+"som": "livro1",
+"t": 17,
+"pico": -13,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
 },
 {
 "som": "batida_dj",
-"t": 18.4,
-"dur": 3.4,
+"t": 18.6,
+"dur": 3.0,
 "ciclo": 1,
-"nivel": -23,
-"lp": 3200,
-"fi": 0.02,
+"nivel": -22,
+"lp": 2200,
+"fi": 0.05,
+"fo": 0.03,
 "sala": "acustica_salao",
 "molhado": 0.5
 },
 {
 "som": "festa",
-"t": 18.4,
+"t": 18.6,
 "de": 9.6,
-"dur": 3.4,
-"nivel": -25,
+"dur": 3.0,
+"nivel": -26,
+"lp": 3000,
 "fi": 0.1,
+"fo": 0.05,
 "sala": "acustica_salao",
 "molhado": 0.5
+},
+{
+"som": "trinco",
+"t": 21.6,
+"pico": -8,
+"sala": "acustica_salao",
+"molhado": 0.5
+},
+{
+"som": "livro2",
+"t": 24.7,
+"pico": -11,
+"sala": "acustica_quarto",
+"molhado": 0.25
 }
 ]
 }

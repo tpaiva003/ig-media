@@ -8,6 +8,15 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
    Frases inteiras, que um amigo diria em voz alta. Uma ideia e no máximo dois números por frase. Nenhuma palavra técnica sem se perceber pelo contexto ("sinal", "regime", "cruzar fontes" ficaram de fora).
    Cada frase fica pelo menos 3 s no ecrã e a imagem muda com ela: se tirar o texto, a imagem ainda conta o essencial.
    A história é exemplo ou é real. Se for exemplo, a legenda diz "História ilustrativa". Nunca prometer no vídeo o que a app não faz: confirmar no produto.
+   **Estrutura fixa (o Tiago mostrou um reel a uma pessoa e ela não percebeu, 1/1/2027):**
+   a) *Desejo*: o que a pessoa quer, visível na imagem ("O Vasco ia comprar este café").
+   b) *Problema*: alguém ou algo mete-se no caminho, dito em fala ("Não compres!").
+   c) *Pior momento*: o que está quase a perder ("quase desistiu do sonho"). Sem isto ninguém se importa.
+   d) *Viragem*: a pessoa faz uma coisa concreta e vê-se a fazê-la (vai à rua procurar o rival).
+   e) *Desfecho visível*: um objeto muda (À VENDA passa a VENDIDO). Nunca um sorriso sem razão.
+   f) *Lição numa frase*, tirada do que se acabou de ver.
+   Regras: ordem cronológica (se o gancho mostra o fim, a frase seguinte diz "Começou assim"). Um só problema por vídeo e nada para contar ou calcular se a história viver sem isso. Quem fala, fala em balão preso à cabeça. O que é imaginado começa por "E se" e vai em sépia com moldura (`ese` na cena), e depois volta-se à realidade. Termos como IVA explicam-se em quatro palavras. O "próximo" também tem de ser percebido por quem nunca viu a conta.
+   Teste final antes de desenhar: contar a história em voz alta em 15 segundos. Se for preciso explicar, reescrever.
 2. O gancho é uma frase concreta com conflito ou com algo que não bate certo. Não entrega a explicação. A resposta chega depois de 70% do vídeo, sempre que a história o permitir.
 3. Nada de lista de três no meio. Nada de slogan no fim.
 4. Um pedido: seguir, com o nome do próximo episódio. O próximo episódio tem de existir: registar em "Promessas" (separador Aprendizagens) e cumprir na semana seguinte.
@@ -45,7 +54,8 @@ Só gravações reais, feitas com microfone por pessoas. Nada sintetizado por c�
 `python3 tools/selo.py lote.json` é a única porta. Junta a técnica, as contas, o arranque, o som, a escrita, o fecho, a zona segura e as regras do lote, e exige uma revisão independente.
 
 0. **Espectador frio, antes de renderizar.** `python3 tools/cena3d/frio.py <pasta> <cena> ...` cria folhas com nomes neutros (para outros vídeos, `selo.py --rever` e mudar os nomes). Um subagente novo vê só as folhas, sem legenda, notas, marca ou objetivo, e responde: o que percebeu nos primeiros 2 s; a história em duas frases; quem é, o que queria, o que correu mal; em que segundo se perdeu; o que lhe pedem no fim; o que está feio ou tapado; notas de 0 a 10 de compreensão, vontade e beleza.
-   Passa com história bem recontada e compreensão de 7 ou mais. Se não passar, reescreve-se a história (não só a frase) e testa-se com OUTRO subagente. Repete-se até passar, no máximo 4 voltas; depois disso a ideia cai.
+   São dois espectadores novos por volta: um de 35 anos a fazer scroll e outro de 55, pouco à vontade com contas e tecnologia (num modelo mais simples). Cada um diz também qual é a mensagem numa frase.
+   Passa se os dois contarem a mesma história, acertarem na mensagem, nenhum der menos de 6 e a média for 7 ou mais. Uma pessoa real vale mais do que os dois: se alguém a sério não perceber, o reel volta atrás, diga o teste o que disser. Se não passar, reescreve-se a história (não só a frase) e testa-se com OUTRO subagente. Repete-se até passar, no máximo 4 voltas; depois disso a ideia cai.
    Mesmo quando passa, faz-se uma ronda de melhoria com as críticas de imagem. Depois de renderizar, o teste final é sobre o mp4 e fica em `compreensao` no lote, preso ao sha256.
 1. Quem produz corre `selo.py` e corrige tudo o que não depende do revisor.
 2. `selo.py lote.json --rever` cria uma folha por reel, com um fotograma por segundo. Um revisor que NÃO fez o vídeo (um subagente novo, lançado no fim da revisão semanal) vê as folhas e alguns fotogramas inteiros, compara cada frase com a fonte e escreve `revisao`: por, data, sha256, veredicto, notas.

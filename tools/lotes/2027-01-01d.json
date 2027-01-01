@@ -1,0 +1,338 @@
+[
+ {
+  "id": "RA-012",
+  "mp4": "saida/RA-012.mp4",
+  "brand": "rachar",
+  "caption": "A Rita só comeu uma sopa. Com o couvert e a água, 7 €. Os amigos pediram polvo, bife e bacalhau.\n\nA conta deu 100 € e um deles disse: «Dividimos por quatro!» A Rita pagou 25 €, mais 18 € do que comeu, e não disse nada.\n\nE se um amigo tivesse dito «cada um paga o que comeu»?\n\nTu dizias, ou pagavas e calavas?\n\nSegue. O próximo: num casal, quem ganha mais paga mais renda da casa?\n\nHistória ilustrativa.\n#rachar #dividircontas #jantardeamigos #amigos",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "100/4",
+    25,
+    0
+   ],
+   [
+    "2+3.5+1.5",
+    7,
+    0
+   ],
+   [
+    "25-7",
+    18,
+    0
+   ],
+   [
+    "7+31*3",
+    100,
+    0
+   ]
+  ],
+  "pendente": [
+   "ouvir o som real"
+  ],
+  "revisao": {
+   "id": "RA-012",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "c96baee6488057a1444625e652f2f43141de87d16cb757e365bbe8312d327b43",
+   "veredicto": "APROVA",
+   "notas": "Corrigido: o 25 € da Rita lê-se sempre, com o +18 € por baixo, dos 11,3 s até à cena do 'e se' e dos 17 s ao fim. O +18 € toca na base do cartão sem tapar o número. Contas certas: 2+3,50+1,50=7; 100/4=25; 25-7=18; 31x3+7=100. Ecrã, balões e legenda coerentes. A melhorar, sem bloquear: aos 14 s o balão tapa por instantes o carrapito da Rita (cara visível); aos 9 s o cartão da esquerda encosta à margem (número legível); o couvert e a água que fazem os 7 € só estão na legenda. Som não ouvido.",
+   "imagem": "b6e6811820cc9ceb7b01a136c9cd5c29"
+  },
+  "compreensao": [
+   {
+    "por": "espectador de 55 anos",
+    "data": "2027-01-01",
+    "sha256": "c96baee6488057a1444625e652f2f43141de87d16cb757e365bbe8312d327b43",
+    "imagem": "b6e6811820cc9ceb7b01a136c9cd5c29",
+    "reconto": "Só comeu sopa, dividiram por quatro, pagou 25 € e não disse nada.",
+    "historia_certa": true,
+    "mensagem": "Numa conta dividida, diz-se quando não é justo.",
+    "mensagem_certa": true,
+    "compreensao": 7
+   },
+   {
+    "por": "espectador de 35 anos",
+    "data": "2027-01-01",
+    "sha256": "c96baee6488057a1444625e652f2f43141de87d16cb757e365bbe8312d327b43",
+    "imagem": "b6e6811820cc9ceb7b01a136c9cd5c29",
+    "reconto": "Comeu uma sopa de 7 € e pagou 25 €. Calou-se.",
+    "historia_certa": true,
+    "mensagem": "Cada um devia pagar o que comeu.",
+    "mensagem_certa": true,
+    "compreensao": 9
+   }
+  ]
+ },
+ {
+  "id": "CO-022",
+  "mp4": "saida/CO-022.mp4",
+  "brand": "contasorg",
+  "caption": "Uma cliente pagou 1 230 € à Marta. A Marta achou que era tudo dela, foi de férias e gastou tudo.\n\nQuando voltou, tinha de pagar 230 € de IVA. O IVA é um imposto: a cliente pagou-o à Marta para ela o entregar ao Estado. Nunca foi dela.\n\nAgora, quando um cliente paga, põe logo o IVA de lado. Vale também para pagamentos adiantados: o IVA é devido no período em que recebe, mesmo que o trabalho só se faça depois. E se já passou a fatura, o IVA pode ter de ser pago antes de o cliente lhe pagar.\n\nSiga. O próximo: a fatura do restaurante é despesa?\n\nBase legal: Código do IVA, artigos 8.º e 36.º. História ilustrativa, com IVA a 23%, regime normal e sem IVA a deduzir.\nEste conteúdo é informativo e não dispensa a análise do seu caso concreto.\n#contasorganizadas #iva #recibosverdes #pme",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "1000*1.23",
+    1230.0,
+    0.001
+   ],
+   [
+    "1000*.23",
+    230.0,
+    0.001
+   ]
+  ],
+  "pendente": [
+   "validar no gabinete",
+   "ouvir o som real"
+  ],
+  "revisao": {
+   "id": "CO-022",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "5feb2fa7349a4a4b4c5217450196f8858eb882295b7f8db382f0768bc0330768",
+   "veredicto": "APROVA",
+   "notas": "Contas certas: 1000x1,23=1230; IVA 230. Nenhuma frase sobre IVA induz em erro no caso descrito (regime normal, 23%, gasto pessoal sem IVA a deduzir), e a legenda declara esses pressupostos. Ressalva: 'quando um cliente paga, põe logo o IVA de lado' é conselho de tesouraria; no regime normal o IVA de uma fatura emitida pode ser devido antes de o cliente pagar. Convém uma frase na legenda. Por confirmar: texto em vigor dos artigos 8.º e 36.º do CIVA e validação no gabinete. Imagem limpa, moedas a cair são animação. Som não ouvido.",
+   "imagem": "77f8668bc65337056c8df87a21b42776"
+  },
+  "compreensao": [
+   {
+    "por": "espectador de 55 anos",
+    "data": "2027-01-01",
+    "sha256": "5feb2fa7349a4a4b4c5217450196f8858eb882295b7f8db382f0768bc0330768",
+    "imagem": "77f8668bc65337056c8df87a21b42776",
+    "reconto": "Recebeu 1230 €, achou que era tudo dela, gastou nas férias e depois tinha 230 € de IVA para pagar.",
+    "historia_certa": true,
+    "mensagem": "Quando um cliente paga, põe logo o IVA de lado.",
+    "mensagem_certa": true,
+    "compreensao": 7
+   },
+   {
+    "por": "espectador de 35 anos",
+    "data": "2027-01-01",
+    "sha256": "5feb2fa7349a4a4b4c5217450196f8858eb882295b7f8db382f0768bc0330768",
+    "imagem": "77f8668bc65337056c8df87a21b42776",
+    "reconto": "Achou que os 1230 € eram dela e gastou tudo; depois apareceram 230 € de IVA.",
+    "historia_certa": true,
+    "mensagem": "O IVA não é teu, põe-no logo de lado.",
+    "mensagem_certa": true,
+    "compreensao": 9
+   }
+  ]
+ },
+ {
+  "id": "SS-030",
+  "mp4": "saida/SS-030.mp4",
+  "brand": "semsuor",
+  "caption": "O Vasco ia comprar um café e perguntou à IA se era boa ideia. A resposta: não compres, já há outro café nessa rua.\n\nDois cafés na mesma rua? Quase desistiu. Mas foi ver com os próprios olhos e só encontrou um café: o que ele ia comprar.\n\nO «rival» era o próprio negócio.\n\nA história é ilustrativa, mas o erro é real: aconteceu-me com uma automação minha, que pôs um negócio à venda na lista dos seus próprios concorrentes. Desde então, a IA procura e eu confirmo.\n\nSegue. O próximo: duas automações minhas estragaram o trabalho uma da outra.\n\n#semsuor #automacao #negocios #ia",
+  "tags_in_comment": false,
+  "math": [],
+  "pendente": [
+   "confirmar que podes contar que te aconteceu",
+   "ouvir o som real"
+  ],
+  "revisao": {
+   "id": "SS-030",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "b92892f5b4ff949890c5642308a499447abaa9a8f6f99f54934574f24eb63970",
+   "veredicto": "APROVA",
+   "notas": "História coerente do princípio ao fim, À VENDA passa a VENDIDO, anónima, sem nomes, setor nem local reais. Sem bloqueio, a melhorar: o balão azul da IA cobre o cabelo do Vasco (1-3 s, 5-6,5 s e 18,5-21 s), sem tapar olhos nem boca; o tablet fica ligeiramente cortado à esquerda aos 7-10 s. Por confirmar com o Tiago: que o episódio lhe aconteceu e que o pode contar, e que o próximo episódio (duas automações) também é real. Som não ouvido.",
+   "imagem": "d2bbb0dbe0f0c778b682c5927c4303df"
+  },
+  "compreensao": [
+   {
+    "por": "espectador de 55 anos",
+    "data": "2027-01-01",
+    "sha256": "b92892f5b4ff949890c5642308a499447abaa9a8f6f99f54934574f24eb63970",
+    "imagem": "d2bbb0dbe0f0c778b682c5927c4303df",
+    "reconto": "O Vasco quis comprar um café, a IA disse que não porque havia outro na rua. Foi ver e não havia rival: a IA contou o mesmo café.",
+    "historia_certa": true,
+    "mensagem": "A IA ajuda, mas engana-se: confirma antes de decidir.",
+    "mensagem_certa": true,
+    "compreensao": 8
+   },
+   {
+    "por": "espectador de 35 anos",
+    "data": "2027-01-01",
+    "sha256": "b92892f5b4ff949890c5642308a499447abaa9a8f6f99f54934574f24eb63970",
+    "imagem": "d2bbb0dbe0f0c778b682c5927c4303df",
+    "reconto": "A IA disse para não comprar por haver outro café na rua. Foi ver e o rival era o próprio café.",
+    "historia_certa": true,
+    "mensagem": "A IA engana-se, confirma antes de decidir.",
+    "mensagem_certa": true,
+    "compreensao": 7
+   }
+  ]
+ },
+ {
+  "id": "WO-011",
+  "mp4": "saida/WO-011.mp4",
+  "brand": "weddingos",
+  "caption": "🇵🇹 A Inês e o Rui dançavam. À 01h00, a música parou.\n\nImploraram por mais uma hora, mas a hora de fim estava no contrato do DJ, que eles tinham assinado. Eram tantos contratos que não leram aquele até ao fim.\n\nE se tivessem perguntado antes de assinar? O DJ podia ficar até às 3.\n\nPerguntem a cada fornecedor: a que horas acaba, e o que é preciso para ficar mais tempo? O WeddingOS ajuda a preparar essas perguntas.\n\nE a vossa festa, acaba a que horas?\n\nSigam. O próximo: avisámos os fornecedores tarde demais.\n\n🇬🇧 Inês and Rui were dancing. At 1 am, the music stopped. It was in the DJ contract they had signed. Before you sign, ask every supplier: what time does it end?\n\nHistória ilustrativa.",
+  "tags_in_comment": true,
+  "math": [],
+  "pendente": [
+   "ouvir o som real"
+  ],
+  "revisao": {
+   "id": "WO-011",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "e0473b7f28f79cf331db817e78cd5c25130db9f2ce39e10e1179d57731b2e46e",
+   "veredicto": "APROVA",
+   "notas": "Corrigido: já não está truncado. Imagem e som têm 28,0 s (840 fotogramas, sem erros de descodificação). 'Mas ninguém perguntou...' vê-se dos 21,6 aos 24,5 s; a lição e o pedido entram aos 24,6 s e ficam até ao último fotograma (3,4 s). Dá para ler a lição, mas lição e pedido juntos são 17 palavras: é justo, mais 1 s ajudava. Ecrã, contrato, relógio (1h e 3h) e legenda coerentes. A melhorar, sem bloquear: aos 6 s o balão 'Não posso.' tapa a parte de baixo do relógio (ponteiros visíveis); 'assinado pelos noivos' no contrato é muito claro e pequeno. 'O WeddingOS ajuda a preparar essas perguntas' não foi confirmado no produto. Som não ouvido.",
+   "imagem": "4685d1b464f27380b6382f707a200973"
+  },
+  "compreensao": [
+   {
+    "por": "espectador de 55 anos",
+    "data": "2027-01-01",
+    "sha256": "e0473b7f28f79cf331db817e78cd5c25130db9f2ce39e10e1179d57731b2e46e",
+    "imagem": "4685d1b464f27380b6382f707a200973",
+    "reconto": "A música parou à 01h00, pediram mais e não deu: estava no contrato que não leram.",
+    "historia_certa": true,
+    "mensagem": "Antes de assinar, perguntem a que horas acaba a festa.",
+    "mensagem_certa": true,
+    "compreensao": 7
+   },
+   {
+    "por": "espectador de 35 anos",
+    "data": "2027-01-01",
+    "sha256": "e0473b7f28f79cf331db817e78cd5c25130db9f2ce39e10e1179d57731b2e46e",
+    "imagem": "4685d1b464f27380b6382f707a200973",
+    "reconto": "O DJ parou à 01h00 porque assinaram isso sem ler. Se perguntassem, ia até às 3.",
+    "historia_certa": true,
+    "mensagem": "Perguntem a hora de fim antes de assinar.",
+    "mensagem_certa": true,
+    "compreensao": 9
+   }
+  ]
+ },
+ {
+  "id": "NV-008",
+  "mp4": "saida/NV-008.mp4",
+  "brand": "onervo",
+  "caption": "O Nuno fez uma mesa que lhe custou 100 € e pô-la à venda por 130 €.\n\nUma cliente pediu 25% de desconto. Ele fez a conta de cabeça: ganho 30, tiro 25, ainda sobram 5.\n\nMas 25% de 130 € são 32,50 €. Recebeu 97,50 € por uma mesa que lhe custou 100 € e perdeu 2,50 €.\n\nCom este preço, o desconto máximo sem perder dinheiro era de 23%.\n\nAntes de dizeres sim, faz a conta em euros.\n\nSegue. O próximo: 200 € que se perderam no Excel.\n\nHistória ilustrativa, valores sem IVA.\n#onervo #pme #descontos #precos",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "100*1.3",
+    130,
+    0.001
+   ],
+   [
+    "130*.25",
+    32.5,
+    0.001
+   ],
+   [
+    "130-32.5",
+    97.5,
+    0.001
+   ],
+   [
+    "100-97.5",
+    2.5,
+    0.001
+   ],
+   [
+    "30/130*100",
+    23.1,
+    0.05
+   ]
+  ],
+  "pendente": [
+   "ouvir o som real"
+  ],
+  "revisao": {
+   "id": "NV-008",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "6d040e30523d56761a27a80b7f3171882b0c5590b476d91f7508a386a9c2ed95",
+   "veredicto": "APROVA",
+   "notas": "Contas certas: 25% de 130=32,50; 130-32,50=97,50; perda 2,50; desconto máximo 30/130=23,08%, 23% certo. Ecrã, balões, cartões e legenda coerentes; sinal de menos permitido. Sem bloqueio, a melhorar: aos 19-20,5 s o cartão -2,50 € fica no ar, um pouco acima do de 97,50 €, e encosta à margem direita (número legível). 'Trabalhei de graça?!' fica aquém: perdeu dinheiro. Som não ouvido.",
+   "imagem": "f281bf76f1fad45a9fdc4d875c4ee92a"
+  },
+  "compreensao": [
+   {
+    "por": "espectador de 55 anos",
+    "data": "2027-01-01",
+    "sha256": "6d040e30523d56761a27a80b7f3171882b0c5590b476d91f7508a386a9c2ed95",
+    "imagem": "f281bf76f1fad45a9fdc4d875c4ee92a",
+    "reconto": "Mesa custou 100 €, pedia 130 €, aceitou 25% de desconto de cabeça e perdeu 2,50 €.",
+    "historia_certa": true,
+    "mensagem": "Antes de dizer sim a um desconto, faça a conta em euros.",
+    "mensagem_certa": true,
+    "compreensao": 7
+   },
+   {
+    "por": "espectador de 35 anos",
+    "data": "2027-01-01",
+    "sha256": "6d040e30523d56761a27a80b7f3171882b0c5590b476d91f7508a386a9c2ed95",
+    "imagem": "f281bf76f1fad45a9fdc4d875c4ee92a",
+    "reconto": "Fez uma mesa por 100 €, deu 25% sobre 130 € e perdeu dinheiro.",
+    "historia_certa": true,
+    "mensagem": "Faz a conta do desconto em euros antes de aceitar.",
+    "mensagem_certa": true,
+    "compreensao": 7
+   }
+  ]
+ },
+ {
+  "id": "FW-022",
+  "mp4": "saida/FW-022.mp4",
+  "brand": "fwc",
+  "caption": "O carro da Ana avariou e ela teve de pedir 280 € emprestados.\n\nComo ela, 3 em cada 10 pessoas em Portugal não conseguem pagar um imprevisto. Em 2025 eram 29,2%.\n\nA Ana não quis voltar a pedir. Guardou 25 € todos os meses. Parecia pouco, mas ao fim de um ano tinha 300 €. Quando a máquina da roupa avariou, já tinha o dinheiro.\n\nComeça com o que conseguires, nem que sejam 5 €.\n\nSegue. O próximo: quanto custa pagar só o mínimo do cartão.\n\nFonte: Eurostat, EU-SILC 2025, pessoas em agregados sem capacidade para pagar uma despesa inesperada. História ilustrativa.\nConteúdo educativo, não é recomendação financeira.\n#financialwellnessclub #poupanca #fundodeemergencia #literaciafinanceira",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "25*12",
+    300,
+    0
+   ],
+   [
+    "300-280",
+    20,
+    0
+   ]
+  ],
+  "pendente": [
+   "rejeitar o FW-018 (mesmo dado, mesma hora)",
+   "ouvir o som real"
+  ],
+  "revisao": {
+   "id": "FW-022",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "23bb679a8420274bb47f80495ddbf1af8fe3de84c07800d1e3f42e9af8254de8",
+   "veredicto": "APROVA",
+   "notas": "Corrigido: o ecrã diz 'Guardou 25 € todos os meses', igual à legenda e ao cartão 'por mês'. Contas certas: 25x12=300; 300-280=20. 29,2% igual no ecrã e na legenda, 3 em 10 é arredondamento correto; valor não reconfirmado no Eurostat (revisão sem internet). Textos e números legíveis; as moedas no ar aos 16-17 s são o pagamento a ir para a máquina, não um erro. A melhorar, sem bloquear: o frasco dos 300 € mostra 9 moedas, e não 12. Não publicar junto do FW-018 (mesmo dado). Som não ouvido.",
+   "imagem": "2e805d7cff2809e55850a1e6c38aee33"
+  },
+  "compreensao": [
+   {
+    "por": "espectador de 55 anos",
+    "data": "2027-01-01",
+    "sha256": "23bb679a8420274bb47f80495ddbf1af8fe3de84c07800d1e3f42e9af8254de8",
+    "imagem": "2e805d7cff2809e55850a1e6c38aee33",
+    "reconto": "Pediu 280 € para o carro, guardou 25 € por mês e na avaria seguinte pagou ela.",
+    "historia_certa": true,
+    "mensagem": "Pequenas poupanças mensais evitam pedir emprestado.",
+    "mensagem_certa": true,
+    "compreensao": 8
+   },
+   {
+    "por": "espectador de 35 anos",
+    "data": "2027-01-01",
+    "sha256": "23bb679a8420274bb47f80495ddbf1af8fe3de84c07800d1e3f42e9af8254de8",
+    "imagem": "2e805d7cff2809e55850a1e6c38aee33",
+    "reconto": "Pediu 280 €, poupou 25 € por mês e pagou sozinha o arranjo da máquina.",
+    "historia_certa": true,
+    "mensagem": "Poupa o que conseguires.",
+    "mensagem_certa": true,
+    "compreensao": 9
+   }
+  ]
+ }
+]

@@ -4,7 +4,7 @@
   python3 selo.py lote.json [--rever]      (--rever: cria folhas de fotogramas para o revisor)
 
 lote.json: [{id, mp4, brand, caption, texts?, math?, composicao?, tags_in_comment?, pendente?: [..],
-             compreensao?: {por, data, sha256, reconto, historia_certa: true|false, compreensao: 0-10, vontade: 0-10, beleza: 0-10, perdeu_se?},
+             compreensao?: [{por, data, sha256, imagem?, reconto, historia_certa: bool, mensagem, mensagem_certa: bool, compreensao: 0-10, perdeu_se?}, ...] (2 ou mais),
              revisao?: {por, data, sha256, veredicto: "APROVA"|"BLOQUEIA", notas}}]
 A compreensão é do «espectador frio»: só vê os fotogramas, sem legenda nem contexto, e conta a história por palavras dele.
 A revisão é de quem NÃO fez o vídeo e fica presa ao sha256 do ficheiro: se o vídeo mudar, deixa de valer.
@@ -41,16 +41,28 @@ def som(p):
 def ficha(it):
     f=pathlib.Path(it['mp4']).with_suffix('.ficha.json');return json.loads(f.read_text()) if f.exists() else {}
 MIN_COMPREENSAO=7
-def compreensao(c,h,p):
-    if not c:return ['falta o teste do espectador frio']
-    if not mesma(c,h,p):return ['o vídeo mudou depois do teste do espectador frio: repetir']
+def compreensao(C,h,p):
+    """dois espectadores frios no mínimo; todos contam a mesma história e acertam na mensagem; nenhum abaixo de 6, média de 7 ou mais"""
+    C=[C] if isinstance(C,dict) else C or []
+    if len(C)<2:return ['faltam espectadores frios (mínimo 2, um deles pouco atento)']
     e=[]
-    if not str(c.get('reconto','')).strip():e.append('o espectador frio não recontou a história')
-    if c.get('historia_certa') is not True:e.append('o espectador frio contou outra história')
-    if c.get('compreensao',0)<MIN_COMPREENSAO:e.append(f"compreensão {c.get('compreensao',0)}/10 (mínimo {MIN_COMPREENSAO})")
+    for c in C:
+        q=c.get('por','espectador')
+        if not mesma(c,h,p):e.append(f'o vídeo mudou depois do teste ({q}): repetir')
+        if not str(c.get('reconto','')).strip() or c.get('historia_certa') is not True:e.append(f'{q} não contou a história certa')
+        if not str(c.get('mensagem','')).strip() or c.get('mensagem_certa') is not True:e.append(f'{q} não percebeu a mensagem')
+        if c.get('compreensao',0)<6:e.append(f"{q}: compreensão {c.get('compreensao',0)}/10 (mínimo 6)")
+    m=sum(c.get('compreensao',0) for c in C)/len(C)
+    if m<MIN_COMPREENSAO:e.append(f'compreensão média {m:.1f}/10 (mínimo {MIN_COMPREENSAO})')
     return e
+def duracoes(p):
+    x=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_type,duration','-of','json',p],capture_output=True,text=True).stdout)['streams'];d={s['codec_type']:float(s['duration']) for s in x}
+    return [f"imagem acaba aos {d['video']:.1f} s e o som aos {d['audio']:.1f} s"] if abs(d['video']-d['audio'])>.2 else []
 def um(it):
-    f=ficha(it);h=sha(it['mp4']);e=[];T=it.get('texts') or f.get('textos') or []
+    f=ficha(it);h=sha(it['mp4']);e=duracoes(it['mp4'])
+    it['composicao']=it.get('composicao') or f.get('composicao') or '?';it['_ult']=''
+    if e:return e,h
+    T=it.get('texts') or f.get('textos') or []
     if f and not mesma(f,h,it['mp4']):e.append('a ficha é de outra versão do vídeo')
     if not T:e.append('faltam os textos do ecrã (texts)')
     e+=qa_reels.check({**it,'texts':T})[1]+qa_abertura.video(it['mp4'])+som(it['mp4'])+som_real(it['mp4'],h)

@@ -1,0 +1,59 @@
+[
+ {
+  "id": "RA-012",
+  "selo": "CONDICIONADO",
+  "sha256": "c96baee6488057a1444625e652f2f43141de87d16cb757e365bbe8312d327b43",
+  "erros": [],
+  "pendente": [
+   "ouvir o som real"
+  ]
+ },
+ {
+  "id": "CO-022",
+  "selo": "CONDICIONADO",
+  "sha256": "5feb2fa7349a4a4b4c5217450196f8858eb882295b7f8db382f0768bc0330768",
+  "erros": [],
+  "pendente": [
+   "validar no gabinete",
+   "ouvir o som real"
+  ]
+ },
+ {
+  "id": "SS-030",
+  "selo": "CONDICIONADO",
+  "sha256": "b92892f5b4ff949890c5642308a499447abaa9a8f6f99f54934574f24eb63970",
+  "erros": [],
+  "pendente": [
+   "confirmar que podes contar que te aconteceu",
+   "ouvir o som real"
+  ]
+ },
+ {
+  "id": "WO-011",
+  "selo": "CONDICIONADO",
+  "sha256": "e0473b7f28f79cf331db817e78cd5c25130db9f2ce39e10e1179d57731b2e46e",
+  "erros": [],
+  "pendente": [
+   "ouvir o som real"
+  ]
+ },
+ {
+  "id": "NV-008",
+  "selo": "CONDICIONADO",
+  "sha256": "6d040e30523d56761a27a80b7f3171882b0c5590b476d91f7508a386a9c2ed95",
+  "erros": [],
+  "pendente": [
+   "ouvir o som real"
+  ]
+ },
+ {
+  "id": "FW-022",
+  "selo": "CONDICIONADO",
+  "sha256": "23bb679a8420274bb47f80495ddbf1af8fe3de84c07800d1e3f42e9af8254de8",
+  "erros": [],
+  "pendente": [
+   "rejeitar o FW-018 (mesmo dado, mesma hora)",
+   "ouvir o som real"
+  ]
+ }
+]

@@ -62,9 +62,9 @@ def mistura(rec):
 def lufs(p):return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',subprocess.run(['ffmpeg','-hide_banner','-i',str(p),'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
 def main():
     rec=json.loads(pathlib.Path(sys.argv[1]).read_text());v,o=sys.argv[2],pathlib.Path(sys.argv[3]);M=mistura(rec);w=o.with_suffix('.tmp.wav')
-    def grava(g,out,args):subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-']+args[0]+['-af',f'volume={g}dB,alimiter=limit=.84:level=false:attack=3:release=80']+args[1]+[str(out)],input=M.astype(np.float32).tobytes(),check=True)
+    def grava(g,out,args):subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-']+args[0]+['-af',f'volume={g}dB,acompressor=threshold=-15dB:ratio=3.5:attack=4:release=90:knee=4,alimiter=limit=.74:level=false:attack=3:release=80']+args[1]+[str(out)],input=M.astype(np.float32).tobytes(),check=True)
     g=0
-    for _ in range(3):grava(g,w,([],[]));g+=rec.get('lufs',-17.5)-lufs(w)
+    for _ in range(6):grava(g,w,([],[]));g+=rec.get('lufs',-17.5)-lufs(w)
     grava(g,o,(['-i',v],['-map','1:v','-map','0:a','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart']));w.unlink()
     n=sorted({c['som'] for c in rec['camadas']}|{c['sala'] for c in rec['camadas'] if c.get('sala')})
     o.with_suffix('.som.json').write_text(json.dumps({'receita':rec['id'],'sha256':hashlib.sha256(o.read_bytes()).hexdigest(),'sons':{k:{x:CAT[k][x] for x in('autor','fonte','licenca','origem')} for k in n}},ensure_ascii=False,indent=1));print(o.name,round(lufs(o),1),'LUFS',len(rec['camadas']),'camadas')

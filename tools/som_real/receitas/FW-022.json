@@ -1,6 +1,6 @@
 {
 "id": "FW-022",
-"dur": 22.6,
+"dur": 22.8,
 "camadas": [
 {
 "som": "arranque_carro",
@@ -249,6 +249,14 @@
 "sala": "acustica_quarto",
 "molhado": 0.25,
 "pan": 0.3
+},
+{
+"som": "pancada_mesa",
+"t": 3.4,
+"pico": -12,
+"lp": 3000,
+"sala": "acustica_quarto",
+"molhado": 0.25
 }
 ]
 }

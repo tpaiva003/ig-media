@@ -16,18 +16,18 @@ def shots(port,cena,ts,out,idx):
         b=p.chromium.launch(args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);pg=b.new_page(viewport={'width':1080,'height':1920});err=[]
         pg.on('pageerror',lambda e:err.append(str(e)));pg.on('console',lambda m:err.append(m.text) if m.type=='error' and '404' not in m.text else None)
         pg.goto(f'http://127.0.0.1:{port}/cena3d/page.html?c={cena}')
-        try:pg.wait_for_function('window.READY===true',timeout=60000)
+        try:pg.wait_for_function('window.READY===true',timeout=180000)
         except Exception:raise SystemExit('erro na cena: '+' | '.join(err[:4]))
         meta=pg.evaluate('META')
         for k,t in zip(idx,ts) if ts else []:
             pg.evaluate(f'setT({t})');pg.screenshot(path=str(out/f'f{k:05d}.jpg'),type='jpeg',quality=92)
         b.close();return meta
-ZONA='''()=>{const o=[];document.querySelectorAll('#cap .c').forEach(e=>{if(e.style.display==='none')return;const g=document.createRange();g.selectNodeContents(e);const r=g.getBoundingClientRect();if(r.top<218||r.bottom>1570||r.right>962)o.push(e.innerText.slice(0,40)+` [${Math.round(r.top)}-${Math.round(r.bottom)}, dir ${Math.round(r.right)}]`)});const v=[...document.querySelectorAll('#cap .c')].filter(e=>e.style.display!=='none').map(e=>{const g=document.createRange();g.selectNodeContents(e);return g.getBoundingClientRect()});for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++)if(v[i].top<v[j].bottom-2&&v[j].top<v[i].bottom-2)o.push('legendas sobrepostas');return o}'''
+ZONA='''()=>{const o=[];document.querySelectorAll('#cap .c,#cap .b').forEach(e=>{if(e.style.display==='none')return;const g=document.createRange();g.selectNodeContents(e);const r=g.getBoundingClientRect();if(r.top<218||r.bottom>1570||r.right>962)o.push(e.innerText.slice(0,40)+` [${Math.round(r.top)}-${Math.round(r.bottom)}, dir ${Math.round(r.right)}]`)});const v=[...document.querySelectorAll('#cap .c,#cap .b')].filter(e=>e.style.display!=='none').map(e=>{const g=document.createRange();g.selectNodeContents(e);return g.getBoundingClientRect()});for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++)if(v[i].top<v[j].bottom-2&&v[j].top<v[i].bottom-2)o.push('legendas sobrepostas');return o}'''
 def zonas(port,cena):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
-        b=p.chromium.launch(args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);pg=b.new_page(viewport={'width':1080,'height':1920});pg.goto(f'http://127.0.0.1:{port}/cena3d/page.html?c={cena}&pr=.1');pg.wait_for_function('window.READY===true',timeout=60000);e=set()
-        for i in range(int(pg.evaluate('DUR')*2)):pg.evaluate(f'setT({i/2+.25})');e|=set(pg.evaluate(ZONA))
+        b=p.chromium.launch(args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']);pg=b.new_page(viewport={'width':1080,'height':1920});pg.goto(f'http://127.0.0.1:{port}/cena3d/page.html?c={cena}&pr=.1');pg.wait_for_function('window.READY===true',timeout=180000);e=set()
+        for i in range(int(pg.evaluate('DUR')*2)):pg.evaluate(f'setT({i/2+.45})');e|=set(pg.evaluate(ZONA))
         b.close();return sorted(e)
 def garante_three():
     if not TH.exists():
@@ -43,7 +43,7 @@ def main():
         ts=[float(x) for x in a[a.index('--frames')+1].split(',')];out.mkdir(parents=True,exist_ok=True);t0=time.time();shots(port,cena,ts,out,range(len(ts)));print('ok',round((time.time()-t0)/len(ts),2),'s/fotograma');return
     z=zonas(port,cena)
     if z:raise SystemExit('texto fora da zona segura: '+' | '.join(z))
-    meta=shots(port,cena,[],W,[]);n=int(meta['dur']*FPS);J=int(os.environ.get('JOBS','2'));procs=[]
+    meta=shots(port,cena,[],W,[]);n=round(meta['dur']*FPS);J=int(os.environ.get('JOBS','2'));procs=[]
     for j in range(J):
         code=f"import sys;sys.path.insert(0,{str(H)!r});import render,pathlib;ix=list(range({j},{n},{J}));render.shots({port},{cena!r},[i/30 for i in ix],pathlib.Path({str(W)!r}),ix)"
         procs.append(subprocess.Popen([sys.executable,'-c',code]))
