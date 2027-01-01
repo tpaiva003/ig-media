@@ -1,6 +1,6 @@
 {
 "id": "NV-008f",
-"dur": 31.0,
+"dur": 28.3,
 "camadas": [
 {
 "som": "oficina_relogio",
@@ -27,14 +27,35 @@
 "molhado": 0.25
 },
 {
-"som": "lixadeira",
-"t": 2.45,
-"de": 1.1,
-"dur": 3.0,
+"som": "serra",
+"t": 2.35,
+"de": 0.6,
+"dur": 1.65,
 "pico": -11,
 "golpe": false,
 "fi": 0.03,
-"fo": 0.12,
+"fo": 0.15,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "lapis_madeira",
+"t": 4.1,
+"de": 0.1,
+"dur": 0.65,
+"pico": -7,
+"golpe": false,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "lapis_madeira",
+"t": 4.8,
+"de": 1.2,
+"dur": 0.5,
+"pico": -8,
+"golpe": false,
+"vel": 1.03,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
@@ -60,7 +81,7 @@
 },
 {
 "som": "papel_folhear",
-"t": 8.5,
+"t": 8.1,
 "de": 3,
 "dur": 0.6,
 "pico": -15,
@@ -70,7 +91,7 @@
 },
 {
 "som": "madeira",
-"t": 9.7,
+"t": 9.3,
 "de": 0.3,
 "dur": 1.0,
 "pico": -13,
@@ -81,11 +102,11 @@
 },
 {
 "som": "teclado",
-"t": 11.9,
+"t": 11.25,
 "hp": 200,
 "abre": 20,
 "de": 1.85,
-"dur": 0.5,
+"dur": 0.35,
 "pico": -13,
 "golpe": false,
 "sala": "acustica_quarto",
@@ -93,7 +114,7 @@
 },
 {
 "som": "livro1",
-"t": 12.75,
+"t": 11.9,
 "pico": -10,
 "pan": 0.2,
 "sala": "acustica_quarto",
@@ -101,28 +122,29 @@
 },
 {
 "som": "lapis_madeira",
-"t": 15.3,
+"t": 13.6,
 "de": 0.1,
-"dur": 0.65,
+"dur": 0.62,
 "pico": -6,
 "golpe": false,
+"vel": 0.99,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "lapis_madeira",
-"t": 16.3,
+"t": 14.4,
 "de": 1.2,
-"dur": 0.65,
+"dur": 0.62,
 "pico": -5,
 "golpe": false,
-"vel": 0.97,
+"vel": 0.96,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "pancada_mesa",
-"t": 17.5,
+"t": 15.3,
 "pico": -12,
 "lp": 3500,
 "sala": "acustica_quarto",
@@ -130,7 +152,7 @@
 },
 {
 "som": "papel_rasgar",
-"t": 19.15,
+"t": 17.1,
 "dur": 0.35,
 "pico": -10,
 "sala": "acustica_quarto",
@@ -138,14 +160,14 @@
 },
 {
 "som": "livro3",
-"t": 19.35,
+"t": 17.35,
 "pico": -8,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "moedas2",
-"t": 20.3,
+"t": 18.3,
 "pico": -12,
 "pan": 0.2,
 "sala": "acustica_quarto",
@@ -153,27 +175,45 @@
 },
 {
 "som": "suspiro",
-"t": 22.4,
+"t": 20.3,
 "pico": -13,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
-"som": "lixadeira",
-"t": 24.65,
-"de": 1.5,
-"dur": 2.65,
-"pico": -13,
+"som": "papel_folhear",
+"t": 21.3,
+"de": 5,
+"dur": 0.7,
+"pico": -16,
+"lp": 5000,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "lapis_madeira",
+"t": 22.9,
+"de": 0.1,
+"dur": 0.65,
+"pico": -9,
 "golpe": false,
-"fi": 0.15,
-"fo": 0.3,
-"vel": 0.98,
+"vel": 1.02,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "lapis_madeira",
+"t": 23.9,
+"de": 1.2,
+"dur": 0.6,
+"pico": -10,
+"golpe": false,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "trinco",
-"t": 28.0,
+"t": 25.6,
 "pico": -13,
 "pan": 0.3,
 "sala": "acustica_quarto",
@@ -181,7 +221,7 @@
 },
 {
 "som": "madeira",
-"t": 28.9,
+"t": 26.5,
 "de": 0.3,
 "dur": 1.0,
 "pico": -12,

@@ -29,7 +29,7 @@ def camadas(g):
     with tempfile.TemporaryDirectory() as d:
         f=pathlib.Path(d)/'p.html';o=pathlib.Path(d)/'p.png'
         for k,h in X:
-            f.write_text(f'<meta charset=utf-8><style>:root{{--ac:{ac}}}{CSS}</style>{h}')
+            f.write_text(f'<meta charset=utf-8><svg width=0 height=0 style="position:absolute"><filter id=mao x=-5% y=-5% width=110% height=110%><feTurbulence type=fractalNoise baseFrequency=.018 numOctaves=2 seed={len(k)+ord(k[-1])} /><feDisplacementMap in=SourceGraphic scale=13 /></filter></svg><style>.q,.et{{{{filter:url(#mao)}}}}:root{{--ac:{ac}}}{CSS}</style>{h}')
             for _ in range(6):  # o navegador leve cai de vez em quando: repetir
                 try:subprocess.run([nav,'--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--single-process','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={d}/u','--default-background-color=00000000',f'--window-size={W},{A+200}',f'--screenshot={o}',f'file://{f}'],capture_output=True,timeout=40)
                 except subprocess.TimeoutExpired:continue
@@ -94,7 +94,7 @@ def main():
             T=p.get('textos',[])
             for q,x in enumerate(T):
                 e=T[q+1]['t'] if q+1<len(T) else 1e9
-                if x['t']<=d<e:a=1 if k<3 else sai((d-x['t'])/.16);f=por(f,C[f't{i}.{q}'],a,14*(1-a))
+                if x['t']<=d<e:a=1 if k<3 or x.get('fixo') else sai((d-x['t'])/.16);f=por(f,C[f't{i}.{q}'],a,14*(1-a))
             f=np.clip(f,0,255).astype(np.uint8)
             if so is None:E.stdin.write(f.tobytes())
             elif k in so:cv2.imwrite(str(fd/f'{t:05.1f}.jpg'),f,[1,90])

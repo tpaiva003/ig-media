@@ -1,29 +1,29 @@
 {
  "id": "NV-008",
- "versao": "f (filmagem real)",
- "dur": 31,
+ "versao": "g (filmagem real, um só carpinteiro)",
+ "dur": 28.3,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
   "acento": "#ffe24a"
  },
  "cor": {
-  "preto": 0.07,
-  "branco": 0.79,
-  "sat": 1.14,
-  "gama": 0.95,
-  "b": 1.0,
-  "r": 1.02
+  "preto": 0.05,
+  "branco": 0.84,
+  "sat": 1.16,
+  "gama": 0.92,
+  "b": 1.04,
+  "r": 1.0
  },
  "guiao": {
   "estrutura": "MAS/LOGO",
   "batidas": {
    "gancho": 0,
-   "desejo": 2.5,
+   "desejo": 2.4,
    "problema": 5.4,
-   "pior": 11.8,
-   "viragem": 14.2,
-   "desfecho": 18.6,
-   "licao": 24.7
+   "pior": 11.2,
+   "viragem": 13,
+   "desfecho": 17.0,
+   "licao": 22.5
   },
   "partilha": "a um amigo que tem um negócio e diz sempre que sim aos descontos: é um aviso sem dar lições"
  },
@@ -97,7 +97,7 @@
   {
    "clip": 3110,
    "de": 0,
-   "ate": 2.5,
+   "ate": 2.4,
    "in": 9.6,
    "cx": 0.575,
    "cy": 1,
@@ -108,9 +108,10 @@
    ],
    "cor": {
     "preto": 0.02,
-    "branco": 0.8,
+    "branco": 0.74,
     "sat": 1.1,
-    "b": 0.96
+    "b": 1.02,
+    "gama": 0.92
    },
    "textos": [
     {
@@ -130,30 +131,59 @@
     }
    ],
    "cx_fim": 0.48999999999999994,
-   "sombra_topo": 0.42
+   "sombra_topo": 0.38
   },
   {
-   "clip": 776,
-   "de": 2.5,
-   "ate": 5.4,
-   "in": 4.5,
-   "cx": 0.72,
+   "clip": 774,
+   "de": 2.4,
+   "ate": 3.9,
+   "in": 11,
+   "cx": 0.395,
+   "cy": 0.9,
+   "base": 1.15,
    "zoom": [
-    1.02,
-    1.08
+    1,
+    1.04
+   ],
+   "cor": {
+    "preto": 0.1,
+    "branco": 0.6,
+    "sat": 1.25,
+    "gama": 0.95,
+    "b": 1.1
+   },
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Gastou 100 € em material."
+    }
+   ]
+  },
+  {
+   "clip": 778,
+   "de": 3.9,
+   "ate": 5.4,
+   "in": 0.6,
+   "cx": 0.512,
+   "cy": 0.616,
+   "base": 1.3,
+   "zoom": [
+    1,
+    1.04
    ],
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "Gastou 100 € em material.<br>Pediu <b>130 €.</b>"
+     "x": "Pediu <b>130 €</b> por ela."
     }
    ]
   },
   {
    "clip": 4915,
    "de": 5.4,
-   "ate": 8.4,
+   "ate": 8.0,
    "in": 0.3,
    "cx": 0.5,
    "zoom": [
@@ -162,12 +192,12 @@
    ],
    "cor": {
     "sat": 0.95,
-    "preto": 0.03,
-    "branco": 0.95,
-    "gama": 0.9
+    "preto": 0.02,
+    "branco": 0.9,
+    "gama": 0.85
    },
    "balao": {
-    "t": 0.2,
+    "t": 0.15,
     "lado": "e",
     "y": 470,
     "quem": "Cliente",
@@ -183,8 +213,8 @@
   },
   {
    "clip": 773,
-   "de": 8.4,
-   "ate": 11.8,
+   "de": 8.0,
+   "ate": 11.2,
    "in": 4.4,
    "cx": 0.66,
    "zoom": [
@@ -192,10 +222,10 @@
     1.05
    ],
    "balao": {
-    "t": 0.15,
+    "t": 0.12,
     "lado": "p",
     "y": 640,
-    "x": "Gastei 100, peço 130.<br>Ganho 30. Tiro 25…<br>Ainda sobram 5!"
+    "x": "130 menos 100: ganho 30 €.<br>Menos 25 €…<br>ainda sobram 5 €!"
    },
    "textos": [
     {
@@ -207,20 +237,20 @@
   },
   {
    "clip": 778,
-   "de": 11.8,
-   "ate": 14.2,
-   "in": 24.7,
-   "cx": 0.72,
-   "cy": 1,
-   "base": 1.6,
+   "de": 11.2,
+   "ate": 13.0,
+   "in": 16.3,
+   "cx": 0.512,
+   "cy": 0.616,
+   "base": 1.3,
    "zoom": [
     1,
-    1.05
+    1.03
    ],
    "balao": {
-    "t": 0.35,
+    "t": 0.2,
     "lado": "d",
-    "y": 560,
+    "y": 520,
     "quem": "Nuno",
     "x": "Está bem,<br>faço o desconto!"
    },
@@ -234,29 +264,31 @@
   },
   {
    "clip": 771,
-   "de": 14.2,
-   "ate": 18.6,
+   "de": 13.0,
+   "ate": 16.6,
    "in": 6,
    "cx": 0.27,
    "zoom": [
     1,
     1.03
    ],
-   "sombra_topo": 0.72,
+   "sombra_topo": 0.68,
    "quadro": [
     {
-     "t": 1.1,
+     "t": 0.6,
      "px": 130,
      "py": 1120,
      "s": 132,
-     "x": "25% de 130 €"
+     "x": "25% de 130 €",
+     "leva": 0.6
     },
     {
-     "t": 2.1,
+     "t": 1.4,
      "px": 130,
      "py": 1262,
      "s": 176,
-     "x": "= 32,50 €"
+     "x": "= 32,50 €",
+     "leva": 0.6
     }
    ],
    "textos": [
@@ -269,8 +301,8 @@
   },
   {
    "clip": 3110,
-   "de": 18.6,
-   "ate": 21.9,
+   "de": 16.6,
+   "ate": 19.8,
    "in": 9.4,
    "cx": 0.58,
    "cy": 1,
@@ -282,9 +314,10 @@
    "fy": 0.8,
    "cor": {
     "preto": 0.02,
-    "branco": 0.8,
+    "branco": 0.74,
     "sat": 1.1,
-    "b": 0.96
+    "b": 1.02,
+    "gama": 0.92
    },
    "textos": [
     {
@@ -304,7 +337,7 @@
     },
     {
      "t": 0.7,
-     "px": 110,
+     "px": 150,
      "py": 1330,
      "s": 165,
      "x": "<s> 130 € </s>\n<b>97,50 €</b>",
@@ -312,21 +345,20 @@
     }
    ],
    "cx_fim": 0.46779999999999994,
-   "sombra_topo": 0.5
+   "sombra_topo": 0.45
   },
   {
-   "clip": 778,
-   "de": 21.9,
-   "ate": 24.7,
-   "in": 32.2,
-   "cx": 0.69,
-   "cy": 1,
-   "base": 1.6,
+   "clip": 773,
+   "de": 19.8,
+   "ate": 22.5,
+   "in": 18.2,
+   "cx": 0.502,
+   "cy": 0.547,
+   "base": 1.105,
    "zoom": [
     1,
-    1.04
+    1.05
    ],
-   "escuro": 0.82,
    "textos": [
     {
      "t": 0,
@@ -336,14 +368,16 @@
    ]
   },
   {
-   "clip": 776,
-   "de": 24.7,
-   "ate": 27.5,
-   "in": 17.5,
-   "cx": 0.72,
+   "clip": 778,
+   "de": 22.5,
+   "ate": 25.1,
+   "in": 12.3,
+   "cx": 0.512,
+   "cy": 0.616,
+   "base": 1.3,
    "zoom": [
-    1.08,
-    1.02
+    1.05,
+    1
    ],
    "textos": [
     {
@@ -355,10 +389,11 @@
   },
   {
    "clip": 773,
-   "de": 27.5,
-   "ate": 31,
-   "in": 9.6,
-   "cx": 0.68,
+   "de": 25.1,
+   "ate": 28.3,
+   "in": 11.0,
+   "cx": 0.56,
+   "cy": 0.5,
    "zoom": [
     1,
     1.05
@@ -367,7 +402,7 @@
     {
      "t": 0,
      "c": "p",
-     "x": "Segue O Nervo.<br>Próxima história: 200 € perdidos no Excel."
+     "x": "E tu, já perdeste dinheiro num desconto? <b>Segue O Nervo.</b>"
     }
    ]
   }
