@@ -4,7 +4,7 @@ Cada plano do guião: {clip, de, ate, in, cx (centro horizontal 0-1), cy, zoom:[
 Os clips são de bancos com licença comercial confirmada (campo «clips» do guião). Nada é gerado por IA."""
 import json,sys,subprocess,pathlib,tempfile,hashlib
 import numpy as np,cv2
-from playwright.sync_api import sync_playwright
+import glob,os,shutil
 H=pathlib.Path(__file__).resolve().parent;W,A,FPS=1080,1920,24
 FT=H.parent/'reels'/'fonts'
 CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-normal.woff2);font-weight:700}}@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-500-normal.woff2);font-weight:500}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-400-normal.woff2);font-weight:400}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-600-normal.woff2);font-weight:600}}@font-face{{font-family:M;src:url(file://{H}/fontes/caveat-latin-700-normal.woff2)}}
@@ -24,12 +24,13 @@ def camadas(g):
         if 'balao' in p:b=p['balao'];j(f'b{i}',f"<div class='b {b['lado']}' style='top:{b['y']}px'>"+(f"<small>{b['quem']}</small>" if b.get('quem') else '')+b['x']+'</div>')
         for n,q in enumerate(p.get('quadro',[])):j(f'q{i}.{n}',f"<div class=q style='left:{q['px']}px;top:{q['py']}px;font-size:{q.get('s',120)}px;transform:rotate({q.get('r',-2)}deg)'>{q['x']}</div>")
     R={}
-    with tempfile.TemporaryDirectory() as d,sync_playwright() as pw:
-        f=pathlib.Path(d)/'p.html';b=pw.chromium.launch();pg=b.new_page(viewport=dict(width=W,height=A))
+    nav=os.environ.get('CHROME') or next((x for x in map(shutil.which,('google-chrome','chromium','chrome')) if x),None) or sorted(glob.glob('/ms-playwright/chromium-*/chrome-linux*/chrome')+glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome'))[-1]
+    with tempfile.TemporaryDirectory() as d:
+        f=pathlib.Path(d)/'p.html';o=pathlib.Path(d)/'p.png'
         for k,h in X:
-            f.write_text(f'<meta charset=utf-8><style>:root{{--ac:{ac}}}{CSS}</style>{h}');pg.goto(f'file://{f}');pg.evaluate('document.fonts.ready');pg.wait_for_timeout(60)
-            R[k]=cv2.imdecode(np.frombuffer(pg.screenshot(omit_background=True),np.uint8),cv2.IMREAD_UNCHANGED).astype(np.float32)
-        b.close()
+            f.write_text(f'<meta charset=utf-8><style>:root{{--ac:{ac}}}{CSS}</style>{h}')
+            subprocess.run([nav,'--headless=new','--no-sandbox','--disable-gpu','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={d}/u','--default-background-color=00000000',f'--window-size={W},{A+200}','--virtual-time-budget=800',f'--screenshot={o}',f'file://{f}'],check=True,capture_output=True)
+            R[k]=cv2.imread(str(o),cv2.IMREAD_UNCHANGED)[:A,:W].astype(np.float32);o.unlink()
     for k in R:R[k][...,3]/=255
     return R
 def por(f,o,a,dy=0):
