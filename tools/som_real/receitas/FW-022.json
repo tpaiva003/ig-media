@@ -1,0 +1,254 @@
+{
+"id": "FW-022",
+"dur": 22.6,
+"camadas": [
+{
+"som": "arranque_carro",
+"t": 0.05,
+"de": 0.05,
+"dur": 3.3,
+"pico": -8,
+"golpe": false,
+"fo": 0.5
+},
+{
+"som": "rua_rio",
+"t": 0,
+"dur": 4.3,
+"nivel": -45,
+"fi": 0.05
+},
+{
+"som": "burburinho",
+"t": 3.9,
+"dur": 4.4,
+"nivel": -33,
+"lp": 5000,
+"fi": 0.4,
+"fo": 0.5
+},
+{
+"som": "pancada_mesa",
+"t": 5.5,
+"pico": -10,
+"lp": 3500,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pancada_mesa",
+"t": 5.9,
+"pico": -10,
+"lp": 3500,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pancada_mesa",
+"t": 6.3,
+"pico": -10,
+"lp": 3500,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "sala_426767",
+"t": 8,
+"nivel": -52,
+"ciclo": 1
+},
+{
+"som": "janela",
+"t": 8,
+"nivel": -48,
+"ciclo": 1,
+"lp": 5000
+},
+{
+"som": "moedas_mao",
+"t": 8.95,
+"de": 0.0,
+"dur": 0.3,
+"vel": 0.96,
+"pico": -9,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas2",
+"t": 9.31,
+"vel": 1.03,
+"pico": -10,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas_mao",
+"t": 9.67,
+"de": 0.3,
+"dur": 0.3,
+"vel": 1,
+"pico": -11,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas2",
+"t": 10.03,
+"vel": 1.05,
+"pico": -9,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas_mao",
+"t": 10.39,
+"de": 0.6,
+"dur": 0.3,
+"vel": 0.98,
+"pico": -10,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas2",
+"t": 10.75,
+"vel": 1.02,
+"pico": -11,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas_mao",
+"t": 11.11,
+"de": 0.8999999999999999,
+"dur": 0.3,
+"vel": 0.96,
+"pico": -9,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas2",
+"t": 11.47,
+"vel": 1.03,
+"pico": -10,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas_mao",
+"t": 11.83,
+"de": 1.2,
+"dur": 0.3,
+"vel": 1,
+"pico": -11,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas2",
+"t": 12.19,
+"vel": 1.05,
+"pico": -9,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas_mao",
+"t": 12.55,
+"de": 1.5,
+"dur": 0.3,
+"vel": 0.98,
+"pico": -10,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "moedas2",
+"t": 12.91,
+"vel": 1.02,
+"pico": -11,
+"pan": 0.3,
+"sala": "acustica_azulejo",
+"molhado": 0.2
+},
+{
+"som": "livro2",
+"t": 13.0,
+"pico": -8,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "motor",
+"t": 14.8,
+"de": 0.4,
+"dur": 1.65,
+"nivel": -25,
+"lp": 700,
+"fi": 0.05,
+"fo": 0.08,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "lata",
+"t": 14.85,
+"de": 0.5,
+"dur": 1.3,
+"pico": -12,
+"ciclo": 1,
+"golpe": false,
+"lp": 4500,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "trinco",
+"t": 16.45,
+"pico": -8,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "moedas1",
+"t": 16.1,
+"pico": -10,
+"pan": 0.1,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "moedas_mao",
+"t": 16.35,
+"dur": 0.6,
+"pico": -11,
+"pan": 0.25,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "cartao2",
+"t": 16.8,
+"pico": -8,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": 0.3
+}
+]
+}

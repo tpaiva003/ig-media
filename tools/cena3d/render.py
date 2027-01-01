@@ -51,6 +51,10 @@ def main():
     mood=a[a.index('--mood')+1] if '--mood' in a else 'calm'
     subprocess.run([sys.executable,str(H.parent/'reels/music2.py'),str(meta['dur']),str(W/'m.wav'),cena,mood],check=True);sons(meta['som'],meta['dur'],W/'s.wav')
     subprocess.run(['ffmpeg','-y','-v','error','-framerate','30','-i',str(W/'f%05d.jpg'),'-i',str(W/'m.wav'),'-i',str(W/'s.wav'),'-filter_complex',f"[1]volume=.34[a];[a][2]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,afade=t=out:st={meta['dur']-1}:d=1[o]",'-map','0:v','-map','[o]','-c:v','libx264','-preset','slow','-crf','19','-maxrate','4600k','-bufsize','9000k','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','44100','-t',str(meta['dur']),'-movflags','+faststart',str(out)],check=True)
+    rec=H.parent/'som_real/receitas'/f'{out.stem}.json'
+    if rec.exists():
+        t=out.with_suffix('.sint.mp4');out.rename(t);subprocess.run([sys.executable,str(H.parent/'som_real/misturar.py'),str(rec),str(t),str(out)],check=True);t.unlink()
+    else:print('SEM SOM REAL: falta',rec,'(o selo bloqueia)')
     import hashlib
     out.with_suffix('.ficha.json').write_text(json.dumps({'cena':cena,'composicao':meta['composicao'],'textos':meta['textos'],'zonas':'OK','dur':meta['dur'],'sha256':hashlib.sha256(out.read_bytes()).hexdigest()},ensure_ascii=False,indent=1))
     subprocess.run(['rm','-rf',str(W)]);print(out)

@@ -1,0 +1,162 @@
+{
+"id": "WO-011",
+"dur": 21.8,
+"camadas": [
+{
+"som": "batida_dj",
+"t": 0,
+"dur": 2.15,
+"ciclo": 1,
+"nivel": -20,
+"lp": 3200,
+"fi": 0.02,
+"fo": 0.02,
+"sala": "acustica_salao",
+"molhado": 0.5
+},
+{
+"som": "festa",
+"t": 0,
+"de": 1,
+"dur": 2.6,
+"nivel": -25,
+"fi": 0.03,
+"fo": 0.5,
+"sala": "acustica_salao",
+"molhado": 0.5
+},
+{
+"som": "trinco",
+"t": 2.17,
+"pico": -7,
+"sala": "acustica_salao",
+"molhado": 0.35
+},
+{
+"som": "espanto",
+"t": 2.4,
+"de": 0.0,
+"dur": 2.3,
+"pico": -9,
+"fo": 1.2,
+"golpe": false,
+"sala": "acustica_salao",
+"molhado": 0.5
+},
+{
+"som": "burburinho",
+"t": 3.2,
+"dur": 8.2,
+"nivel": -44,
+"lp": 3500,
+"fi": 0.8,
+"fo": 0.6,
+"sala": "acustica_salao",
+"molhado": 0.5
+},
+{
+"som": "sala_329569",
+"t": 2.4,
+"dur": 16,
+"nivel": -54,
+"ciclo": 1
+},
+{
+"som": "pagina1",
+"t": 7.6,
+"pico": -8,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro2",
+"t": 8.15,
+"pico": -9,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro1",
+"t": 11.62,
+"pico": -10,
+"pan": -0.4,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pagina2",
+"t": 11.92,
+"pico": -10,
+"pan": 0,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro3",
+"t": 12.22,
+"pico": -10,
+"pan": 0.4,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro2",
+"t": 12.52,
+"pico": -10,
+"pan": -0.4,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pagina2",
+"t": 12.82,
+"pico": -10,
+"pan": 0,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro1",
+"t": 13.12,
+"pico": -10,
+"pan": 0.4,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pagina1",
+"t": 15.0,
+"pico": -10,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "trinco",
+"t": 17.9,
+"pico": -12,
+"sala": "acustica_salao",
+"molhado": 0.5
+},
+{
+"som": "batida_dj",
+"t": 18.4,
+"dur": 3.4,
+"ciclo": 1,
+"nivel": -23,
+"lp": 3200,
+"fi": 0.02,
+"sala": "acustica_salao",
+"molhado": 0.5
+},
+{
+"som": "festa",
+"t": 18.4,
+"de": 9.6,
+"dur": 3.4,
+"nivel": -25,
+"fi": 0.1,
+"sala": "acustica_salao",
+"molhado": 0.5
+}
+]
+}

@@ -15,6 +15,22 @@ H=pathlib.Path(__file__).resolve().parent;sys.path.insert(0,str(H))
 import qa_reels,qa_abertura
 FECHO=re.compile(r"(?i)\b(?:segue|siga|sigam): a seguir\b");SEGUE=re.compile(r"(?i)\b(?:segue|siga|sigam|segue-nos)\b")
 def sha(p):return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
+CAT=H/'som_real'/'catalogo.json'
+def imagem(p):
+    """impressão digital só da imagem: trocar o som não obriga a repetir o teste e a revisão da imagem"""
+    return subprocess.run(['ffmpeg','-v','error','-i',p,'-map','0:v','-c','copy','-f','md5','-'],capture_output=True,text=True).stdout.strip()[4:]
+def som_real(p,h):
+    """critério de som: só gravações reais, com autor, página e licença. Nada sintetizado nem gerado por IA"""
+    f=pathlib.Path(p).with_suffix('.som.json')
+    if not f.exists():return ['som sem prova de origem: misturar com som_real/misturar.py (só gravações reais)']
+    d=json.loads(f.read_text());c=json.loads(CAT.read_text());e=[]
+    if d.get('sha256')!=h:e.append('a prova do som é de outra versão do vídeo')
+    if len(d.get('sons',{}))<5:e.append('som pobre: menos de 5 gravações')
+    for n in d.get('sons',{}):
+        k=c.get(n)
+        if not k or k.get('origem')!='gravacao' or k.get('licenca')!='CC0-1.0' or not k.get('autor') or not str(k.get('fonte','')).startswith('http'):e.append(f'som «{n}» sem prova de gravação real')
+    return e
+def mesma(r,h,p):return r.get('sha256')==h or bool(r.get('imagem')) and r['imagem']==imagem(p)
 def som(p):
     x=subprocess.run(['ffmpeg','-hide_banner','-i',p,'-af','ebur128=peak=true,silencedetect=n=-45dB:d=0.7','-f','null','-'],capture_output=True,text=True).stderr
     e=[];i=float(re.findall(r"I:\s+(-?[\d.]+) LUFS",x)[-1])
@@ -25,9 +41,9 @@ def som(p):
 def ficha(it):
     f=pathlib.Path(it['mp4']).with_suffix('.ficha.json');return json.loads(f.read_text()) if f.exists() else {}
 MIN_COMPREENSAO=7
-def compreensao(c,h):
+def compreensao(c,h,p):
     if not c:return ['falta o teste do espectador frio']
-    if c.get('sha256')!=h:return ['o vídeo mudou depois do teste do espectador frio: repetir']
+    if not mesma(c,h,p):return ['o vídeo mudou depois do teste do espectador frio: repetir']
     e=[]
     if not str(c.get('reconto','')).strip():e.append('o espectador frio não recontou a história')
     if c.get('historia_certa') is not True:e.append('o espectador frio contou outra história')
@@ -35,9 +51,9 @@ def compreensao(c,h):
     return e
 def um(it):
     f=ficha(it);h=sha(it['mp4']);e=[];T=it.get('texts') or f.get('textos') or []
-    if f and f['sha256']!=h:e.append('a ficha é de outra versão do vídeo')
+    if f and not mesma(f,h,it['mp4']):e.append('a ficha é de outra versão do vídeo')
     if not T:e.append('faltam os textos do ecrã (texts)')
-    e+=qa_reels.check({**it,'texts':T})[1]+qa_abertura.video(it['mp4'])+som(it['mp4'])
+    e+=qa_reels.check({**it,'texts':T})[1]+qa_abertura.video(it['mp4'])+som(it['mp4'])+som_real(it['mp4'],h)
     for nome,t in(('ecrã',' '.join(T)),('legenda',it.get('caption',''))):
         b,a=qa_abertura.escrita(t);e+=[f'{x} ({nome})' for x in b]
         if len(a)>=2:e.append(f'reescrever a {nome}: '+', '.join(a))
@@ -45,10 +61,10 @@ def um(it):
     if not SEGUE.search(' '.join(T)):e.append('não pede para seguir no ecrã')
     it['composicao']=it.get('composicao') or f.get('composicao')
     if not it['composicao']:e.append('falta a composição')
-    e+=compreensao(it.get('compreensao'),h)
+    e+=compreensao(it.get('compreensao'),h,it['mp4'])
     r=it.get('revisao')
     if not r:e.append('falta a revisão independente')
-    elif r.get('sha256')!=h:e.append('o vídeo mudou depois da revisão: rever de novo')
+    elif not mesma(r,h,it['mp4']):e.append('o vídeo mudou depois da revisão: rever de novo')
     elif r.get('veredicto')!='APROVA':e.append('revisor bloqueou: '+r.get('notas',''))
     it['_ult']=(T or [''])[-1];return e,h
 def lote(L):

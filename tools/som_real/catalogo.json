@@ -1,0 +1,409 @@
+{
+ "taca_e_prato": {
+  "ficheiro": "audio/taca_e_prato.ogg",
+  "autor": "toiletrolltube",
+  "fonte": "https://freesound.org/s/417724/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "180207_1752 plate and bowl 2 (faster)"
+ },
+ "pessoas_a_comer": {
+  "ficheiro": "audio/pessoas_a_comer.ogg",
+  "autor": "Soundscape_Leuphana",
+  "fonte": "https://freesound.org/s/207485/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "20131118_people eating_ZoomH2nXY"
+ },
+ "burburinho": {
+  "ficheiro": "audio/burburinho.ogg",
+  "autor": "djnicke",
+  "fonte": "https://freesound.org/s/410866/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "crowd_warmup"
+ },
+ "copos": {
+  "ficheiro": "audio/copos.ogg",
+  "autor": "SirMediabert",
+  "fonte": "https://freesound.org/s/269395/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "clink of glasses"
+ },
+ "pratos": {
+  "ficheiro": "audio/pratos.ogg",
+  "autor": "Nomadyag",
+  "fonte": "https://freesound.org/s/193060/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Dishes"
+ },
+ "cortar_no_prato": {
+  "ficheiro": "audio/cortar_no_prato.ogg",
+  "autor": "toefur",
+  "fonte": "https://freesound.org/s/288930/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "cutting-food-on-plate"
+ },
+ "garfo": {
+  "ficheiro": "audio/garfo.ogg",
+  "autor": "labailey",
+  "fonte": "https://freesound.org/s/79032/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "forkontable"
+ },
+ "impressora_talao": {
+  "ficheiro": "audio/impressora_talao.ogg",
+  "autor": "Soundscape_Leuphana",
+  "fonte": "https://freesound.org/s/210094/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "20131119_Receipt printer at checkout_ZoomH6YX"
+ },
+ "riso_homem": {
+  "ficheiro": "audio/riso_homem.ogg",
+  "autor": "sqeeeek",
+  "fonte": "https://freesound.org/s/380100/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Laughter_man_sqeeek"
+ },
+ "papel_folhear": {
+  "ficheiro": "audio/papel_folhear.ogg",
+  "autor": "batchku",
+  "fonte": "https://freesound.org/s/10422/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "rustle.paper_Tear_3"
+ },
+ "papel_rasgar": {
+  "ficheiro": "audio/papel_rasgar.ogg",
+  "autor": "piedoom",
+  "fonte": "https://freesound.org/s/234221/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Paper Ripping"
+ },
+ "fecho_mala": {
+  "ficheiro": "audio/fecho_mala.ogg",
+  "autor": "Alexbuk",
+  "fonte": "https://freesound.org/s/392065/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Zipper, Big long"
+ },
+ "praia": {
+  "ficheiro": "audio/praia.ogg",
+  "autor": "corkob",
+  "fonte": "https://freesound.org/s/392647/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Ambience EXT day beach medium waves splash (estoril portugal)"
+ },
+ "pancada_mesa": {
+  "ficheiro": "audio/pancada_mesa.ogg",
+  "autor": "JWMalahy",
+  "fonte": "https://freesound.org/s/146977/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Desk Thud"
+ },
+ "madeira": {
+  "ficheiro": "audio/madeira.ogg",
+  "autor": "Adam_N",
+  "fonte": "https://freesound.org/s/164587/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Wood impact 1"
+ },
+ "rua": {
+  "ficheiro": "audio/rua.ogg",
+  "autor": "jacklmurr27",
+  "fonte": "https://freesound.org/s/429397/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Ambient Street Noise Cars Passing"
+ },
+ "rua_rio": {
+  "ficheiro": "audio/rua_rio.ogg",
+  "autor": "13GPanska_Kubinova_Karolina",
+  "fonte": "https://freesound.org/s/378258/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "riverside traffic ambient noise"
+ },
+ "teclado": {
+  "ficheiro": "audio/teclado.ogg",
+  "autor": "badiyev",
+  "fonte": "https://freesound.org/s/423627/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Keyboard typing"
+ },
+ "passos": {
+  "ficheiro": "audio/passos.ogg",
+  "autor": "RutgerMuller",
+  "fonte": "https://freesound.org/s/50725/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Footsteps on Tiles"
+ },
+ "festa": {
+  "ficheiro": "audio/festa.ogg",
+  "autor": "HowardV",
+  "fonte": "https://freesound.org/s/264377/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "small crowd cheering"
+ },
+ "espanto": {
+  "ficheiro": "audio/espanto.ogg",
+  "autor": "HowardV",
+  "fonte": "https://freesound.org/s/264376/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "small crowd gasp shock surprise"
+ },
+ "martelo": {
+  "ficheiro": "audio/martelo.ogg",
+  "autor": "aerror",
+  "fonte": "https://freesound.org/s/328762/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "hammering"
+ },
+ "serra": {
+  "ficheiro": "audio/serra.ogg",
+  "autor": "aerror",
+  "fonte": "https://freesound.org/s/328751/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "band saw"
+ },
+ "escrever": {
+  "ficheiro": "audio/escrever.ogg",
+  "autor": "Albaaa3",
+  "fonte": "https://freesound.org/s/153150/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Writing_by_hand"
+ },
+ "arranque_carro": {
+  "ficheiro": "audio/arranque_carro.ogg",
+  "autor": "davilca",
+  "fonte": "https://freesound.org/s/161578/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "sfx-car-start-1"
+ },
+ "motor": {
+  "ficheiro": "audio/motor.ogg",
+  "autor": "lmnmrn",
+  "fonte": "https://freesound.org/s/197219/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "motor"
+ },
+ "lata": {
+  "ficheiro": "audio/lata.ogg",
+  "autor": "ipears1",
+  "fonte": "https://freesound.org/s/118073/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "emptycanrattle"
+ },
+ "porta": {
+  "ficheiro": "audio/porta.ogg",
+  "autor": "timgormly",
+  "fonte": "https://freesound.org/s/148905/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Door Close"
+ },
+ "janela": {
+  "ficheiro": "audio/janela.ogg",
+  "autor": "toiletrolltube",
+  "fonte": "https://freesound.org/s/182907/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "living room window 5 - 3.2.11"
+ },
+ "colher_madeira": {
+  "ficheiro": "audio/colher_madeira.ogg",
+  "autor": "Anthousai",
+  "fonte": "https://freesound.org/s/406285/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "hit - wooden spoon - dropped onto counter 04"
+ },
+ "cartao1": {
+  "ficheiro": "audio/cartao1.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/casino-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "cartao2": {
+  "ficheiro": "audio/cartao2.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/casino-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "cartao3": {
+  "ficheiro": "audio/cartao3.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/casino-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "cartao4": {
+  "ficheiro": "audio/cartao4.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/casino-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "moedas1": {
+  "ficheiro": "audio/moedas1.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "moedas2": {
+  "ficheiro": "audio/moedas2.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "pagina1": {
+  "ficheiro": "audio/pagina1.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "pagina2": {
+  "ficheiro": "audio/pagina2.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "livro1": {
+  "ficheiro": "audio/livro1.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "livro2": {
+  "ficheiro": "audio/livro2.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "livro3": {
+  "ficheiro": "audio/livro3.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "trinco": {
+  "ficheiro": "audio/trinco.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "porta_abrir": {
+  "ficheiro": "audio/porta_abrir.ogg",
+  "autor": "Kenney",
+  "fonte": "https://kenney.nl/assets/rpg-audio",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "sala_329533": {
+  "ficheiro": "audio/sala_329533.ogg",
+  "autor": "leonelmail",
+  "fonte": "https://freesound.org/people/leonelmail/sounds/329533/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "sala_329569": {
+  "ficheiro": "audio/sala_329569.ogg",
+  "autor": "leonelmail",
+  "fonte": "https://freesound.org/people/leonelmail/sounds/329569/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "sala_426767": {
+  "ficheiro": "audio/sala_426767.ogg",
+  "autor": "cMilan",
+  "fonte": "https://freesound.org/people/cMilan/sounds/426767/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "moedas_mao": {
+  "ficheiro": "audio/moedas_mao.ogg",
+  "autor": "Fugue State Audio",
+  "fonte": "https://github.com/stargatedaw/stargate-sample-pack",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao"
+ },
+ "batida_dj": {
+  "ficheiro": "audio/batida_dj.ogg",
+  "autor": "Fugue State Audio",
+  "fonte": "https://github.com/stargatedaw/stargate-sample-pack",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "musica de pista, so como som do DJ dentro da cena"
+ },
+ "oficina_relogio": {
+  "ficheiro": "audio/oficina_relogio.ogg",
+  "autor": "Profispiesser",
+  "fonte": "https://freesound.org/people/Profispiesser/sounds/520467/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "BGSaSc Room Tone Workshop Birds Hum Clock Ticking"
+ },
+ "ondas": {
+  "ficheiro": "audio/ondas.ogg",
+  "autor": "Joseph Sardin",
+  "fonte": "https://bigsoundbank.com/small-waves-facing-the-ocean-s1046.html",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "Small Waves Facing the Ocean"
+ },
+ "acustica_salao": {
+  "ficheiro": "audio/acustica_salao.ogg",
+  "autor": "johnnyguitar01",
+  "fonte": "https://freesound.org/people/johnnyguitar01/sounds/416177/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "resposta acustica medida numa sala real"
+ },
+ "acustica_quarto": {
+  "ficheiro": "audio/acustica_quarto.ogg",
+  "autor": "Sadiquecat",
+  "fonte": "https://freesound.org/people/Sadiquecat/sounds/814342/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "resposta acustica medida numa sala real"
+ },
+ "acustica_azulejo": {
+  "ficheiro": "audio/acustica_azulejo.ogg",
+  "autor": "Nox_Sound",
+  "fonte": "https://freesound.org/people/Nox_Sound/sounds/585741/",
+  "licenca": "CC0-1.0",
+  "origem": "gravacao",
+  "obs": "resposta acustica medida numa sala real"
+ }
+}

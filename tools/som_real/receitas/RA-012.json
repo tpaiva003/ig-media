@@ -1,0 +1,205 @@
+{
+"id": "RA-012",
+"dur": 20.4,
+"camadas": [
+{
+"som": "pessoas_a_comer",
+"t": 0,
+"nivel": -34,
+"ciclo": 1,
+"fi": 0.05,
+"curva": [
+[
+0,
+0
+],
+[
+10.2,
+0
+],
+[
+10.9,
+-15
+],
+[
+13.7,
+-15
+],
+[
+14.3,
+0
+]
+]
+},
+{
+"som": "burburinho",
+"t": 0,
+"nivel": -38,
+"ciclo": 1,
+"fi": 0.05,
+"lp": 6000,
+"curva": [
+[
+0,
+0
+],
+[
+10.2,
+0
+],
+[
+10.9,
+-15
+],
+[
+13.7,
+-15
+],
+[
+14.3,
+0
+]
+]
+},
+{
+"som": "taca_e_prato",
+"t": 0.7,
+"de": 0.5,
+"dur": 1.1,
+"pico": -8,
+"pan": 0.15,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pratos",
+"t": 3.7,
+"pico": -9,
+"pan": -0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "cortar_no_prato",
+"t": 4.9,
+"de": 5.8,
+"dur": 1.4,
+"pico": -13,
+"pan": -0.2,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "copos",
+"t": 5.8,
+"de": 2.0,
+"dur": 1.6,
+"pico": -10,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "impressora_talao",
+"t": 6.55,
+"de": 0.45,
+"dur": 1.5,
+"pico": -8,
+"golpe": false,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "cartao1",
+"t": 8.85,
+"pico": -9,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": -0.45
+},
+{
+"som": "cartao2",
+"t": 9.0,
+"pico": -9,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": -0.15000000000000002
+},
+{
+"som": "cartao3",
+"t": 9.15,
+"pico": -9,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": 0.14999999999999997
+},
+{
+"som": "cartao4",
+"t": 9.3,
+"pico": -9,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": 0.4499999999999999
+},
+{
+"som": "garfo",
+"t": 11.3,
+"de": 0.95,
+"dur": 1,
+"pico": -8,
+"pan": 0.15,
+"sala": "acustica_salao",
+"molhado": 0.3
+},
+{
+"som": "cartao2",
+"t": 14.25,
+"pico": -11,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": -0.45
+},
+{
+"som": "cartao3",
+"t": 14.35,
+"pico": -11,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": -0.15000000000000002
+},
+{
+"som": "cartao4",
+"t": 14.45,
+"pico": -11,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": 0.14999999999999997
+},
+{
+"som": "cartao1",
+"t": 14.55,
+"pico": -11,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": 0.4499999999999999
+},
+{
+"som": "copos",
+"t": 15.1,
+"de": 0.2,
+"dur": 0.85,
+"pico": -9,
+"pan": 0.1,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "riso_homem",
+"t": 15.5,
+"pico": -15,
+"pan": -0.35,
+"sala": "acustica_quarto",
+"molhado": 0.25
+}
+]
+}

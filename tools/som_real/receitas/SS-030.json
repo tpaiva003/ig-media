@@ -1,0 +1,155 @@
+{
+"id": "SS-030",
+"dur": 21.6,
+"camadas": [
+{
+"som": "rua",
+"t": 0,
+"nivel": -46,
+"ciclo": 1,
+"fi": 0.05,
+"lp": 7000,
+"curva": [
+[
+0,
+0
+],
+[
+11.3,
+0
+],
+[
+11.7,
+-14
+],
+[
+14.9,
+-14
+],
+[
+15.6,
+-2
+]
+]
+},
+{
+"som": "rua_rio",
+"t": 0,
+"nivel": -45,
+"ciclo": 1,
+"fi": 0.05
+},
+{
+"som": "pratos",
+"t": 0.35,
+"de": 0,
+"dur": 1.2,
+"pico": -15,
+"pan": 0.4,
+"sala": "acustica_salao",
+"molhado": 0.35
+},
+{
+"som": "teclado",
+"t": 4.15,
+"hp": 200,
+"abre": 20,
+"de": 1.85,
+"dur": 2.7,
+"pico": -9,
+"golpe": false,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "passos",
+"t": 8.5,
+"hp": 100,
+"abre": 18,
+"de": 2.45,
+"dur": 3.0,
+"pico": -12,
+"golpe": false,
+"sala": "acustica_salao",
+"molhado": 0.2
+},
+{
+"som": "cartao1",
+"t": 8.45,
+"pico": -10,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": -0.45
+},
+{
+"som": "cartao2",
+"t": 8.95,
+"pico": -10,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": -0.15000000000000002
+},
+{
+"som": "cartao3",
+"t": 9.45,
+"pico": -10,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": 0.14999999999999997
+},
+{
+"som": "cartao4",
+"t": 9.95,
+"pico": -10,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": 0.4499999999999999
+},
+{
+"som": "madeira",
+"t": 11.5,
+"de": 0.3,
+"dur": 0.5,
+"pico": -5,
+"lp": 6000,
+"sala": "acustica_salao",
+"molhado": 0.35
+},
+{
+"som": "papel_rasgar",
+"t": 15.2,
+"pico": -9,
+"pan": 0.2,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "cartao2",
+"t": 15.8,
+"pico": -9,
+"sala": "acustica_quarto",
+"molhado": 0.25,
+"pan": -0.2
+},
+{
+"som": "pratos",
+"t": 17,
+"de": 0.25,
+"dur": 1.2,
+"pico": -16,
+"pan": 0.4,
+"sala": "acustica_salao",
+"molhado": 0.4
+},
+{
+"som": "teclado",
+"t": 18.9,
+"de": 7,
+"dur": 1.5,
+"pico": -15,
+"golpe": false,
+"sala": "acustica_quarto",
+"molhado": 0.25
+}
+]
+}

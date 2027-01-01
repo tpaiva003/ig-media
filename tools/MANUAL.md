@@ -27,6 +27,15 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 11. Bloqueado: "não é X, é Y", "Guarda para", travessões. Avisos: 👇, lista de três, "A regra:", "sozinho", "envia a quem". Dois avisos obrigam a reescrever.
 12. Pergunta final só se alguém quiser mesmo responder. Escrever "Segue. O próximo: ..." ou "Segue. Próximo: ...", nunca "Segue: a seguir". Nunca o mesmo fecho em 4 semanas na mesma conta.
 
+## Som (critério do selo, pedido do Tiago a 1/1/2027)
+Só gravações reais, feitas com microfone por pessoas. Nada sintetizado por código, nada gerado por IA, nenhuma música de fundo feita por máquina.
+- Cada reel tem uma receita em `som_real/receitas/<id>.json` e mistura-se com `som_real/misturar.py`. A biblioteca está em `som_real/catalogo.json`: cada som com autor, página e licença CC0. Som novo só entra com esses três dados confirmados na fonte. Fontes boas: Freesound (CC0), FSD50K. Bibliotecas que dizem "generated", "synth" ou "AI" ficam de fora.
+- Primeiro o sítio (restaurante, rua, oficina, praia), depois os objetos que se veem mexer, cada um no momento certo. O som conta a história: quando corre mal, o ambiente afasta-se e fica um objeto.
+- Música só quando existe dentro da cena (o DJ do casamento) e cortada com a ação.
+- Não repetir a mesma amostra igual: variar `vel` e `de`. Não limpar o chiado acima de 12 dB, porque fica a soar a água.
+- Rever com `som_real/ver.py`: os objetos têm de sobressair do ambiente. O código prova a origem, mas não ouve: a linha leva sempre "ouvir o som real" até o Tiago confirmar.
+- O `selo.py` bloqueia qualquer reel sem `<video>.som.json`.
+
 ## Factos
 13. Cada frase com número ou regra tem fonte na nota da linha. Dizer exatamente o que a fonte mede (pessoas não são casas).
 14. Regras fiscais: dizer a que regime se aplicam. Conteúdo fiscal novo leva na nota "Validar no gabinete antes de aprovar".
@@ -47,7 +56,7 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 O revisor bloqueia por: facto sem fonte ou errado, texto ilegível ou tapado, objeto sem sentido, história que é só uma lista, algo que um espectador note como artificial. Pergunta final: "parava o dedo nisto?". Se a resposta for não, é BLOQUEIA.
 
 Regras do lote (4 ou mais reels): no máximo metade com a mesma composição e no máximo metade a acabar em pergunta.
-O som é medido por código, mas só uma pessoa o ouve: até o Tiago ouvir o primeiro de cada música, a linha leva "ouvir o som".
+Trocar só o som não obriga a repetir o espectador frio nem a revisão: ficam presos à imagem (`imagem`).
 
 ## Medir
 Dentro de cada conta e de cada formato: saídas antes dos 3 s, retenção, partilhas ÷ alcance, seguidores. Nenhuma conclusão antes de 5 episódios por série. Critério de paragem: se ao fim de 5 episódios a mediana das saídas antes dos 3 s não baixar pelo menos 10 pontos face aos reels anteriores da conta, o formato sai.
