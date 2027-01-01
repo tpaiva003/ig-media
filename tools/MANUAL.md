@@ -14,11 +14,11 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 7. Há sempre algo para ver: objeto 3D (`cena3d`), imagem real, ecrã real da app ou conversa. Texto sobre fundo liso não é um reel.
 8. Não repetir a mesma gramática (título em cima, objeto, pergunta) em mais de metade dos reels da semana. Alternar com conversa (`reels/chat.html`) e imagem real.
 9. Retirados: quadro branco, caras geradas por IA (usar iniciais), contadores no gancho.
-10. Texto entre y 220 e 1570 e até x 962. Nada tapa números.
+10. Texto entre y 220 e 1570 e até x 962. Nada tapa números. A porta só mede as legendas: o texto pousado nos objetos vê-se à mão.
 
 ## Escrita
 11. Bloqueado: "não é X, é Y", "Guarda para", travessões. Avisos: 👇, lista de três, "A regra:", "sozinho", "envia a quem". Dois avisos obrigam a reescrever.
-12. Pergunta final só se alguém quiser mesmo responder. Nunca o mesmo fecho em 4 semanas na mesma conta.
+12. Pergunta final só se alguém quiser mesmo responder. Escrever "Segue. O próximo: ...", nunca "Segue: a seguir". Nunca o mesmo fecho em 4 semanas na mesma conta.
 
 ## Factos
 13. Cada frase com número ou regra tem fonte na nota da linha. Dizer exatamente o que a fonte mede (pessoas não são casas).
@@ -28,4 +28,4 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 `cena3d/render.py` (zonas), `qa_reels.py` (técnica, contas), `qa_abertura.py` (fotograma 0, movimento, fim, escrita). Depois, uma pessoa ou um revisor que não fez o vídeo vê um fotograma por segundo.
 
 ## Medir
-Dentro de cada conta e de cada formato: saídas antes dos 3 s, retenção, partilhas ÷ alcance, seguidores. Nenhuma conclusão antes de 5 episódios por série. Critério de paragem: se ao fim de 5 episódios a mediana das saídas antes dos 3 s não baixar face aos reels anteriores da conta, o formato sai.
+Dentro de cada conta e de cada formato: saídas antes dos 3 s, retenção, partilhas ÷ alcance, seguidores. Nenhuma conclusão antes de 5 episódios por série. Critério de paragem: se ao fim de 5 episódios a mediana das saídas antes dos 3 s não baixar pelo menos 10 pontos face aos reels anteriores da conta, o formato sai.
