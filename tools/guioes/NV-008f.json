@@ -195,7 +195,7 @@
     "t": 0.15,
     "lado": "p",
     "y": 640,
-    "x": "Gastei 100, peço 130: ganho 30.<br>Tiro 25, ainda sobram 5!"
+    "x": "Gastei 100, peço 130.<br>Ganho 30. Tiro 25…<br>Ainda sobram 5!"
    },
    "textos": [
     {
@@ -222,7 +222,7 @@
     "lado": "d",
     "y": 560,
     "quem": "Nuno",
-    "x": "Está bem, faço o desconto!"
+    "x": "Está bem,<br>faço o desconto!"
    },
    "textos": [
     {
