@@ -1,6 +1,6 @@
 {
  "id": "NV-008",
- "versao": "h",
+ "versao": "i (custos esquecidos, ideia do Tiago)",
  "dur": 27,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
@@ -25,7 +25,7 @@
    "desfecho": 16.9,
    "licao": 21.4
   },
-  "partilha": "a um amigo que tem um negócio e diz sempre que sim aos descontos: é um aviso sem dar lições"
+  "partilha": "a um amigo que trabalha por conta própria e faz preços a olho"
  },
  "clips": [
   {
@@ -117,13 +117,13 @@
     {
      "t": 0,
      "c": "a",
-     "x": "O Nuno fez uma mesa.<br><b>E perdeu dinheiro.</b>"
+     "x": "O Nuno vendeu uma mesa.<br><b>E perdeu dinheiro.</b>"
     }
    ],
    "etiqueta": [
     {
      "t": 0,
-     "x": "130 €\n<b style=\"opacity:0\">97,50 €</b>",
+     "x": "130 €\n<b style=\"opacity:0;font-size:.74em\">custou 135 €</b>",
      "px": 150,
      "py": 1345,
      "s": 132,
@@ -149,7 +149,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Gastou 100 € em material."
+     "x": "Gastou 100 € em madeira."
     }
    ],
    "cor": {
@@ -174,7 +174,7 @@
    "textos": [
     {
      "t": 0,
-     "x": "Gastou 100 € em material.<br>Pediu <b>130 €.</b>",
+     "x": "Gastou 100 € em madeira.<br>Pediu <b>130 €.</b>",
      "fixo": 1
     }
    ]
@@ -200,13 +200,13 @@
     "lado": "e",
     "y": 470,
     "quem": "Cliente",
-    "x": "Gostei muito da mesa!<br>Faz-me 25% de desconto?"
+    "x": "Gostei muito da mesa!<br>Fico com ela por 130 €."
    },
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "Uma cliente pediu desconto."
+     "x": "Uma cliente quis a mesa."
     }
    ]
   },
@@ -224,7 +224,7 @@
     "t": 0.12,
     "lado": "p",
     "y": 640,
-    "x": "Ganho 30 € na mesa.<br>Tiro 25 €…<br>Ainda sobram 5 €!"
+    "x": "130 menos 100…<br>Ganho 30 €!"
    },
    "textos": [
     {
@@ -259,13 +259,13 @@
     "lado": "d",
     "y": 520,
     "quem": "Nuno",
-    "x": "Está bem,<br>faço o desconto!"
+    "x": "Combinado!<br>Eu levo-a aí."
    },
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "E disse que sim."
+     "x": "E fechou o negócio."
     }
    ]
   },
@@ -283,18 +283,18 @@
    "quadro": [
     {
      "t": 0.6,
-     "px": 130,
-     "py": 1120,
-     "s": 132,
-     "x": "25% de 130 €",
+     "px": 120,
+     "py": 1125,
+     "s": 128,
+     "x": "Transporte: 20 €",
      "leva": 0.6
     },
     {
      "t": 1.4,
-     "px": 130,
-     "py": 1262,
-     "s": 176,
-     "x": "= 32,50 €",
+     "px": 120,
+     "py": 1268,
+     "s": 116,
+     "x": "Lixas e verniz: 15 €",
      "leva": 0.6
     }
    ],
@@ -302,7 +302,7 @@
     {
      "t": 0,
      "c": "a",
-     "x": "Mas 25% <b>não são 25 euros.</b>"
+     "x": "Mas esqueceu-se <b>do resto.</b>"
     }
    ]
   },
@@ -330,13 +330,13 @@
     {
      "t": 0,
      "c": "a",
-     "x": "Recebeu 97,50 €.<br><b>Menos do que gastou.</b>"
+     "x": "Afinal, custou-lhe 135 €.<br><b>Perdeu 5 €.</b>"
     }
    ],
    "etiqueta": [
     {
      "t": 0,
-     "x": "130 €\n<b style=\"opacity:0\">97,50 €</b>",
+     "x": "130 €\n<b style=\"opacity:0;font-size:.74em\">custou 135 €</b>",
      "px": 185,
      "py": 1345,
      "s": 132,
@@ -344,7 +344,7 @@
     },
     {
      "t": 0.7,
-     "x": "<s style=\"font-size:1em;opacity:.8\">130 €</s>\n<b>97,50 €</b>",
+     "x": "130 €\n<b style=\"opacity:1;font-size:.74em\">custou 135 €</b>",
      "fixo": 1,
      "px": 185,
      "py": 1345,
@@ -371,7 +371,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Trabalhou de graça.<br><b>E ainda pagou 2,50 €.</b>"
+     "x": "E nem contou <b>as horas de trabalho.</b>"
     }
    ],
    "cor": {
@@ -399,7 +399,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Antes de dizeres sim, <b>faz a conta em euros.</b>"
+     "x": "Antes de dares um preço, <b>soma tudo.</b>"
     }
    ]
   },
@@ -418,7 +418,7 @@
     {
      "t": 0,
      "c": "p",
-     "x": "E tu, já perdeste dinheiro num desconto? <b>Segue O Nervo.</b>"
+     "x": "E tu, o que te esqueces de somar? <b>Segue O Nervo.</b>"
     }
    ],
    "cor": {

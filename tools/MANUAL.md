@@ -17,6 +17,7 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
    f) *Lição numa frase*, tirada do que se acabou de ver.
    Regras: ordem cronológica (se o gancho mostra o fim, a frase seguinte diz "Começou assim"). Um só problema por vídeo e nada para contar ou calcular se a história viver sem isso. Quem fala, fala em balão preso à cabeça. O que é imaginado começa por "E se" e vai em sépia com moldura (`ese` na cena), e depois volta-se à realidade. Termos como IVA explicam-se em quatro palavras. O "próximo" também tem de ser percebido por quem nunca viu a conta.
    Teste final antes de desenhar: contar a história em voz alta em 15 segundos. Se for preciso explicar, reescrever.
+   O erro da personagem tem de ser um erro que gente inteligente comete mesmo. Perguntar: «alguém que conheço já fez isto?». Se for preciso a pessoa ser distraída ou ignorante, trocar o erro (o Tiago, 1/1/2027: «25% confundido com 25 €» não era credível). Ler a lição fora do contexto: se puder querer dizer outra coisa, reescrever.
 2. O gancho é uma frase concreta com conflito ou com algo que não bate certo. Não entrega a explicação. A resposta chega depois de 70% do vídeo, sempre que a história o permitir.
 3. Nada de lista de três no meio. Nada de slogan no fim.
 4. Um pedido: seguir, com o nome do próximo episódio. O próximo episódio tem de existir: registar em "Promessas" (separador Aprendizagens) e cumprir na semana seguinte.
