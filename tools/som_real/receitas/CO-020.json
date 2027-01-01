@@ -1,0 +1,186 @@
+{
+"id": "CO-020",
+"dur": 21.0,
+"camadas": [
+{
+"som": "sala_329533",
+"t": 0,
+"nivel": -48,
+"ciclo": 1,
+"fi": 0.05
+},
+{
+"som": "janela",
+"t": 0,
+"nivel": -50,
+"ciclo": 1,
+"lp": 5000
+},
+{
+"som": "pagina1",
+"t": 0.12,
+"pico": -9,
+"pan": 0.2,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "teclado",
+"t": 1.0,
+"hp": 200,
+"abre": 20,
+"de": 1.85,
+"dur": 0.95,
+"pico": -13,
+"golpe": false,
+"pan": 0,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro1",
+"t": 2.07,
+"pico": -7,
+"pan": -0.25,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "teclado",
+"t": 3.6,
+"hp": 200,
+"abre": 20,
+"de": 2.9,
+"dur": 0.85,
+"pico": -13,
+"golpe": false,
+"pan": 0,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro2",
+"t": 4.55,
+"pico": -7,
+"pan": -0.25,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pagina2",
+"t": 5.65,
+"pico": -12,
+"pan": 0.2,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "teclado",
+"t": 6.5,
+"hp": 200,
+"abre": 20,
+"de": 5.2,
+"dur": 0.75,
+"pico": -11,
+"golpe": false,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "trinco",
+"t": 7.33,
+"pico": -12,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "teclado",
+"t": 8.0,
+"hp": 200,
+"abre": 20,
+"de": 7.0,
+"dur": 0.95,
+"pico": -13,
+"golpe": false,
+"pan": 0,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro3",
+"t": 9.0,
+"pico": -7,
+"pan": -0.25,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "teclado",
+"t": 10.5,
+"hp": 200,
+"abre": 20,
+"de": 3.9,
+"dur": 0.65,
+"pico": -11,
+"golpe": false,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "trinco",
+"t": 11.15,
+"pico": -12,
+"pan": 0.3,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "teclado",
+"t": 11.6,
+"hp": 200,
+"abre": 20,
+"de": 8.3,
+"dur": 0.8,
+"pico": -13,
+"golpe": false,
+"pan": 0,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro1",
+"t": 12.45,
+"pico": -7,
+"pan": -0.25,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "pagina1",
+"t": 15.95,
+"pico": -8,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "livro2",
+"t": 16.35,
+"pico": -6,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "papel_folhear",
+"t": 18.2,
+"de": 5,
+"dur": 0.6,
+"pico": -14,
+"pan": 0.2,
+"sala": "acustica_quarto",
+"molhado": 0.25
+}
+]
+}
