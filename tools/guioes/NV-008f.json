@@ -1,0 +1,303 @@
+{
+ "id": "NV-008",
+ "versao": "f (filmagem real)",
+ "dur": 28.6,
+ "marca": {
+  "texto": "<b>O Nervo</b> · orçamentos para PME",
+  "acento": "#ffe24a"
+ },
+ "cor": {
+  "preto": 0.09,
+  "branco": 0.82,
+  "sat": 1.25,
+  "gama": 0.95
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "desejo": 0,
+   "problema": 3.9,
+   "pior": 9.6,
+   "viragem": 12.4,
+   "desfecho": 17.4,
+   "licao": 22.8
+  },
+  "partilha": "a um amigo que tem um negócio e diz sempre que sim aos descontos: é um aviso sem dar lições"
+ },
+ "clips": [
+  {
+   "id": 774,
+   "fonte": "https://mixkit.co/free-stock-video/a-carpenter-using-a-sawing-machine-774/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 776,
+   "fonte": "https://mixkit.co/free-stock-video/carpenter-sanding-a-piece-of-lumber-776/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 773,
+   "fonte": "https://mixkit.co/free-stock-video/a-carpenter-cleaning-his-tools-773/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 771,
+   "fonte": "https://mixkit.co/free-stock-video/a-carpenter-working-at-his-workshop-771/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 778,
+   "fonte": "https://mixkit.co/free-stock-video/carpenter-marking-a-piece-of-wood-778/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 775,
+   "fonte": "https://mixkit.co/free-stock-video/carpenter-tools-775/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4915,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 776,
+   "de": 0,
+   "ate": 2.1,
+   "in": 4.5,
+   "cx": 0.72,
+   "zoom": [
+    1.02,
+    1.08
+   ],
+   "textos": [
+    {
+     "t": 0,
+     "x": "O Nuno fez esta mesa à mão. <b>Gastou 100 €.</b>"
+    }
+   ]
+  },
+  {
+   "clip": 774,
+   "de": 2.1,
+   "ate": 3.9,
+   "in": 30.5,
+   "cx": 0.47,
+   "cy": 0.75,
+   "base": 1.35,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "textos": [
+    {
+     "t": 0,
+     "x": "Quer vendê-la por <b>130 €.</b>"
+    }
+   ]
+  },
+  {
+   "clip": 4915,
+   "de": 3.9,
+   "ate": 6.8,
+   "in": 0.3,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "balao": {
+    "t": 0.25,
+    "lado": "e",
+    "y": 470,
+    "quem": "Cliente",
+    "x": "Gostei muito da mesa! Faz-me 25% de desconto?"
+   },
+   "textos": [
+    {
+     "t": 0,
+     "x": "Mas a cliente pede desconto."
+    }
+   ]
+  },
+  {
+   "clip": 773,
+   "de": 6.8,
+   "ate": 9.6,
+   "in": 4.6,
+   "cx": 0.66,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "balao": {
+    "t": 0.3,
+    "lado": "p",
+    "y": 400,
+    "x": "Ganho 30, tiro 25…<br>ainda sobram 5!"
+   },
+   "textos": [
+    {
+     "t": 0,
+     "x": "Ele faz a conta de cabeça."
+    }
+   ]
+  },
+  {
+   "clip": 4915,
+   "de": 9.6,
+   "ate": 12.4,
+   "in": 9.5,
+   "cx": 0.5,
+   "base": 1.25,
+   "cy": 0.5,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "balao": {
+    "t": 0.45,
+    "lado": "d",
+    "y": 520,
+    "quem": "Nuno",
+    "x": "Está bem, faço o desconto!"
+   },
+   "textos": [
+    {
+     "t": 0,
+     "x": "E diz que sim."
+    }
+   ]
+  },
+  {
+   "clip": 771,
+   "de": 12.4,
+   "ate": 17.4,
+   "in": 6,
+   "cx": 0.27,
+   "zoom": [
+    1,
+    1.03
+   ],
+   "quadro": [
+    {
+     "t": 1.5,
+     "px": 150,
+     "py": 1130,
+     "s": 128,
+     "x": "25% de 130 €"
+    },
+    {
+     "t": 2.6,
+     "px": 150,
+     "py": 1262,
+     "s": 168,
+     "x": "= 32,50 €"
+    }
+   ],
+   "textos": [
+    {
+     "t": 0,
+     "x": ""
+    }
+   ]
+  },
+  {
+   "clip": 778,
+   "de": 17.4,
+   "ate": 20.3,
+   "in": 24.6,
+   "cx": 0.7,
+   "cy": 0.62,
+   "base": 1.25,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "textos": [
+    {
+     "t": 0,
+     "x": "Recebeu 97,50 €. A mesa tinha custado <b>100 €.</b>"
+    }
+   ]
+  },
+  {
+   "clip": 775,
+   "de": 20.3,
+   "ate": 22.8,
+   "in": 7,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.04
+   ],
+   "escuro": 0.8,
+   "textos": [
+    {
+     "t": 0,
+     "x": "Trabalhou para <b>perder dinheiro.</b>"
+    }
+   ]
+  },
+  {
+   "clip": 776,
+   "de": 22.8,
+   "ate": 25.4,
+   "in": 17.5,
+   "cx": 0.72,
+   "zoom": [
+    1.08,
+    1.02
+   ],
+   "textos": [
+    {
+     "t": 0,
+     "x": "Antes de dizeres sim, <b>faz a conta em euros.</b>"
+    }
+   ]
+  },
+  {
+   "clip": 774,
+   "de": 25.4,
+   "ate": 28.6,
+   "in": 8.5,
+   "cx": 0.5,
+   "cy": 0.75,
+   "base": 1.35,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Segue. O próximo: 200 € que se perderam no Excel."
+    }
+   ]
+  }
+ ]
+}

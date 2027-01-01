@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Monta um reel com filmagem real: python3 montar.py guiao.json pasta_dos_clips saida.mp4 [--frames 1,5,9 pasta]
+Cada plano do guião: {clip, de, ate, in, cx (centro horizontal 0-1), cy, zoom:[ini,fim], texto, balao?, quadro?}
+Os clips são de bancos com licença comercial confirmada (campo «clips» do guião). Nada é gerado por IA."""
+import json,sys,subprocess,pathlib,tempfile,hashlib
+import numpy as np,cv2
+from playwright.sync_api import sync_playwright
+H=pathlib.Path(__file__).resolve().parent;W,A,FPS=1080,1920,24
+FT=H.parent/'reels'/'fonts'
+CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-normal.woff2);font-weight:700}}@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-500-normal.woff2);font-weight:500}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-400-normal.woff2);font-weight:400}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-600-normal.woff2);font-weight:600}}@font-face{{font-family:M;src:url(file://{H}/fontes/caveat-latin-700-normal.woff2)}}
+*{{box-sizing:border-box}}html,body{{margin:0;width:{W}px;height:{A}px;background:transparent;overflow:hidden}}
+.t{{position:absolute;left:84px;right:118px;top:1130px;height:400px;display:flex;flex-direction:column;justify-content:flex-end;font:700 82px/1.1 T;letter-spacing:-.02em;color:#fff;text-wrap:balance;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 40px rgba(0,0,0,.75)}}.t b{{color:var(--ac)}}.t.p{{font-size:66px}}
+.m{{position:absolute;left:84px;top:236px;font:500 33px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
+.b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 31px/1 I;opacity:.62;margin-bottom:12px}}
+.b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px}}
+.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.34),transparent 20%,transparent 50%,rgba(0,0,0,.66) 88%)}}"""
+def camadas(g):
+    """desenha os textos como imagens transparentes"""
+    X=[];ac=g['marca']['acento']
+    def j(k,html):X.append((k,html))
+    j('marca','<div class=g></div><div class=m>'+g['marca']['texto']+'</div>')
+    for i,p in enumerate(g['planos']):
+        for n,t in enumerate(p.get('textos',[])):j(f't{i}.{n}',f"<div class='t {t.get('c','')}'><span>{t['x']}</span></div>")
+        if 'balao' in p:b=p['balao'];j(f'b{i}',f"<div class='b {b['lado']}' style='top:{b['y']}px'>"+(f"<small>{b['quem']}</small>" if b.get('quem') else '')+b['x']+'</div>')
+        for n,q in enumerate(p.get('quadro',[])):j(f'q{i}.{n}',f"<div class=q style='left:{q['px']}px;top:{q['py']}px;font-size:{q.get('s',120)}px;transform:rotate({q.get('r',-2)}deg)'>{q['x']}</div>")
+    R={}
+    with tempfile.TemporaryDirectory() as d,sync_playwright() as pw:
+        f=pathlib.Path(d)/'p.html';b=pw.chromium.launch();pg=b.new_page(viewport=dict(width=W,height=A))
+        for k,h in X:
+            f.write_text(f'<meta charset=utf-8><style>:root{{--ac:{ac}}}{CSS}</style>{h}');pg.goto(f'file://{f}');pg.evaluate('document.fonts.ready');pg.wait_for_timeout(60)
+            R[k]=cv2.imdecode(np.frombuffer(pg.screenshot(omit_background=True),np.uint8),cv2.IMREAD_UNCHANGED).astype(np.float32)
+        b.close()
+    for k in R:R[k][...,3]/=255
+    return R
+def por(f,o,a,dy=0):
+    if a<=0:return f
+    if dy:o=np.roll(o,int(round(dy)),0)
+    y=np.where(o[...,3].max(1)>0)[0]
+    if not len(y):return f
+    s=slice(y[0],y[-1]+1);m=o[s][...,3:]*a;f[s]=f[s]*(1-m)+o[s][...,:3]*m;return f
+def cor(f,c):
+    """mesma luz em todos os planos: contraste, calor e saturação"""
+    x=f/255;x=np.clip((x-c.get('preto',.06))/(c.get('branco',.9)-c.get('preto',.06)),0,1);x=x**c.get('gama',1.0);x=x*x*(3-2*x)*.45+x*.55
+    l=x.mean(2,keepdims=True);x=l+(x-l)*c.get('sat',1.2);x*=np.array([c.get('b',.95),1.0,c.get('r',1.04)],np.float32);return np.clip(x,0,1)*255
+def sai(t):t=min(max(t,0),1);return 1-(1-t)**3
+def plano(p,pasta):
+    """lê o trecho do clip já recortado ao alto, com folga para o movimento"""
+    c=str(pathlib.Path(pasta)/f"{p['clip']}.mp4");w,h=map(int,subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=width,height','-of','csv=p=0',c],capture_output=True,text=True).stdout.strip().strip(',').split(',')[:2])
+    z0=p.get('base',1);ch=int(h/z0)//2*2;cw=int(ch*9/16)//2*2;x=int(min(max(p.get('cx',.5)*w-cw/2,0),w-cw));y=int(min(max(p.get('cy',.5)*h-ch/2,0),h-ch));n=round(p['ate']*FPS)-round(p['de']*FPS)
+    P=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(p['in']),'-i',c,'-vf',f'crop={cw}:{ch}:{x}:{y},scale={W}:{A}:flags=lanczos'+(',hflip' if p.get('espelho') else ''),'-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
+    for i in range(n):
+        b=P.stdout.read(W*A*3)
+        if len(b)<W*A*3:raise SystemExit(f"clip {p['clip']} acabou antes do fim do plano")
+        yield np.frombuffer(b,np.uint8).reshape(A,W,3)
+    P.stdout.close();P.wait()
+def main():
+    g=json.load(open(sys.argv[1]));pasta,out=sys.argv[2],sys.argv[3];C=camadas(g);so=None
+    if '--frames' in sys.argv:k=sys.argv.index('--frames');so=[round(float(x)*FPS) for x in sys.argv[k+1].split(',')];fd=pathlib.Path(sys.argv[k+2]);fd.mkdir(exist_ok=True,parents=True)
+    else:E=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{A}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','19','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-movflags','+faststart',out],stdin=subprocess.PIPE)
+    k=0;rng=np.random.default_rng(3);gr=[cv2.GaussianBlur(rng.normal(0,5.5,(A,W,1)).astype(np.float32),(3,3),0)[...,None] for _ in range(6)]
+    for i,p in enumerate(g['planos']):
+        ac=None;M=np.eye(3);n=round(p['ate']*FPS)-round(p['de']*FPS)
+        if so is not None and not any(k<=x<k+n for x in so):k+=n;continue
+        for j,bruto in enumerate(plano(p,pasta)):
+            t=k/FPS;d=j/FPS;f=cor(bruto.astype(np.float32),{**g.get('cor',{}),**p.get('cor',{})})
+            if p.get('quadro'):
+                cz=cv2.resize(cv2.cvtColor(bruto,cv2.COLOR_BGR2GRAY),(W//2,A//2));
+                if ac is not None:
+                    a=cv2.goodFeaturesToTrack(ac,300,.01,9);b,s,_=cv2.calcOpticalFlowPyrLK(ac,cz,a,None);ok=s[:,0]==1;m,_=cv2.estimateAffinePartial2D(a[ok],b[ok],ransacReprojThreshold=1.5)
+                    if m is not None:m[:,2]*=2;M=np.vstack([m,[0,0,1]])@M
+                ac=cz
+                for q,z in enumerate(p['quadro']):
+                    r=(d-z['t'])/z.get('leva',.7)
+                    if r<=0:continue
+                    o=C[f'q{i}.{q}'].copy();xs=np.where(o[...,3].max(0)>0)[0];x1=xs[0]+(xs[-1]-xs[0]+40)*min(r,1);o[...,3]*=np.clip((x1-np.arange(W))/40,0,1)[None]
+                    al=cv2.warpAffine(o[...,3],M[:2],(W,A));tx=.80+.2*np.clip((f.mean(2)-120)/60,-1,1);al=(al*tx*.92)[...,None];f=f*(1-al)+f*np.array([.14,.16,.20],np.float32)*al
+            za,zb=p.get('zoom',[1,1.05]);z=za+(zb-za)*j/max(n-1,1);Z=cv2.getRotationMatrix2D((W*p.get('fx',.5),A*p.get('fy',.5)),0,z);f=cv2.warpAffine(f,Z,(W,A),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+            if p.get('escuro'):f*=p['escuro']
+            f=f+gr[k%6].reshape(A,W,1);f=por(f,C['marca'],1)
+            if 'balao' in p:q=sai((d-p['balao']['t'])/.22);f=por(f,C[f'b{i}'],q,26*(1-q))
+            T=p.get('textos',[])
+            for q,x in enumerate(T):
+                e=T[q+1]['t'] if q+1<len(T) else 1e9
+                if x['t']<=d<e:a=1 if k<3 else sai((d-x['t'])/.16);f=por(f,C[f't{i}.{q}'],a,14*(1-a))
+            f=np.clip(f,0,255).astype(np.uint8)
+            if so is None:E.stdin.write(f.tobytes())
+            elif k in so:cv2.imwrite(str(fd/f'{t:05.1f}.jpg'),f,[1,90])
+            k+=1
+    if so is None:
+        E.stdin.close();E.wait();h=hashlib.sha256(open(out,'rb').read()).hexdigest();u={str(p['clip']) for p in g['planos']}
+        txt=[x['x'] for p in g['planos'] for x in p.get('textos',[])]+[p['balao']['x'] for p in g['planos'] if 'balao' in p];import re
+        L=lambda s:re.sub('<[^>]+>',' ',s).replace('  ',' ').strip()
+        # a última frase do ecrã fica no fim da lista, porque o selo lê-a como fecho
+        fal=[L(p['balao']['x']) for p in g['planos'] if 'balao' in p];ecr=[L(x['x']) for p in g['planos'] for x in p.get('textos',[])]
+        o=pathlib.Path(out);o.with_suffix('.ficha.json').write_text(json.dumps(dict(cena='real:'+g['id'],composicao='filmagem-legenda',textos=fal+ecr,zonas='OK',dur=k/FPS,sha256=h),ensure_ascii=False,indent=1))
+        o.with_suffix('.imagem.json').write_text(json.dumps(dict(tipo='filmagem',sha256=h,clips=[c for c in g['clips'] if str(c['id']) in u]),ensure_ascii=False,indent=1));print(out,k/FPS,'s')
+main()
