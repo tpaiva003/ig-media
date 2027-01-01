@@ -1,0 +1,254 @@
+[
+ {
+  "id": "RA-012",
+  "mp4": "saida/RA-012.mp4",
+  "brand": "rachar",
+  "caption": "A Rita só comeu uma sopa. Com o couvert e a água, 7 €. Os amigos pediram polvo, bife e bacalhau.\n\nA conta deu 100 € e alguém disse: «É a dividir por quatro». Pagou 25 €, mais 18 € do que comeu, e não disse nada.\n\nBastava alguém dizer: cada um paga o que comeu.\n\nTu dizias alguma coisa, ou pagavas e calavas?\n\nSegue. O próximo: num casal, quem ganha mais paga mais renda?\n\nHistória ilustrativa. Música original.\n#rachar #dividircontas #jantardeamigos #amigos",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "100/4",
+    25,
+    0
+   ],
+   [
+    "2+3.5+1.5",
+    7,
+    0
+   ],
+   [
+    "25-7",
+    18,
+    0
+   ],
+   [
+    "7+31*3",
+    100,
+    0
+   ]
+  ],
+  "pendente": [
+   "ouvir o som"
+  ],
+  "compreensao": {
+   "por": "espectador frio",
+   "data": "2027-01-01",
+   "sha256": "5216f13f75b7fab732bbd97b9a1b757ef96fabd101653f99bfb9755d29a3c9e7",
+   "reconto": "A Rita só comeu sopa e os outros comeram à grande. Dividiram por quatro, pagou mais 18 € e calou-se.",
+   "historia_certa": true,
+   "compreensao": 9,
+   "vontade": 8,
+   "beleza": 7,
+   "perdeu_se": "não"
+  },
+  "revisao": {
+   "id": "RA-012",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "5216f13f75b7fab732bbd97b9a1b757ef96fabd101653f99bfb9755d29a3c9e7",
+   "veredicto": "APROVA",
+   "notas": "Bloqueio anterior resolvido: o «25 €» do amigo da esquerda lê-se inteiro em todos os fotogramas vistos de 8,4 a 14,2 s. Contas certas: 100/4=25; 25-7=18; 7+3x31=100; 2+3,50+1,50=7. Ecrã, legenda e imagem coerentes. Menor: até cerca de 11 s a borda esquerda desse cartão encosta à margem (só a borda, número inteiro); cerca de 8,7 s um cartão em voo tapa o «25 €» da Rita por instantes (transição); 2 a 3 s a câmara aproxima-se e corta parte do amigo da esquerda. Som não ouvido."
+  }
+ },
+ {
+  "id": "CO-022",
+  "mp4": "saida/CO-022.mp4",
+  "brand": "contasorg",
+  "caption": "A Marta organiza festas. Em dezembro, uma cliente pagou adiantado uma festa de março: 1 230 €. A Marta gastou tudo numas férias.\n\nMas 230 € eram IVA. Quando o cliente paga adiantado, o IVA desse valor é devido logo nesse período, mesmo que o serviço só se faça meses depois.\n\nQuando chegou a altura de o entregar, já não o tinha.\n\nRecebeu adiantado? Ponha o IVA de lado nesse dia. Os restantes 1 000 € também merecem atenção: a data em que contam como rendimento depende do seu regime, por isso confirme com o seu contabilista.\n\nSiga. O próximo: a fatura do restaurante é despesa?\n\nBase legal: Código do IVA, artigos 8.º e 36.º. História ilustrativa, com IVA a 23% e regime normal de IVA.\nEste conteúdo é informativo e não dispensa a análise do seu caso concreto. Música original.\n#contasorganizadas #iva #recibosverdes #pme",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "1000*1.23",
+    1230.0,
+    0.001
+   ],
+   [
+    "1000*.23",
+    230.0,
+    0.001
+   ]
+  ],
+  "pendente": [
+   "validar no gabinete",
+   "ouvir o som"
+  ],
+  "compreensao": {
+   "por": "espectador frio",
+   "data": "2027-01-01",
+   "sha256": "eb38ab5cd8c16cf419420fc605c4ef46bedaeff25d8375dcd7267b3e63ad22cf",
+   "reconto": "A Marta recebeu 1230 € adiantados por uma festa e gastou tudo em férias. 230 € eram IVA e, na hora de pagar, já não os tinha.",
+   "historia_certa": true,
+   "compreensao": 8,
+   "vontade": 6,
+   "beleza": 7,
+   "perdeu_se": "5 s: volta atrás no tempo"
+  },
+  "revisao": {
+   "id": "CO-022",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "eb38ab5cd8c16cf419420fc605c4ef46bedaeff25d8375dcd7267b3e63ad22cf",
+   "veredicto": "APROVA",
+   "notas": "Bloqueio anterior resolvido: nos troços medidos (14,6, 16 e 20,3 s) o fundo do frasco varia tanto como a mesa ao lado (cerca de 1 para 1, antes 9 para 1) e não se veem manchas em leque. Contas certas: 1000x1,23=1230; IVA 230. Ecrã, legenda e imagem coerentes. Menor: dos 20 s ao fim aparece uma mancha cinzenta ténue na parede, junto à margem direita (x 1065 a 1080, y cerca de 915), parece sombra de um objeto fora do plano; fio do balão amarelo visto através do frasco. Regra do IVA (art. 8.º e 36.º) não reconfirmada na fonte nesta ronda. Falta validar no gabinete. Som não ouvido."
+  }
+ },
+ {
+  "id": "SS-030",
+  "mp4": "saida/SS-030.mp4",
+  "brand": "semsuor",
+  "caption": "O Vasco ia comprar um café e perguntou à IA quantos concorrentes ia ter naquela rua.\n\nA IA respondeu cinco. O Vasco achou muitos e foi ver um a um. O quinto era o café que ele ia comprar.\n\nAfinal, só tinha quatro.\n\nA história é ilustrativa, mas o erro é real: aconteceu-me com uma automação minha, que pôs um negócio na lista dos seus próprios concorrentes. Desde então, a IA procura e eu confirmo.\n\nSegue. O próximo: duas automações minhas a escrever uma por cima da outra.\n\nMúsica original.\n#semsuor #automacao #negocios #ia",
+  "tags_in_comment": false,
+  "math": [],
+  "pendente": [
+   "confirmar que podes contar que te aconteceu",
+   "ouvir o som"
+  ],
+  "compreensao": {
+   "por": "espectador frio",
+   "data": "2027-01-01",
+   "sha256": "d5f4210ff7fad4e1e5d09f6efd64fa7408467b81353133d224dc10e192e2744e",
+   "reconto": "O Vasco perguntou à IA quantos concorrentes tinha e ela disse cinco. Um deles era o próprio café que ia comprar.",
+   "historia_certa": true,
+   "compreensao": 7,
+   "vontade": 6,
+   "beleza": 6,
+   "perdeu_se": "5 s: a resposta aparece com a pergunta"
+  },
+  "revisao": {
+   "id": "SS-030",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "d5f4210ff7fad4e1e5d09f6efd64fa7408467b81353133d224dc10e192e2744e",
+   "veredicto": "APROVA",
+   "notas": "Contagem 5 menos 1 = 4 certa em ecrã, legenda e imagem. Episódio real apoiado pela nota do SS-028. Sem identificação do autor. Texto legível, caras livres. Menor: 11,0 s o cartão 5 desce por cima das lojas 3 e 4 (transição, pousa no telhado a seguir). O SS-028 (rascunho) conta o mesmo episódio. Falta o Tiago confirmar que pode contar."
+  }
+ },
+ {
+  "id": "WO-011",
+  "mp4": "saida/WO-011.mp4",
+  "brand": "weddingos",
+  "caption": "🇵🇹 A Inês e o Rui dançavam. À 01h00, a música parou.\n\nPediram só mais uma hora, mas a hora de fim estava no contrato do DJ, que eles tinham assinado. Eram tantos contratos que não leram aquele até ao fim.\n\nAntes de assinar, perguntem a cada fornecedor: a que horas acaba, e o que é preciso para ficar mais uma hora? O WeddingOS ajuda a preparar essas perguntas.\n\nE a vossa festa, acaba a que horas?\n\nSigam. O próximo: avisámos os fornecedores tarde demais.\n\n🇬🇧 Inês and Rui were dancing. At 1 am, the music stopped. It was in the DJ contract they had signed. Before you sign, ask every supplier: what time does it end?\n\nHistória ilustrativa. Música original.",
+  "tags_in_comment": true,
+  "math": [],
+  "pendente": [
+   "ouvir o som"
+  ],
+  "compreensao": {
+   "por": "espectador frio",
+   "data": "2027-01-01",
+   "sha256": "d4a283dca6b630a126f8041799335ca0c774f9c4f0bb738b8361b429d4915631",
+   "reconto": "À uma o DJ parou e não deu mais uma hora. Estava no contrato que assinaram sem ler até ao fim.",
+   "historia_certa": true,
+   "compreensao": 8,
+   "vontade": 8,
+   "beleza": 8,
+   "perdeu_se": "19 s: voltam a dançar"
+  },
+  "revisao": {
+   "id": "WO-011",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "d4a283dca6b630a126f8041799335ca0c774f9c4f0bb738b8361b429d4915631",
+   "veredicto": "APROVA",
+   "notas": "Relógio, contrato e texto dizem todos 01h00. Sem advogados, sem nomes reais. Menor: 8 a 12 s o contrato tapa os noivos de propósito, é o objeto da cena e lê-se bem; «assinado pelos noivos» quase não se lê; 12 a 15 s os cartões tocam nos queixos, sem tapar olhos nem bocas. Legenda PT: «mas estava no contrato» não diz o quê; melhor «mas a hora de fim estava no contrato». Não confirmei no produto que o WeddingOS ajuda a preparar estas perguntas."
+  }
+ },
+ {
+  "id": "NV-008",
+  "mp4": "saida/NV-008.mp4",
+  "brand": "onervo",
+  "caption": "O Nuno fez uma mesa que lhe custou 100 €. Somou 30% e pediu 130 €.\n\nUma cliente pediu 25% de desconto. Ele fez a conta de cabeça: 30 menos 25, ainda ganho 5%.\n\nMas os 25% saem dos 130 €, não dos 100 €. São 32,50 €. A mesa saiu por 97,50 € e o Nuno perdeu 2,50 €.\n\nCom este preço, o desconto máximo sem perder dinheiro era de 23%.\n\nAntes do desconto, faz a conta em euros.\n\nSegue. O próximo: 200 € que se perderam no Excel.\n\nHistória ilustrativa, valores sem IVA. Música original.\n#onervo #pme #descontos #precos",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "100*1.3",
+    130,
+    0.001
+   ],
+   [
+    "130*.25",
+    32.5,
+    0.001
+   ],
+   [
+    "130-32.5",
+    97.5,
+    0.001
+   ],
+   [
+    "100-97.5",
+    2.5,
+    0.001
+   ],
+   [
+    "30/130*100",
+    23.1,
+    0.05
+   ]
+  ],
+  "pendente": [
+   "ouvir o som"
+  ],
+  "compreensao": {
+   "por": "espectador frio",
+   "data": "2027-01-01",
+   "sha256": "85b487783f16287ff6c217a5aa2dd9595e7dd30938d31972897c16a3702a0a3d",
+   "reconto": "O Nuno fez uma mesa por 100 € e pediu 130 €. Deu 25% de desconto e vendeu-a abaixo do custo.",
+   "historia_certa": true,
+   "compreensao": 7,
+   "vontade": 6,
+   "beleza": 5,
+   "perdeu_se": "8 s: «ainda ganho 5%»"
+  },
+  "revisao": {
+   "id": "NV-008",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "85b487783f16287ff6c217a5aa2dd9595e7dd30938d31972897c16a3702a0a3d",
+   "veredicto": "APROVA",
+   "notas": "Contas certas: 130; 32,50; 97,50; perda de 2,50; desconto máximo 23,08%, ou seja 23%. Ecrã, legenda e cartões iguais. O sinal em -25% e -2,50 € é de menos, não travessão. Menor: 15,5 a 18 s o cartão «-2,50 €» fica com uma folga por cima do de 97,50 €."
+  }
+ },
+ {
+  "id": "FW-022",
+  "mp4": "saida/FW-022.mp4",
+  "brand": "fwc",
+  "caption": "O carro da Ana avariou e ela teve de pedir 280 € emprestados.\n\nEm Portugal, 3 em cada 10 pessoas não conseguem pagar uma despesa inesperada. Em 2025 eram 29,2%.\n\nA Ana decidiu guardar 25 € no dia do ordenado. Parecia pouco, mas ao fim de um ano tinha 300 €. Quando a máquina avariou, pagou o arranjo sem pedir a ninguém.\n\nComeça com o que conseguires, nem que sejam 5 €.\n\nSegue. O próximo: quanto custa pagar só o mínimo do cartão.\n\nFonte: Eurostat, EU-SILC 2025, pessoas em agregados sem capacidade para pagar uma despesa inesperada. História ilustrativa.\nConteúdo educativo, não é recomendação financeira. Música original.\n#financialwellnessclub #poupanca #fundodeemergencia #literaciafinanceira",
+  "tags_in_comment": false,
+  "math": [
+   [
+    "25*12",
+    300,
+    0
+   ],
+   [
+    "300-280",
+    20,
+    0
+   ]
+  ],
+  "pendente": [
+   "rejeitar o FW-018 (mesmo dado, mesma hora)",
+   "ouvir o som"
+  ],
+  "compreensao": {
+   "por": "espectador frio",
+   "data": "2027-01-01",
+   "sha256": "99d9517c64e8ba50ac36585eb5eac975e8cdc56e8513833f7c8302bf3421bd52",
+   "reconto": "A Ana pediu dinheiro para arranjar o carro e começou a guardar 25 € por mês. Um ano depois avariou a máquina e pagou ela.",
+   "historia_certa": true,
+   "compreensao": 9,
+   "vontade": 6,
+   "beleza": 7,
+   "perdeu_se": "5 s: passa da Ana para a estatística"
+  },
+  "revisao": {
+   "id": "FW-022",
+   "por": "revisor independente",
+   "data": "2027-01-01",
+   "sha256": "99d9517c64e8ba50ac36585eb5eac975e8cdc56e8513833f7c8302bf3421bd52",
+   "veredicto": "APROVA",
+   "notas": "Bloqueios anteriores resolvidos: a moeda que sobra assenta no fundo do frasco (16,4 s ao fim); as moedas saem de cima para baixo (15,8 a 16,4 s), sem ficar nenhuma suspensa no frasco; o fundo do frasco varia quase como o chão ao lado (até cerca de 1,3 para 1, antes 9 para 1) e não se vê tremor. Cartão verde «280 €» inteiro. Contas certas: 25x12=300; 300-280=20; 29,2% dá 3 em cada 10, com 3 figuras marcadas em 10. Menor: cerca de 16,4 s uma moeda atravessa a parede do frasco durante um instante. Os 29,2% não foram reconfirmados no Eurostat nesta ronda. FW-018 usa o mesmo dado: não publicar os dois. Som não ouvido."
+  }
+ }
+]

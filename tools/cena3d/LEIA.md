@@ -15,3 +15,8 @@ Cada cena é um ficheiro em `cenas/`: constrói o cenário, devolve `dur`, `css`
 | FWC | casas portuguesas ao anoitecer, frasco, moedas | fw018 |
 
 Nada de notas de banco, logótipos, marcas ou documentos oficiais. Quantidades desenhadas à escala dos números.
+
+## Personagens e teste de compreensão (1/1/2027)
+- `mundo.js`: `boneco({camisa,cabelo,estilo,avental})` com `humor(-1..1)`, `bracos`, `olha`, `salto`, `vida(t)`; `cartao`, `loja`, `portatil`, `carro`, `maquina`, `frasco`, `relogio`, `moeda`, `fumo`, `estudio`; `cena(ctx,cam,cap,zoom)` e `F(t0,t1,texto,pequeno)` para as falas; `textos(L)` tira os textos para a ficha.
+- `frio.py`: folhas de um fotograma por segundo para o espectador frio, antes de gastar tempo a renderizar.
+- Cenas com personagem: ra013, co023, ss032, wo012, nv009, fw023. As anteriores (ra012, co022, ss030, wo011, nv008, fw018) ficam como exemplo do que não se percebia.

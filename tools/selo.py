@@ -4,7 +4,9 @@
   python3 selo.py lote.json [--rever]      (--rever: cria folhas de fotogramas para o revisor)
 
 lote.json: [{id, mp4, brand, caption, texts?, math?, composicao?, tags_in_comment?, pendente?: [..],
+             compreensao?: {por, data, sha256, reconto, historia_certa: true|false, compreensao: 0-10, vontade: 0-10, beleza: 0-10, perdeu_se?},
              revisao?: {por, data, sha256, veredicto: "APROVA"|"BLOQUEIA", notas}}]
+A compreensão é do «espectador frio»: só vê os fotogramas, sem legenda nem contexto, e conta a história por palavras dele.
 A revisão é de quem NÃO fez o vídeo e fica presa ao sha256 do ficheiro: se o vídeo mudar, deixa de valer.
 Resultado: SELO (pode ser aprovado) · CONDICIONADO (falta uma confirmação do Tiago) · SEM SELO (não mostrar para aprovação).
 """
@@ -22,6 +24,15 @@ def som(p):
     return e
 def ficha(it):
     f=pathlib.Path(it['mp4']).with_suffix('.ficha.json');return json.loads(f.read_text()) if f.exists() else {}
+MIN_COMPREENSAO=7
+def compreensao(c,h):
+    if not c:return ['falta o teste do espectador frio']
+    if c.get('sha256')!=h:return ['o vídeo mudou depois do teste do espectador frio: repetir']
+    e=[]
+    if not str(c.get('reconto','')).strip():e.append('o espectador frio não recontou a história')
+    if c.get('historia_certa') is not True:e.append('o espectador frio contou outra história')
+    if c.get('compreensao',0)<MIN_COMPREENSAO:e.append(f"compreensão {c.get('compreensao',0)}/10 (mínimo {MIN_COMPREENSAO})")
+    return e
 def um(it):
     f=ficha(it);h=sha(it['mp4']);e=[];T=it.get('texts') or f.get('textos') or []
     if f and f['sha256']!=h:e.append('a ficha é de outra versão do vídeo')
@@ -34,6 +45,7 @@ def um(it):
     if not SEGUE.search(' '.join(T)):e.append('não pede para seguir no ecrã')
     it['composicao']=it.get('composicao') or f.get('composicao')
     if not it['composicao']:e.append('falta a composição')
+    e+=compreensao(it.get('compreensao'),h)
     r=it.get('revisao')
     if not r:e.append('falta a revisão independente')
     elif r.get('sha256')!=h:e.append('o vídeo mudou depois da revisão: rever de novo')

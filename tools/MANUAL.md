@@ -4,6 +4,10 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 
 ## Antes de desenhar: a história
 1. Uma pessoa, um desejo, um obstáculo, um número. Cada batida liga-se à anterior por "mas" ou "logo". Se a ligação for "e depois", reescrever.
+   A pessoa tem nome e aparece na imagem. O que lhe correu mal diz-se na primeira frase ("A Marta gastou 230 € que não eram dela"). Um objeto com frases soltas não é uma história.
+   Frases inteiras, que um amigo diria em voz alta. Uma ideia e no máximo dois números por frase. Nenhuma palavra técnica sem se perceber pelo contexto ("sinal", "regime", "cruzar fontes" ficaram de fora).
+   Cada frase fica pelo menos 3 s no ecrã e a imagem muda com ela: se tirar o texto, a imagem ainda conta o essencial.
+   A história é exemplo ou é real. Se for exemplo, a legenda diz "História ilustrativa". Nunca prometer no vídeo o que a app não faz: confirmar no produto.
 2. O gancho é uma frase concreta com conflito ou com algo que não bate certo. Não entrega a explicação. A resposta chega depois de 70% do vídeo, sempre que a história o permitir.
 3. Nada de lista de três no meio. Nada de slogan no fim.
 4. Um pedido: seguir, com o nome do próximo episódio. O próximo episódio tem de existir: registar em "Promessas" (separador Aprendizagens) e cumprir na semana seguinte.
@@ -11,6 +15,9 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 
 ## Imagem
 6. Fotograma 0 completo: objeto, texto legível e valor final certo. Contadores nunca partem de zero no gancho.
+   Etiqueta da marca sempre visível, com o que a conta é ("O Nervo · orçamentos para PME").
+   Elenco: `cena3d/mundo.js` tem bonecos com humor, braços e olhar, mais cartões, lojas, carro, frasco e relógio. A cara mostra o que a pessoa sente em cada frase.
+   Cartões: nunca por cima de caras, nunca cortados na margem, letra que se leia no telemóvel. Cada marca com a sua cor de cenário.
 7. Há sempre algo para ver: objeto 3D (`cena3d`), imagem real, ecrã real da app ou conversa. Texto sobre fundo liso não é um reel.
 8. Não repetir a mesma gramática (título em cima, objeto, pergunta) em mais de metade dos reels da semana. Alternar com conversa (`reels/chat.html`) e imagem real.
 9. Retirados: quadro branco, caras geradas por IA (usar iniciais), contadores no gancho.
@@ -28,6 +35,9 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 
 `python3 tools/selo.py lote.json` é a única porta. Junta a técnica, as contas, o arranque, o som, a escrita, o fecho, a zona segura e as regras do lote, e exige uma revisão independente.
 
+0. **Espectador frio, antes de renderizar.** `python3 tools/cena3d/frio.py <pasta> <cena> ...` cria folhas com nomes neutros (para outros vídeos, `selo.py --rever` e mudar os nomes). Um subagente novo vê só as folhas, sem legenda, notas, marca ou objetivo, e responde: o que percebeu nos primeiros 2 s; a história em duas frases; quem é, o que queria, o que correu mal; em que segundo se perdeu; o que lhe pedem no fim; o que está feio ou tapado; notas de 0 a 10 de compreensão, vontade e beleza.
+   Passa com história bem recontada e compreensão de 7 ou mais. Se não passar, reescreve-se a história (não só a frase) e testa-se com OUTRO subagente. Repete-se até passar, no máximo 4 voltas; depois disso a ideia cai.
+   Mesmo quando passa, faz-se uma ronda de melhoria com as críticas de imagem. Depois de renderizar, o teste final é sobre o mp4 e fica em `compreensao` no lote, preso ao sha256.
 1. Quem produz corre `selo.py` e corrige tudo o que não depende do revisor.
 2. `selo.py lote.json --rever` cria uma folha por reel, com um fotograma por segundo. Um revisor que NÃO fez o vídeo (um subagente novo, lançado no fim da revisão semanal) vê as folhas e alguns fotogramas inteiros, compara cada frase com a fonte e escreve `revisao`: por, data, sha256, veredicto, notas.
 3. A revisão fica presa ao ficheiro. Se o vídeo mudar, mesmo num pormenor, tem de ser revisto outra vez.

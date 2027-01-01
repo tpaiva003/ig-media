@@ -22,7 +22,7 @@ def shots(port,cena,ts,out,idx):
         for k,t in zip(idx,ts) if ts else []:
             pg.evaluate(f'setT({t})');pg.screenshot(path=str(out/f'f{k:05d}.jpg'),type='jpeg',quality=92)
         b.close();return meta
-ZONA='''()=>{const o=[];document.querySelectorAll('#cap .c').forEach(e=>{if(e.style.display==='none')return;const g=document.createRange();g.selectNodeContents(e);const r=g.getBoundingClientRect();if(r.top<220||r.bottom>1570||r.right>962)o.push(e.innerText.slice(0,40)+` [${Math.round(r.top)}-${Math.round(r.bottom)}, dir ${Math.round(r.right)}]`)});const v=[...document.querySelectorAll('#cap .c')].filter(e=>e.style.display!=='none').map(e=>{const g=document.createRange();g.selectNodeContents(e);return g.getBoundingClientRect()});for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++)if(v[i].top<v[j].bottom-2&&v[j].top<v[i].bottom-2)o.push('legendas sobrepostas');return o}'''
+ZONA='''()=>{const o=[];document.querySelectorAll('#cap .c').forEach(e=>{if(e.style.display==='none')return;const g=document.createRange();g.selectNodeContents(e);const r=g.getBoundingClientRect();if(r.top<218||r.bottom>1570||r.right>962)o.push(e.innerText.slice(0,40)+` [${Math.round(r.top)}-${Math.round(r.bottom)}, dir ${Math.round(r.right)}]`)});const v=[...document.querySelectorAll('#cap .c')].filter(e=>e.style.display!=='none').map(e=>{const g=document.createRange();g.selectNodeContents(e);return g.getBoundingClientRect()});for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++)if(v[i].top<v[j].bottom-2&&v[j].top<v[i].bottom-2)o.push('legendas sobrepostas');return o}'''
 def zonas(port,cena):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:

@@ -12,7 +12,7 @@
 html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
 #gl canvas{display:block;width:1080px!important;height:1920px!important}
 #vg,#gr,#cap{position:absolute;inset:0;pointer-events:none}
-body.claro #vg{display:none}body.claro .c{color:#16204a;text-shadow:none}body.claro .c.k{color:var(--ac)}body.claro #gr{opacity:.1}
+body.claro #vg{display:none}body.claro .c{color:var(--ct,#16204a);text-shadow:none}body.claro .c.k{color:var(--ac)}body.claro #gr{opacity:.1}
 #vg{background:radial-gradient(120% 80% at 50% 48%,transparent 55%,rgba(0,0,0,.42) 100%)}
 #gr{mix-blend-mode:overlay;opacity:.16;background-size:512px 512px}
 .c{position:absolute;left:84px;right:150px;color:#fff;font:700 84px/1.06 var(--ft);letter-spacing:-.022em;text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,.45)}
@@ -24,7 +24,8 @@ body.claro #vg{display:none}body.claro .c{color:#16204a;text-shadow:none}body.cl
 .c i{font-style:italic;color:var(--ac)}
 #tg{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,var(--tg,rgba(0,0,0,.62)) 0%,transparent 42%)}
 #nt{position:absolute;left:64px;bottom:346px;font:500 30px/1.2 var(--fb);color:#fff;background:rgba(8,8,10,.66);padding:10px 18px;border-radius:8px}body.claro #nt{background:rgba(255,253,247,.86)}
-body.baixo .c.k{left:64px;right:auto;width:max-content;background:var(--pl,rgba(8,8,10,.78));padding:10px 16px;border-radius:8px;text-shadow:none}body.claro.baixo .c.k{background:rgba(255,253,247,.9)}body.baixo #tg{transform:scaleY(-1)}body.baixo #nt{bottom:auto;top:232px}
+body.baixo .c.k{left:64px;right:auto;width:max-content;background:var(--pl,rgba(8,8,10,.78));padding:10px 16px;border-radius:8px;text-shadow:none}body.claro.baixo .c.k{background:rgba(255,253,247,.9)}body.baixo #tg{transform:scaleY(-1)}body.baixo #nt{bottom:auto;top:306px}
+:is(body,body.claro,body.baixo) .c.k.m{left:64px;right:auto;width:max-content;background:var(--mk,rgba(8,8,10,.78));color:var(--mc,#fff);padding:12px 20px;border-radius:999px;font-size:31px;text-shadow:none}:is(body) .c.k.m b{color:var(--mb,var(--ac))}.c.f{font-size:64px;line-height:1.14;right:118px}.c.f small{font-size:43px;font-weight:600;opacity:1}
 </style><script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script></head>
 <body><div id="gl"></div><div id="tg"></div><div id="vg"></div><div id="gr"></div><div id="cap"></div><div id="nt"></div>
 <script type="module">
