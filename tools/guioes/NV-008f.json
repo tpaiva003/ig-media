@@ -138,19 +138,20 @@
    "de": 2.4,
    "ate": 3.9,
    "in": 11,
-   "cx": 0.395,
-   "cy": 0.9,
-   "base": 1.15,
+   "cx": 0.44,
+   "cy": 1,
+   "base": 1.75,
    "zoom": [
     1,
     1.04
    ],
    "cor": {
     "preto": 0.1,
-    "branco": 0.6,
-    "sat": 1.25,
+    "branco": 0.68,
+    "sat": 1.1,
     "gama": 0.95,
-    "b": 1.1
+    "b": 1.12,
+    "r": 1.0
    },
    "textos": [
     {
@@ -225,7 +226,7 @@
     "t": 0.12,
     "lado": "p",
     "y": 640,
-    "x": "130 menos 100: ganho 30 €.<br>Menos 25 €…<br>ainda sobram 5 €!"
+    "x": "Ganho 30 € na mesa.<br>Tiro 25 €…<br>Ainda sobram 5 €!"
    },
    "textos": [
     {
@@ -233,7 +234,15 @@
      "c": "",
      "x": "Ele fez a conta de cabeça."
     }
-   ]
+   ],
+   "cor": {
+    "preto": 0.1,
+    "branco": 0.97,
+    "sat": 1.08,
+    "gama": 1.05,
+    "b": 1.1,
+    "r": 1.0
+   }
   },
   {
    "clip": 778,
@@ -365,7 +374,15 @@
      "c": "",
      "x": "Trabalhou de graça.<br><b>E ainda pagou 2,50 €.</b>"
     }
-   ]
+   ],
+   "cor": {
+    "preto": 0.1,
+    "branco": 0.97,
+    "sat": 1.08,
+    "gama": 1.05,
+    "b": 1.1,
+    "r": 1.0
+   }
   },
   {
    "clip": 778,
@@ -404,7 +421,15 @@
      "c": "p",
      "x": "E tu, já perdeste dinheiro num desconto? <b>Segue O Nervo.</b>"
     }
-   ]
+   ],
+   "cor": {
+    "preto": 0.1,
+    "branco": 0.97,
+    "sat": 1.08,
+    "gama": 1.05,
+    "b": 1.1,
+    "r": 1.0
+   }
   }
  ]
 }
