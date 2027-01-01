@@ -77,8 +77,9 @@ def guiao(g,D):
     if f:return e+['faltam batidas: '+', '.join(f)]
     t=[b[k] for k in BATIDAS]
     if t!=sorted(t) or len(set(t))<len(t):e.append('batidas fora de ordem')
-    if b['desejo']>.5:e.append('o desejo não está no primeiro fotograma')
-    if b['problema']>4:e.append(f"o problema só chega aos {b['problema']} s (máximo 4)")
+    if b['desejo']>.5 and b.get('gancho')!=0:e.append('nem o desejo nem o gancho estão no primeiro fotograma')
+    if b['desejo']>3:e.append(f"o desejo só chega aos {b['desejo']} s (máximo 3)")
+    if b['problema']>5.5:e.append(f"o problema só chega aos {b['problema']} s (máximo 5,5)")
     if not .3<=b['viragem']/D<=.75:e.append(f"viragem aos {b['viragem']/D:.0%} do vídeo (entre 30% e 75%)")
     if not .6<=b['desfecho']/D<=.92:e.append(f"desfecho aos {b['desfecho']/D:.0%} do vídeo (entre 60% e 92%)")
     return e

@@ -23,7 +23,7 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 5. Séries: Sem Suor "Aconteceu-me"; FWC "A conta escondida"; Contas Organizadas "Este dinheiro é seu?"; Rachar "É justo?"; O Nervo "Onde foi o dinheiro?"; WeddingOS "Se fosse hoje"; Invicta: ação, pessoas e regras do Porto.
 
 ## Estruturas e princípios (obrigatório no lote, campo `guiao`)
-Escolhe-se UMA estrutura por reel e marcam-se as seis batidas em segundos. O selo confirma a ordem e o sítio: desejo no fotograma 0, problema até aos 4 s, viragem entre 30% e 75%, desfecho entre 60% e 92%.
+Escolhe-se UMA estrutura por reel e marcam-se as seis batidas em segundos. O selo confirma a ordem e o sítio: gancho ou desejo no fotograma 0 (com gancho, o desejo chega até aos 3 s), problema até aos 5,5 s, viragem entre 30% e 75%, desfecho entre 60% e 92%.
 - `MAS/LOGO` (ABT, Randy Olson): situação, MAS problema, LOGO ação. Por defeito, para histórias curtas.
 - `ESPINHA` (Story Spine, Kenn Adams): todos os dias..., até que um dia..., por causa disso..., até que finalmente... Para hábitos que mudam.
 - `CIRCULO` (Story Circle, Dan Harmon): sai do conforto e volta mudado; o último plano repete o primeiro com uma diferença. Para erros próprios (Sem Suor).

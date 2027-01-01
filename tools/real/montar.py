@@ -77,6 +77,7 @@ def main():
                     al=cv2.warpAffine(o[...,3],M[:2],(W,A));tx=.80+.2*np.clip((f.mean(2)-120)/60,-1,1);al=(al*tx*.92)[...,None];f=f*(1-al)+f*np.array([.14,.16,.20],np.float32)*al
             za,zb=p.get('zoom',[1,1.05]);z=za+(zb-za)*j/max(n-1,1);Z=cv2.getRotationMatrix2D((W*p.get('fx',.5),A*p.get('fy',.5)),0,z);f=cv2.warpAffine(f,Z,(W,A),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
             if p.get('escuro'):f*=p['escuro']
+            if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)
             f=f+gr[k%6].reshape(A,W,1);f=por(f,C['marca'],1)
             if 'balao' in p:q=sai((d-p['balao']['t'])/.22);f=por(f,C[f'b{i}'],q,26*(1-q))
             T=p.get('textos',[])
