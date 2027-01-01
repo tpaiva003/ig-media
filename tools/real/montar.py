@@ -85,7 +85,7 @@ def main():
             for q,z in enumerate(E0):
                 fim=E0[q+1]['t'] if q+1<len(E0) else 1e9
                 if z['t']<=d<fim:
-                    r=1 if z['t']==0 else sai((d-z['t'])/.18);o=cv2.warpAffine(C[f'e{i}.{q}'],M[:2],(W,A),flags=cv2.INTER_LINEAR);f=por(f,o,r,-60*(1-r))
+                    r=1 if z['t']==0 or z.get('fixo') else sai((d-z['t'])/.18);o=cv2.warpAffine(C[f'e{i}.{q}'],M[:2],(W,A),flags=cv2.INTER_LINEAR);f=por(f,o,r,-60*(1-r))
             za,zb=p.get('zoom',[1,1.05]);z=za+(zb-za)*j/max(n-1,1);Z=cv2.getRotationMatrix2D((W*p.get('fx',.5),A*p.get('fy',.5)),0,z);f=cv2.warpAffine(f,Z,(W,A),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
             if p.get('escuro'):f*=p['escuro']
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)

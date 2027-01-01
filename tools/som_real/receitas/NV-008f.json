@@ -1,6 +1,6 @@
 {
 "id": "NV-008f",
-"dur": 28.3,
+"dur": 27.0,
 "camadas": [
 {
 "som": "oficina_relogio",
@@ -27,14 +27,14 @@
 "molhado": 0.25
 },
 {
-"som": "serra",
-"t": 2.35,
-"de": 0.6,
-"dur": 1.65,
+"som": "lixadeira",
+"t": 2.15,
+"de": 1.2,
+"dur": 1.8,
 "pico": -11,
 "golpe": false,
 "fi": 0.03,
-"fo": 0.15,
+"fo": 0.12,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
@@ -49,19 +49,8 @@
 "molhado": 0.25
 },
 {
-"som": "lapis_madeira",
-"t": 4.8,
-"de": 1.2,
-"dur": 0.5,
-"pico": -8,
-"golpe": false,
-"vel": 1.03,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
 "som": "telemovel_vibra",
-"t": 5.5,
+"t": 5.6,
 "de": 0,
 "dur": 0.75,
 "pico": -7,
@@ -71,7 +60,7 @@
 },
 {
 "som": "telemovel_vibra",
-"t": 6.5,
+"t": 6.6,
 "de": 0,
 "dur": 0.75,
 "pico": -10,
@@ -102,7 +91,7 @@
 },
 {
 "som": "teclado",
-"t": 11.25,
+"t": 10.9,
 "hp": 200,
 "abre": 20,
 "de": 1.85,
@@ -114,7 +103,7 @@
 },
 {
 "som": "livro1",
-"t": 11.9,
+"t": 11.5,
 "pico": -10,
 "pan": 0.2,
 "sala": "acustica_quarto",
@@ -122,7 +111,7 @@
 },
 {
 "som": "lapis_madeira",
-"t": 13.6,
+"t": 13.3,
 "de": 0.1,
 "dur": 0.62,
 "pico": -6,
@@ -133,7 +122,7 @@
 },
 {
 "som": "lapis_madeira",
-"t": 14.4,
+"t": 14.1,
 "de": 1.2,
 "dur": 0.62,
 "pico": -5,
@@ -144,45 +133,41 @@
 },
 {
 "som": "pancada_mesa",
-"t": 15.3,
+"t": 15.0,
 "pico": -12,
 "lp": 3500,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
-"som": "papel_rasgar",
-"t": 17.1,
+"som": "lapis_madeira",
+"t": 16.85,
+"de": 0.1,
 "dur": 0.35,
-"pico": -10,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
-"som": "livro3",
-"t": 17.35,
-"pico": -8,
+"pico": -7,
+"golpe": false,
+"vel": 1.05,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "moedas2",
-"t": 18.3,
-"pico": -12,
+"t": 17.6,
+"pico": -11,
 "pan": 0.2,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "suspiro",
-"t": 20.3,
+"t": 19.5,
 "pico": -13,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "papel_folhear",
-"t": 21.3,
+"t": 20.4,
 "de": 5,
 "dur": 0.7,
 "pico": -16,
@@ -192,7 +177,7 @@
 },
 {
 "som": "lapis_madeira",
-"t": 22.9,
+"t": 21.8,
 "de": 0.1,
 "dur": 0.65,
 "pico": -9,
@@ -203,7 +188,7 @@
 },
 {
 "som": "lapis_madeira",
-"t": 23.9,
+"t": 22.8,
 "de": 1.2,
 "dur": 0.6,
 "pico": -10,
@@ -213,7 +198,7 @@
 },
 {
 "som": "trinco",
-"t": 25.6,
+"t": 24.4,
 "pico": -13,
 "pan": 0.3,
 "sala": "acustica_quarto",
@@ -221,7 +206,7 @@
 },
 {
 "som": "madeira",
-"t": 26.5,
+"t": 25.3,
 "de": 0.3,
 "dur": 1.0,
 "pico": -12,

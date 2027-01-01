@@ -1,7 +1,7 @@
 {
  "id": "NV-008",
- "versao": "g (filmagem real, um só carpinteiro)",
- "dur": 28.3,
+ "versao": "h",
+ "dur": 27,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
   "acento": "#ffe24a"
@@ -18,12 +18,12 @@
   "estrutura": "MAS/LOGO",
   "batidas": {
    "gancho": 0,
-   "desejo": 2.4,
-   "problema": 5.4,
-   "pior": 11.2,
-   "viragem": 13,
-   "desfecho": 17.0,
-   "licao": 22.5
+   "desejo": 2.2,
+   "problema": 5.5,
+   "pior": 10.8,
+   "viragem": 12.7,
+   "desfecho": 16.9,
+   "licao": 21.4
   },
   "partilha": "a um amigo que tem um negócio e diz sempre que sim aos descontos: é um aviso sem dar lições"
  },
@@ -97,7 +97,7 @@
   {
    "clip": 3110,
    "de": 0,
-   "ate": 2.4,
+   "ate": 2.2,
    "in": 9.6,
    "cx": 0.575,
    "cy": 1,
@@ -123,10 +123,10 @@
    "etiqueta": [
     {
      "t": 0,
-     "px": 130,
-     "py": 1390,
-     "s": 165,
-     "x": "130 €",
+     "x": "130 €\n<b style=\"opacity:0\">97,50 €</b>",
+     "px": 150,
+     "py": 1345,
+     "s": 132,
      "tf": "perspective(1100px) rotateX(34deg) rotateZ(7deg) skewX(-14deg)"
     }
    ],
@@ -134,37 +134,35 @@
    "sombra_topo": 0.38
   },
   {
-   "clip": 774,
-   "de": 2.4,
+   "clip": 776,
+   "de": 2.2,
    "ate": 3.9,
-   "in": 11,
-   "cx": 0.44,
-   "cy": 1,
-   "base": 1.75,
+   "in": 4.5,
+   "cx": 0.72,
+   "cy": 0.5,
+   "base": 1,
    "zoom": [
-    1,
-    1.04
+    1.02,
+    1.07
    ],
-   "cor": {
-    "preto": 0.1,
-    "branco": 0.68,
-    "sat": 1.1,
-    "gama": 0.95,
-    "b": 1.12,
-    "r": 1.0
-   },
    "textos": [
     {
      "t": 0,
      "c": "",
      "x": "Gastou 100 € em material."
     }
-   ]
+   ],
+   "cor": {
+    "preto": 0.07,
+    "branco": 0.8,
+    "sat": 1.14,
+    "gama": 0.95
+   }
   },
   {
    "clip": 778,
    "de": 3.9,
-   "ate": 5.4,
+   "ate": 5.5,
    "in": 0.6,
    "cx": 0.512,
    "cy": 0.616,
@@ -176,14 +174,14 @@
    "textos": [
     {
      "t": 0,
-     "c": "",
-     "x": "Pediu <b>130 €</b> por ela."
+     "x": "Gastou 100 € em material.<br>Pediu <b>130 €.</b>",
+     "fixo": 1
     }
    ]
   },
   {
    "clip": 4915,
-   "de": 5.4,
+   "de": 5.5,
    "ate": 8.0,
    "in": 0.3,
    "cx": 0.5,
@@ -215,7 +213,7 @@
   {
    "clip": 773,
    "de": 8.0,
-   "ate": 11.2,
+   "ate": 10.8,
    "in": 4.4,
    "cx": 0.66,
    "zoom": [
@@ -246,8 +244,8 @@
   },
   {
    "clip": 778,
-   "de": 11.2,
-   "ate": 13.0,
+   "de": 10.8,
+   "ate": 12.7,
    "in": 16.3,
    "cx": 0.512,
    "cy": 0.616,
@@ -273,8 +271,8 @@
   },
   {
    "clip": 771,
-   "de": 13.0,
-   "ate": 16.6,
+   "de": 12.7,
+   "ate": 16.2,
    "in": 6,
    "cx": 0.27,
    "zoom": [
@@ -310,8 +308,8 @@
   },
   {
    "clip": 3110,
-   "de": 16.6,
-   "ate": 19.8,
+   "de": 16.2,
+   "ate": 19.1,
    "in": 9.4,
    "cx": 0.58,
    "cy": 1,
@@ -338,18 +336,19 @@
    "etiqueta": [
     {
      "t": 0,
-     "px": 150,
-     "py": 1390,
-     "s": 165,
-     "x": "130 €",
+     "x": "130 €\n<b style=\"opacity:0\">97,50 €</b>",
+     "px": 185,
+     "py": 1345,
+     "s": 132,
      "tf": "perspective(1100px) rotateX(34deg) rotateZ(7deg) skewX(-14deg)"
     },
     {
      "t": 0.7,
-     "px": 150,
-     "py": 1330,
-     "s": 165,
-     "x": "<s> 130 € </s>\n<b>97,50 €</b>",
+     "x": "<s style=\"font-size:1em;opacity:.8\">130 €</s>\n<b>97,50 €</b>",
+     "fixo": 1,
+     "px": 185,
+     "py": 1345,
+     "s": 132,
      "tf": "perspective(1100px) rotateX(34deg) rotateZ(7deg) skewX(-14deg)"
     }
    ],
@@ -358,12 +357,12 @@
   },
   {
    "clip": 773,
-   "de": 19.8,
-   "ate": 22.5,
-   "in": 18.2,
-   "cx": 0.502,
-   "cy": 0.547,
-   "base": 1.105,
+   "de": 19.1,
+   "ate": 21.4,
+   "in": 19.2,
+   "cx": 0.6,
+   "cy": 1,
+   "base": 1.5,
    "zoom": [
     1,
     1.05
@@ -386,8 +385,8 @@
   },
   {
    "clip": 778,
-   "de": 22.5,
-   "ate": 25.1,
+   "de": 21.4,
+   "ate": 23.9,
    "in": 12.3,
    "cx": 0.512,
    "cy": 0.616,
@@ -406,10 +405,10 @@
   },
   {
    "clip": 773,
-   "de": 25.1,
-   "ate": 28.3,
-   "in": 11.0,
-   "cx": 0.56,
+   "de": 23.9,
+   "ate": 27,
+   "in": 11.3,
+   "cx": 0.6,
    "cy": 0.5,
    "zoom": [
     1,
