@@ -1,0 +1,23 @@
+// O Nervo: somar 30% ao custo não dá 30% de margem. Blocos à escala: 100, 30 e 42,86.
+import {THREE,RoundedBoxGeometry,setup,spot,camAt,captions,canvasTex,paperNoise,ease,inout,back,seg,mix,clamp} from '../lib.js';
+export default async()=>{
+ const ctx=setup({bg:'#0a0b0a',env:.4,exposure:1.1,fog:['#0a0b0a',14,30]});const{s,c}=ctx;
+ const conc=canvasTex(1024,1024,(g,w,h)=>{g.fillStyle='#b98a58';g.fillRect(0,0,w,h);for(let x=0;x<w;x+=7){g.fillStyle=x%14?'rgba(90,58,28,.07)':'rgba(255,225,180,.06)';g.fillRect(x,0,4,h)}for(let i=0;i<500;i++){g.fillStyle='rgba(70,44,20,.16)';g.fillRect((i*397)%w,(i*631)%h,2+(i%9),1.5)}g.fillStyle='rgba(222,196,150,.75)';g.fillRect(w*.42,0,w*.16,h*.3);g.strokeStyle='rgba(80,52,26,.55)';g.lineWidth=5;g.strokeRect(6,6,w-12,h-12);paperNoise(g,w,h,18,9)});
+ const fl=new THREE.Mesh(new THREE.PlaneGeometry(60,60),new THREE.MeshStandardMaterial({color:'#191b1a',roughness:.38,metalness:.2}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;s.add(fl);
+ spot(s,'#fff2dc',230,[-4.5,9,6.5],[0,2,0],{angle:.5,size:2048});spot(s,'#3dd07a',70,[7,4,-5],[0,2,0],{angle:.7});s.add(new THREE.HemisphereLight('#aab8b0','#0a0a0a',.35));
+ const U=.032,HC=100*U;// 1 € = 0,032
+ const label=(big,small,col,w=1024,h=512)=>canvasTex(w,h,g=>{g.clearRect(0,0,w,h);g.fillStyle=col;g.textAlign='center';g.font='700 250px Space';g.fillText(big,w/2,h*.56);g.font='500 76px Space';g.fillText(small,w/2,h*.82)});
+ const face=(t,w)=>new THREE.Mesh(new THREE.PlaneGeometry(w,w/2),new THREE.MeshStandardMaterial({map:t,transparent:true,roughness:.7}));
+ const cost=new THREE.Mesh(new RoundedBoxGeometry(2.2,HC,2.2,4,.05),new THREE.MeshStandardMaterial({map:conc,roughness:.9,bumpMap:conc,bumpScale:1.5}));cost.position.y=HC/2;cost.castShadow=cost.receiveShadow=true;s.add(cost);const lc=face(label('100 €','custo (exemplo, sem IVA)','#2a190b'),2);lc.position.set(0,HC*.5,1.108);s.add(lc);
+ const ym=new THREE.MeshPhysicalMaterial({color:'#f0d21a',roughness:.16,clearcoat:1,clearcoatRoughness:.08,emissive:'#3a3000',emissiveIntensity:.6});const add=new THREE.Mesh(new RoundedBoxGeometry(2.2,1,2.2,4,.05),ym);add.castShadow=true;s.add(add);
+ const L30=label('+30 €','somados ao custo','#161400'),L43=label('+42,86 €','para ficar com 30%','#161400');const la=face(L30,1.85);s.add(la);
+ // moldura da margem prometida: 30% do preço = 39 €
+ const em=new THREE.LineBasicMaterial({color:'#ffffff'});const g39=39*U,top=130*U;const fr=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(2.42,g39,2.42)),new THREE.LineDashedMaterial({color:'#ffffff',dashSize:.13,gapSize:.09,transparent:true}));fr.computeLineDistances();fr.position.y=top-g39/2;s.add(fr);
+ const miss=new THREE.Mesh(new THREE.BoxGeometry(2.24,9*U,2.24),new THREE.MeshStandardMaterial({color:'#ff4f3d',emissive:'#ff3322',emissiveIntensity:.5,transparent:true,opacity:.0}));miss.position.y=HC-4.5*U;s.add(miss);
+ const cam=[[0,[3.4,5.2,12.9],[0,3.1,0],34],[2.8,[2.0,4.7,12.2],[0,3.1,0],34],[5.1,[-1.8,4.3,11.6],[0,3.2,0],34],[8.2,[-3.9,5.0,9.6],[0,3.45,0],34],[9.6,[-.8,4.9,12.2],[0,3.3,0],34],[11.4,[2.6,5.4,12.0],[0,3.3,0],34],[14.5,[4.6,6.2,12.2],[0,3.2,0],34]];
+ const cap=captions([{t0:0,t1:3,cls:'k',html:'Onde foi o dinheiro?'},{t0:0,t1:3,html:'Somaste 30%.<br>Ficaste com <b>23%</b>.'},{t0:3,t1:5.3,html:'Custou 100 €.<br>Vendeste a 130 €.'},{t0:5.3,t1:8.4,html:'Mas 30 em 130<br>são <b>23,1%</b>.<small>Para 30%, tinham de sobrar 39 €.</small>'},{t0:8.4,t1:11.4,html:'O preço certo<br>era <b>142,86 €</b>.<small>Custo a dividir por 0,70.</small>'},{t0:11.4,t1:14.6,keep:1,html:'Que margem<br>queres tu?<small>Segue: a seguir, 1 200 € que viraram 1 000.</small>'}]);
+ return{ctx,dur:14.5,css:{'--ft':'Space','--fb':'Space','--ac':'#f0d21a'},nota:'',som:[[1.05,'carimbo'],[5.3,'encaixe'],[5.9,'apagar'],[8.6,'vento'],[9.5,'encaixe']],
+  textos:['Somaste 30%. Ficaste com 23%.','Custou 100 €. Vendeste a 130 €.','Mas 30 em 130 são 23,1%. Para 30%, tinham de sobrar 39 €.','O preço certo era 142,86 €. Custo a dividir por 0,70.','Que margem queres tu? Segue: a seguir, 1 200 € que viraram 1 000.'],
+  update(t){const H=mix(30,42.857,inout(seg(t,8.6,9.5)))*U;const dr=seg(t,.25,1.05),y0=mix(1.5,0,dr*dr)+(t>1.05?Math.abs(Math.sin((t-1.05)*16))*.07*Math.exp(-(t-1.05)*9):0);add.scale.y=H;add.position.y=HC+H/2+y0;la.position.set(0,HC+H*.5+y0,1.112);la.scale.setScalar(.98);la.material.map=t<8.95?L30:L43;
+   const a=seg(t,5.2,5.6)*(1-seg(t,8.3,8.6));fr.visible=a>0;fr.material.opacity=a;miss.visible=a>0&&t>5.7;miss.material.opacity=a*(.45+.25*Math.sin(t*6));
+   const k=camAt(cam,t);c.position.set(...k.p);c.fov=k.f;c.updateProjectionMatrix();c.lookAt(k.l[0],k.l[1]+.35,k.l[2]);if(t>1.05&&t<1.35)c.position.y+=Math.sin(t*90)*.02*(1.35-t)/.3;cap(t)}}};

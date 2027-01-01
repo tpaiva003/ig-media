@@ -1,0 +1,34 @@
+// Rachar: o talão do jantar. Exemplo ilustrativo: 4 pessoas, 100 €.
+import {THREE,RoundedBoxGeometry,setup,spot,camAt,captions,canvasTex,paperNoise,wood,sheet,ease,inout,seg,mix,clamp} from '../lib.js';
+const IT=[['4 COUVERT','8,00'],['1 SOPA','3,50'],['1 ÁGUA','1,50'],['1 POLVO','22,00'],['1 BIFE','18,00'],['1 BACALHAU','17,00'],['1 VINHO TINTO','18,00'],['3 SOBREMESAS','12,00']];
+export default async()=>{
+ const ctx=setup({bg:'#0a0705',env:.22,exposure:1.12});const{s,c}=ctx;
+ const t1=wood('#4a2d1a','#1f120a');t1.wrapS=t1.wrapT=THREE.RepeatWrapping;t1.repeat.set(1.6,2);const table=new THREE.Mesh(new THREE.BoxGeometry(14,.4,18),new THREE.MeshStandardMaterial({map:t1,roughness:.55,bumpMap:t1,bumpScale:1.2}));table.position.y=-.2;table.receiveShadow=true;s.add(table);
+ spot(s,'#ffd3a0',150,[-2.6,7.5,-3.5],[0,0,.2],{angle:.62,pen:.9,size:2048});spot(s,'#8fb5ff',26,[6,5,5],[0,0,0],{angle:.7});
+ const W=760,Ht=1720,LY=i=>470+i*92;
+ const tex=canvasTex(W,Ht,(g)=>{g.fillStyle='#f6f4ee';g.fillRect(0,0,W,Ht);g.fillStyle='#22201e';g.textAlign='center';g.font='700 62px Space';g.fillText('TASCA DO LARGO',W/2,140);g.font='500 34px Space';g.fillText('Mesa 7   4 pessoas',W/2,200);g.fillText('sábado, 22:41',W/2,246);
+  const dash=y=>{g.fillRect(60,y,W-120,0);g.setLineDash([12,9]);g.lineWidth=3;g.strokeStyle='#22201e';g.beginPath();g.moveTo(60,y);g.lineTo(W-60,y);g.stroke();g.setLineDash([])};dash(310);g.font='500 44px Space';IT.forEach(([a,b],i)=>{g.textAlign='left';g.fillText(a,64,LY(i));g.textAlign='right';g.fillText(b,W-64,LY(i))});g.textAlign='left';g.fillText('DESCRIÇÃO',64,380);g.textAlign='right';g.fillText('EUR',W-64,380);
+  dash(1185);g.font='700 78px Space';g.textAlign='left';g.fillText('TOTAL',64,1290);g.textAlign='right';g.fillText('100,00',W-64,1290);dash(1345);g.textAlign='center';g.font='500 36px Space';g.fillText('Obrigado e volte sempre',W/2,1570);g.fillText('(exemplo ilustrativo)',W/2,1622);paperNoise(g,W,Ht,9,7)},16);
+ const base=tex.userData.g.getImageData(0,0,W,Ht);
+ const SW=2.5,SH=SW*Ht/W,rc=sheet(SW,SH,tex,{seg:150});const piv=new THREE.Group();rc.rotation.x=-Math.PI/2;piv.add(rc);piv.rotation.y=.07;piv.position.set(0,.012,.95);s.add(piv);
+ // prato, copo e talheres
+ const por=new THREE.MeshStandardMaterial({color:'#f3efe7',roughness:.22,envMapIntensity:1.5});const pl=new THREE.Mesh(new THREE.LatheGeometry([[0,.05],[.85,.05],[1.05,.1],[1.5,.2],[1.53,.23],[1.48,.23],[1.02,.14],[0,.1]].map(p=>new THREE.Vector2(...p)),64),por);pl.position.set(2.2,0,-2.9);pl.castShadow=pl.receiveShadow=true;s.add(pl);
+ const gl=new THREE.Mesh(new THREE.LatheGeometry([[0,.02],[.55,.02],[.56,.05],[.08,.1],[.06,.9],[.4,1.1],[.56,1.55],[.5,2.2]].map(p=>new THREE.Vector2(...p)),48),new THREE.MeshPhysicalMaterial({color:'#fff',roughness:.03,transparent:true,opacity:.22,side:THREE.DoubleSide,envMapIntensity:3}));gl.position.set(-2.0,0,-2.7);s.add(gl);const vin=new THREE.Mesh(new THREE.LatheGeometry([[0,1.0],[.3,1.06],[.5,1.45],[.48,1.46],[0,1.46]].map(p=>new THREE.Vector2(...p)),40),new THREE.MeshStandardMaterial({color:'#4a0a18',roughness:.1}));vin.position.copy(gl.position);s.add(vin);
+ // caneta marcadora
+ const pen=new THREE.Group();const pb=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,1.9,24),new THREE.MeshStandardMaterial({color:'#4FCF8E',roughness:.35}));pb.position.y=1.25;const tp=new THREE.Mesh(new THREE.CylinderGeometry(.11,.045,.3,20),new THREE.MeshStandardMaterial({color:'#15171a',roughness:.5}));tp.position.y=.15;pen.add(pb,tp);pen.traverse(o=>o.castShadow=true);pen.rotation.set(.35,0,-.6);s.add(pen);
+ const P=(x,y)=>{const v=new THREE.Vector3((x/W-.5)*SW,0,(y/Ht-.5)*SH);v.applyAxisAngle(new THREE.Vector3(0,1,0),piv.rotation.y);return v.add(piv.position)};
+ // riscos do marcador: [t0,t1,x0,y0,x1,y1]
+ const MK=[[3.1,3.5,52,455,330,455],[3.8,4.25,52,547,700,547],[4.45,4.9,52,639,700,639]];let drawn=-1;
+ const ink=(t)=>{const g=tex.userData.g;const key=Math.round(t*30);if(key===drawn)return;drawn=key;g.putImageData(base,0,0);g.save();g.globalCompositeOperation='multiply';g.strokeStyle='#8df0b9';g.lineWidth=66;g.lineCap='round';MK.forEach(m=>{const u=inout(seg(t,m[0],m[1]));if(u>0){g.beginPath();g.moveTo(m[2],m[3]);g.lineTo(mix(m[2],m[4],u),mix(m[3],m[5],u)+Math.sin(u*9)*2);g.stroke()}});g.restore();
+  const h=(txt,x,y,sz,t0,d)=>{const u=seg(t,t0,t0+d);if(u<=0)return;g.save();g.beginPath();g.rect(x-10,y-sz,W*u,sz*1.5);g.clip();g.fillStyle='#1c5fd0';g.font=`700 ${sz}px Space`;g.textAlign='left';g.translate(x,y);g.rotate(-.025);g.fillText(txt,0,0);g.restore()};
+  h('100 ÷ 4 = 25 €',150,1440,70,6.9,.9);tex.needsUpdate=true};
+ const cam=[[0,[0,9.0,6.9],[0,0,-.15],37],[2.6,[.1,8.3,6.3],[0,0,-.1],37],[3.3,[-.2,5.6,3.3],[0,0,-.75],37],[5.7,[.15,5.4,3.3],[0,0,-.7],37],[6.9,[.25,5.6,5.4],[0,0,1.75],37],[9.6,[-.2,5.4,5.5],[0,0,1.8],37],[11.2,[0,9,7],[0,0,-.1],37],[17,[.2,9.5,7.5],[0,0,-.15],37]];
+ const pp=(a,b,h,o={})=>({t0:a,t1:b,cls:'p',html:`<span>${h}</span>`+(o.s?`<br><small>${o.s}</small>`:''),...o});
+ const cap=captions([{t0:0,t1:3,cls:'k',html:'É justo?'},pp(0,3,'Jantar de 4: <b>100 €</b>.<br>A Rita comeu sopa.'),pp(3,6.2,'O dela são <b>7 €</b>.',{s:'Couvert 2 €, sopa 3,50 €, água 1,50 €.'}),pp(6.2,8.8,'Mas a dividir por 4,<br>paga <b>25 €</b>.'),pp(8.8,11.2,'18 € a mais.<br>E ela não disse nada.'),pp(11.2,13.8,'Larga o talão<br>no Rachar.',{s:'Tens logo uma proposta de divisão.'}),pp(13.8,17.1,'Tu dizias<br>alguma coisa?',{keep:1,s:'Segue: a seguir, 50/50 no casal.'})]);
+ return{ctx,dur:17,css:{'--ft':'Space','--fb':'Space','--ac':'#6fe3a6','--tg':'rgba(0,0,0,.35)'},nota:'',som:[[.05,'papel'],[3.1,'marcador'],[3.8,'marcador'],[4.45,'marcador'],[6.9,'marcador'],[7.35,'marcador'],[11.3,'papel']],
+  textos:['Jantar de 4: 100 €. A Rita comeu sopa.','O dela são 7 €. Couvert 2 €, sopa 3,50 €, água 1,50 €.','Mas a dividir por 4, paga 25 €.','18 € a mais. E ela não disse nada.','Larga o talão no Rachar. Tens logo uma proposta de divisão.','Tu dizias alguma coisa? Segue: a seguir, 50/50 no casal.'],
+  update(t){ink(t);const un=mix(.52,1.02,ease(seg(t,-.35,1.5)));// desenrola: a parte de baixo ainda está enrolada
+   const yr=SH/2-un*SH,R0=.2;rc.bend((x,y)=>{if(y<yr){const a=(yr-y)/R0;return{y:(yr-R0*Math.sin(Math.min(a,40)))-y,z:R0*(1-Math.cos(a))+.0}}const e=(y/SH+.5);return{z:.02+Math.max(0,y-SH*.36)**2*.35+Math.sin(x*1.3+1)*.012+(un>1?Math.max(0,-y-SH*.38)**2*.3:0)}});
+   let p=null;for(const m of MK){if(t>m[0]-.25&&t<m[1]+.06)p=P(mix(m[2],m[4],inout(seg(t,m[0],m[1]))),mix(m[3],m[5],inout(seg(t,m[0],m[1]))))}if(t>6.7&&t<7.95)p=P(mix(150,640,seg(t,6.9,7.8)),1430+Math.sin(t*38)*14);
+   if(p){pen.visible=true;pen.position.set(p.x,.05,p.z)}else{pen.position.set(1.85,.13,2.2);pen.visible=true}pen.rotation.set(p?.35:Math.PI/2,p?0:0,p?-.6:-.35);
+   const k=camAt(cam,t);c.position.set(k.p[0]+Math.sin(t*.8)*.04,k.p[1],k.p[2]+Math.cos(t*.6)*.04);c.fov=k.f;c.updateProjectionMatrix();c.lookAt(...k.l);cap(t)}}};
