@@ -13,7 +13,7 @@ CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-no
 .m{{position:absolute;left:84px;top:236px;font:500 33px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
 .b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 31px/1 I;opacity:.62;margin-bottom:12px}}
 .b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px}}
-.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.34),transparent 20%,transparent 50%,rgba(0,0,0,.66) 88%)}}"""
+.e{{position:absolute;background:#fbf6ea;color:#2b2622;font:700 var(--s,120px)/1 M;padding:20px 34px 24px;border-radius:8px;box-shadow:0 18px 30px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.4);white-space:pre}}.e s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.e b{{color:#c8321f}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.34),transparent 20%,transparent 50%,rgba(0,0,0,.66) 88%)}}"""
 def camadas(g):
     """desenha os textos como imagens transparentes"""
     X=[];ac=g['marca']['acento']
@@ -23,6 +23,7 @@ def camadas(g):
         for n,t in enumerate(p.get('textos',[])):j(f't{i}.{n}',f"<div class='t {t.get('c','')}'><span>{t['x']}</span></div>")
         if 'balao' in p:b=p['balao'];j(f'b{i}',f"<div class='b {b['lado']}' style='top:{b['y']}px'>"+(f"<small>{b['quem']}</small>" if b.get('quem') else '')+b['x']+'</div>')
         for n,q in enumerate(p.get('quadro',[])):j(f'q{i}.{n}',f"<div class=q style='left:{q['px']}px;top:{q['py']}px;font-size:{q.get('s',120)}px;transform:rotate({q.get('r',-2)}deg)'>{q['x']}</div>")
+        for n,q in enumerate(p.get('etiqueta',[])):j(f'e{i}.{n}',f"<div class=e style='--s:{q.get('s',120)}px;left:{q['px']}px;top:{q['py']}px;transform:rotate({q.get('r',-4)}deg)'>{q['x']}</div>")
     R={}
     nav=os.environ.get('CHROME') or (sorted(glob.glob('/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell')+glob.glob('/opt/pw-browsers/chromium_headless_shell-*/*/chrome-headless-shell')) or [shutil.which('google-chrome') or 'chromium'])[-1]
     with tempfile.TemporaryDirectory() as d:
@@ -58,23 +59,28 @@ def main():
     g=json.load(open(sys.argv[1]));pasta,out=sys.argv[2],sys.argv[3];C=camadas(g);so=None
     if '--frames' in sys.argv:k=sys.argv.index('--frames');so=[round(float(x)*FPS) for x in sys.argv[k+1].split(',')];fd=pathlib.Path(sys.argv[k+2]);fd.mkdir(exist_ok=True,parents=True)
     else:E=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{A}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','20','-maxrate','4300k','-bufsize','6M','-pix_fmt','yuv420p','-movflags','+faststart',out],stdin=subprocess.PIPE)
-    k=0;rng=np.random.default_rng(3);gr=[cv2.GaussianBlur(rng.normal(0,3,(A,W,1)).astype(np.float32),(3,3),0)[...,None] for _ in range(6)]
+    k=0;rng=np.random.default_rng(3);GR=np.clip(.86+cv2.GaussianBlur(rng.normal(0,1,(A,W)).astype(np.float32),(0,0),1.3)*.55,.35,1);gr=[cv2.GaussianBlur(rng.normal(0,3,(A,W,1)).astype(np.float32),(3,3),0)[...,None] for _ in range(6)]
     for i,p in enumerate(g['planos']):
         ac=None;M=np.eye(3);n=round(p['ate']*FPS)-round(p['de']*FPS)
         if so is not None and not any(k<=x<k+n for x in so):k+=n;continue
         for j,bruto in enumerate(plano(p,pasta)):
             t=k/FPS;d=j/FPS;f=cor(bruto.astype(np.float32),{**g.get('cor',{}),**p.get('cor',{})})
-            if p.get('quadro'):
+            if p.get('quadro') or p.get('etiqueta'):
                 cz=cv2.resize(cv2.cvtColor(bruto,cv2.COLOR_BGR2GRAY),(W//2,A//2));
                 if ac is not None:
                     a=cv2.goodFeaturesToTrack(ac,300,.01,9);b,s,_=cv2.calcOpticalFlowPyrLK(ac,cz,a,None);ok=s[:,0]==1;m,_=cv2.estimateAffinePartial2D(a[ok],b[ok],ransacReprojThreshold=1.5)
                     if m is not None:m[:,2]*=2;M=np.vstack([m,[0,0,1]])@M
                 ac=cz
-                for q,z in enumerate(p['quadro']):
+                for q,z in enumerate(p.get('quadro',[])):
                     r=(d-z['t'])/z.get('leva',.7)
                     if r<=0:continue
                     o=C[f'q{i}.{q}'].copy();xs=np.where(o[...,3].max(0)>0)[0];x1=xs[0]+(xs[-1]-xs[0]+40)*min(r,1);o[...,3]*=np.clip((x1-np.arange(W))/40,0,1)[None]
-                    al=cv2.warpAffine(o[...,3],M[:2],(W,A));tx=.80+.2*np.clip((f.mean(2)-120)/60,-1,1);al=(al*tx*.92)[...,None];f=f*(1-al)+f*np.array([.14,.16,.20],np.float32)*al
+                    al=cv2.warpAffine(o[...,3],M[:2],(W,A));tx=.80+.2*np.clip((f.mean(2)-120)/60,-1,1);al=(al*tx*.92*GR)[...,None];f=f*(1-al)+f*np.array([.14,.16,.20],np.float32)*al
+            E0=p.get('etiqueta',[])
+            for q,z in enumerate(E0):
+                fim=E0[q+1]['t'] if q+1<len(E0) else 1e9
+                if z['t']<=d<fim:
+                    r=1 if z['t']==0 else sai((d-z['t'])/.18);o=cv2.warpAffine(C[f'e{i}.{q}'],M[:2],(W,A),flags=cv2.INTER_LINEAR);f=por(f,o,r,-60*(1-r))
             za,zb=p.get('zoom',[1,1.05]);z=za+(zb-za)*j/max(n-1,1);Z=cv2.getRotationMatrix2D((W*p.get('fx',.5),A*p.get('fy',.5)),0,z);f=cv2.warpAffine(f,Z,(W,A),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
             if p.get('escuro'):f*=p['escuro']
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)

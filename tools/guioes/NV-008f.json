@@ -1,27 +1,29 @@
 {
  "id": "NV-008",
  "versao": "f (filmagem real)",
- "dur": 30,
+ "dur": 31,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
   "acento": "#ffe24a"
  },
  "cor": {
-  "preto": 0.09,
-  "branco": 0.82,
-  "sat": 1.25,
-  "gama": 0.95
+  "preto": 0.08,
+  "branco": 0.84,
+  "sat": 1.14,
+  "gama": 0.95,
+  "b": 1.0,
+  "r": 1.02
  },
  "guiao": {
   "estrutura": "MAS/LOGO",
   "batidas": {
    "gancho": 0,
-   "desejo": 2,
-   "problema": 5.3,
-   "pior": 10.8,
-   "viragem": 13,
-   "desfecho": 18,
-   "licao": 24
+   "desejo": 2.5,
+   "problema": 5.4,
+   "pior": 11.8,
+   "viragem": 14.2,
+   "desfecho": 18.6,
+   "licao": 24.7
   },
   "partilha": "a um amigo que tem um negócio e diz sempre que sim aos descontos: é um aviso sem dar lições"
  },
@@ -81,13 +83,56 @@
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
    "ia": false,
    "cara": false
+  },
+  {
+   "id": 3110,
+   "fonte": "https://mixkit.co/free-stock-video/minimalist-room-with-gray-sofa-3110/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
   }
  ],
  "planos": [
   {
-   "clip": 776,
+   "clip": 3110,
    "de": 0,
-   "ate": 2,
+   "ate": 2.5,
+   "in": 9.6,
+   "cx": 0.56,
+   "cy": 1,
+   "base": 1.3,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.8,
+    "sat": 1.1,
+    "b": 0.96
+   },
+   "textos": [
+    {
+     "t": 0,
+     "c": "a",
+     "x": "O Nuno fez uma mesa.<br><b>E perdeu dinheiro.</b>"
+    }
+   ],
+   "etiqueta": [
+    {
+     "t": 0,
+     "px": 390,
+     "py": 1330,
+     "s": 150,
+     "x": "130 €"
+    }
+   ]
+  },
+  {
+   "clip": 776,
+   "de": 2.5,
+   "ate": 5.4,
    "in": 4.5,
    "cx": 0.72,
    "zoom": [
@@ -97,134 +142,114 @@
    "textos": [
     {
      "t": 0,
-     "x": "O Nuno fez esta mesa.<br><b>E perdeu dinheiro.</b>"
-    }
-   ]
-  },
-  {
-   "clip": 774,
-   "de": 2,
-   "ate": 5.3,
-   "in": 30.5,
-   "cx": 0.47,
-   "cy": 0.75,
-   "base": 1.35,
-   "zoom": [
-    1,
-    1.05
-   ],
-   "textos": [
-    {
-     "t": 0,
-     "x": "Gastou 100 € a fazê&#8209;la. Queria vendê&#8209;la por <b>130 €.</b>"
+     "c": "",
+     "x": "Gastou 100 € em material.<br>Pediu <b>130 €.</b>"
     }
    ]
   },
   {
    "clip": 4915,
-   "de": 5.3,
-   "ate": 8.1,
+   "de": 5.4,
+   "ate": 8.4,
    "in": 0.3,
    "cx": 0.5,
    "zoom": [
     1,
     1.06
    ],
-   "balao": {
-    "t": 0.25,
-    "lado": "e",
-    "y": 470,
-    "quem": "Cliente",
-    "x": "Gostei muito da mesa! Faz-me 25% de desconto?"
-   },
-   "textos": [
-    {
-     "t": 0,
-     "x": "Uma cliente pediu desconto."
-    }
-   ],
    "cor": {
     "sat": 0.95,
     "preto": 0.03,
     "branco": 0.95,
     "gama": 0.9
-   }
+   },
+   "balao": {
+    "t": 0.2,
+    "lado": "e",
+    "y": 470,
+    "quem": "Cliente",
+    "x": "Gostei muito da mesa!<br>Faz-me 25% de desconto?"
+   },
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Uma cliente pediu desconto."
+    }
+   ]
   },
   {
    "clip": 773,
-   "de": 8.1,
-   "ate": 10.8,
-   "in": 4.6,
+   "de": 8.4,
+   "ate": 11.8,
+   "in": 4.4,
    "cx": 0.66,
    "zoom": [
     1,
     1.05
    ],
    "balao": {
-    "t": 0.3,
+    "t": 0.15,
     "lado": "p",
-    "y": 560,
-    "x": "Ganho 30, tiro 25…<br>ainda sobram 5!"
+    "y": 640,
+    "x": "Ganho 30 €. Tiro 25…<br>ainda sobram 5!"
    },
    "textos": [
     {
      "t": 0,
+     "c": "",
      "x": "Ele fez a conta de cabeça."
     }
    ]
   },
   {
-   "clip": 4915,
-   "de": 10.8,
-   "ate": 13,
-   "in": 9.5,
-   "cx": 0.5,
-   "base": 1.25,
-   "cy": 0.5,
+   "clip": 778,
+   "de": 11.8,
+   "ate": 14.2,
+   "in": 24.7,
+   "cx": 0.74,
+   "cy": 0.72,
+   "base": 1.3,
    "zoom": [
     1,
     1.05
    ],
    "balao": {
-    "t": 0.45,
+    "t": 0.35,
     "lado": "d",
-    "y": 520,
+    "y": 620,
     "quem": "Nuno",
     "x": "Está bem, faço!"
    },
    "textos": [
     {
      "t": 0,
+     "c": "",
      "x": "E disse que sim."
     }
-   ],
-   "cor": {
-    "sat": 0.95,
-    "preto": 0.03,
-    "branco": 0.95,
-    "gama": 0.9
-   }
+   ]
   },
   {
    "clip": 771,
-   "de": 13,
-   "ate": 18,
+   "de": 14.2,
+   "ate": 18.6,
    "in": 6,
    "cx": 0.27,
    "zoom": [
     1,
     1.03
    ],
+   "sombra_topo": 0.72,
    "quadro": [
     {
-     "t": 1.3,
+     "t": 1.1,
      "px": 130,
      "py": 1120,
      "s": 132,
      "x": "25% de 130 €"
     },
     {
-     "t": 2.4,
+     "t": 2.1,
      "px": 130,
      "py": 1262,
      "s": 176,
@@ -237,50 +262,76 @@
      "c": "a",
      "x": "Mas 25% <b>não são 25 euros.</b>"
     }
-   ],
-   "sombra_topo": 0.72
+   ]
   },
   {
-   "clip": 778,
-   "de": 18,
-   "ate": 21.3,
-   "in": 24.6,
-   "cx": 0.7,
-   "cy": 0.62,
-   "base": 1.25,
+   "clip": 3110,
+   "de": 18.6,
+   "ate": 21.9,
+   "in": 9.4,
+   "cx": 0.56,
+   "cy": 1,
+   "base": 1.3,
    "zoom": [
-    1,
-    1.05
+    1.05,
+    1.12
    ],
+   "fy": 0.8,
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.8,
+    "sat": 1.1,
+    "b": 0.96
+   },
    "textos": [
     {
      "t": 0,
-     "x": "Recebeu 97,50 € por uma mesa que lhe custou <b>100 €.</b>"
+     "c": "a",
+     "x": "Recebeu 97,50 €.<br><b>Menos do que gastou.</b>"
+    }
+   ],
+   "etiqueta": [
+    {
+     "t": 0,
+     "px": 390,
+     "py": 1330,
+     "s": 150,
+     "x": "130 €"
+    },
+    {
+     "t": 0.7,
+     "px": 330,
+     "py": 1290,
+     "s": 150,
+     "x": "<s> 130 € </s>\n<b>97,50 €</b>"
     }
    ]
   },
   {
-   "clip": 775,
-   "de": 21.3,
-   "ate": 24,
-   "in": 7,
-   "cx": 0.5,
+   "clip": 778,
+   "de": 21.9,
+   "ate": 24.7,
+   "in": 32.2,
+   "cx": 0.76,
+   "cy": 0.9,
+   "base": 1.55,
    "zoom": [
     1,
     1.04
    ],
-   "escuro": 0.8,
+   "escuro": 0.82,
    "textos": [
     {
      "t": 0,
+     "c": "",
      "x": "Trabalhou de graça.<br><b>E ainda pagou 2,50 €.</b>"
     }
    ]
   },
   {
    "clip": 776,
-   "de": 24,
-   "ate": 26.6,
+   "de": 24.7,
+   "ate": 27.5,
    "in": 17.5,
    "cx": 0.72,
    "zoom": [
@@ -290,18 +341,17 @@
    "textos": [
     {
      "t": 0,
+     "c": "",
      "x": "Antes de dizeres sim, <b>faz a conta em euros.</b>"
     }
    ]
   },
   {
-   "clip": 774,
-   "de": 26.6,
-   "ate": 30,
-   "in": 8.5,
-   "cx": 0.5,
-   "cy": 0.75,
-   "base": 1.35,
+   "clip": 773,
+   "de": 27.5,
+   "ate": 31,
+   "in": 9.6,
+   "cx": 0.68,
    "zoom": [
     1,
     1.05
@@ -310,7 +360,7 @@
     {
      "t": 0,
      "c": "p",
-     "x": "Segue. O próximo: 200 € que se perderam no Excel."
+     "x": "Segue O Nervo. Próxima história: 200 € perdidos no Excel."
     }
    ]
   }
