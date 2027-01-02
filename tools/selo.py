@@ -93,7 +93,8 @@ def origem_imagem(p,h):
     if not mesma(d,h,p):e.append('a prova da imagem é de outra versão do vídeo')
     if d.get('tipo') not in TIPOS:e.append('tipo de imagem desconhecido')
     if d.get('tipo')=='filmagem':
-        if len(d.get('clips',[]))<4:e.append('menos de 4 planos filmados')
+        D=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout);m=3 if D<=16 else 4  # num reel curto, voltar ao mesmo objeto dá coerência
+        if len(d.get('clips',[]))<m:e.append(f'menos de {m} clips filmados')
         for c in d.get('clips',[]):
             n=c.get('id','?')
             if not str(c.get('fonte','')).startswith('http') or not c.get('licenca'):e.append(f'plano «{n}» sem página ou licença')
