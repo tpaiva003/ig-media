@@ -143,12 +143,12 @@
     1,
     1.06
    ],
-   "in": 6.6,
+   "in": 7.3,
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "Chegou a conta."
+     "x": "O jantar era encomendado."
     }
    ],
    "cor": {
@@ -164,7 +164,7 @@
     "lado": "e",
     "y": 430,
     "quem": "Amiga",
-    "x": "São 100 €.<br>Dividimos por quatro?"
+    "x": "Foram 100 €.<br>Dividimos por quatro?"
    },
    "de": 4.6
   },
@@ -176,7 +176,7 @@
     1,
     1.06
    ],
-   "in": 4.6,
+   "in": 5.7,
    "textos": [
     {
      "t": 0,
@@ -226,7 +226,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Não é só ela. <b>4 em cada 10 faziam o mesmo.</b><small>YouGov, 7 144 adultos, Reino Unido, 2026</small>"
+     "x": "Não é só ela. <b>4 em cada 10 faziam o mesmo.</b><small>Numa conta de restaurante. YouGov, 7 144 adultos, Reino Unido, 2026</small>"
     }
    ],
    "desfoque": 5,
@@ -237,16 +237,16 @@
     "antes": [],
     "depois": [
      [
-      "Dividia por igual",
-      "41%"
-     ],
-     [
       "Pedia para pagar só o seu",
       "49%"
      ],
      [
       "Não sabe",
       "10%"
+     ],
+     [
+      "Dividia por igual",
+      "41%"
      ]
     ]
    },
@@ -260,7 +260,7 @@
     1,
     1.06
    ],
-   "in": 0.4,
+   "in": 0.05,
    "textos": [
     {
      "t": 0,
@@ -293,7 +293,7 @@
     1,
     1.06
    ],
-   "in": 3.2,
+   "in": 4.2,
    "textos": [
     {
      "t": 0,
