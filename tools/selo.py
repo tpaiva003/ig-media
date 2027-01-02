@@ -66,6 +66,7 @@ def qualidade(C):
         m=sum(v)/len(v)
         if min(v)<6 or m<7:e.append(f'{k}: {v}, média {m:.1f} (nenhum abaixo de 6, média 7)')
     return e
+MODELOS=('conta-que-falta','e-justo','momento','conversa','detetive','pergunta-ao-dinheiro','lugar')
 ESTRUTURAS=('MAS/LOGO','ESPINHA','CIRCULO');BATIDAS=('desejo','problema','pior','viragem','desfecho','licao')
 def guiao(g,D):
     """a história está montada numa estrutura conhecida e as batidas caem no sítio certo"""
@@ -118,7 +119,9 @@ def um(it):
     it['composicao']=it.get('composicao') or f.get('composicao')
     if not it['composicao']:e.append('falta a composição')
     e+=compreensao(it.get('compreensao'),h,it['mp4'])+qualidade(it.get('compreensao'))
+    if it['composicao'] not in MODELOS and it['composicao']!='filmagem-legenda':e.append('modelo desconhecido: '+str(it['composicao']))
     D=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',it['mp4']],capture_output=True,text=True).stdout)
+    if D>20 and not str(it.get('longo','')).strip():e.append(f'{D:.0f} s: acima de 20 s só com razão escrita em «longo» (as pessoas ficam cerca de 6 s)')
     e+=guiao(it.get('guiao'),D);o,it['_tipo']=origem_imagem(it['mp4'],h);e+=o
     r=it.get('revisao')
     if not r:e.append('falta a revisão independente')

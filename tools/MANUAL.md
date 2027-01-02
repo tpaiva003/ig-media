@@ -2,11 +2,47 @@
 
 Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta disser diferente, vale este.
 
+## Modelos e variações (2/1/2027, vale sobre o resto)
+Pedido do Tiago: «várias variações e modelos; o foco é agradar e captar a pessoa que estiver a ver».
+
+**O que os 17 reels medidos dizem (até 27/12/2026)**
+- As pessoas ficam cerca de 6 s, dure o vídeo 12 ou 29 s. Por isso o que interessa acontece nos primeiros 6 s e o reel tem 9 a 16 s. Mais de 20 s só com razão escrita no guião.
+- O melhor de todos (IN-003: 30 746 pessoas, 1 375 partilhas) tem 14,6 s, um sítio que as pessoas reconhecem como seu, movimento desde o primeiro fotograma, nenhuma lição e música escolhida à mão no Instagram. É um só caso e mistura tudo isto: serve de pista, não de prova.
+- Nas seis contas de marca a mediana é de 8,5 pessoas por reel. Com isto, nenhum modelo se prova nem se reprova pelos números. Não escrever «funciona» sem alcance.
+
+**Sete modelos.** Campo `modelo` no guião. Nunca o mesmo modelo duas vezes seguidas na mesma conta, e no máximo dois reels com o mesmo modelo por semana em todas as contas.
+| Modelo | O que se vê | Serve melhor | Exemplo |
+|---|---|---|---|
+| `conta-que-falta` | o objeto, e um painel que soma linha a linha | O Nervo, Contas Organizadas | NV-008f |
+| `e-justo` | uma cena em que alguém fica a perder e se cala; acaba em pergunta | Rachar | RA-012g |
+| `momento` | o pior segundo possível, com corte de som; depois o porquê | WeddingOS | WO-011g |
+| `conversa` | mensagens verdadeiras no telemóvel; a última responde à primeira | FWC, Rachar | FW-022g |
+| `detetive` | uma afirmação estranha, alguém vai ver, surpresa | Sem Suor | SS-030g |
+| `pergunta-ao-dinheiro` | pergunta direta a quem vê, sem personagem | Contas Organizadas, FWC | CO-022g |
+| `lugar` | um sítio do Porto ou do Norte em movimento, uma frase, sem lição | Invicta | IN-003 |
+
+**Três aberturas por reel, antes de haver imagem (obrigatório)**
+1. Escrever três versões em texto, com a primeira frase diferente a sério: uma cena, uma fala, uma pergunta. Um ficheiro, nomes neutros.
+2. Dois espectadores simulados (um com pressa no sofá, outro de 50 e tal anos sem som) dizem qual os fazia parar, o que soa falso, a quem enviavam, e nota de 0 a 10.
+3. Abaixo de 6 nos dois, a ideia cai. Um 7 e um 3 pode ser público certo: fica se quem deu 7 for o público da conta.
+4. Lidos os cinco seguidos, não podem ser a mesma história (nome próprio, azar com um número, moral). Máximo metade do lote com personagem com nome.
+5. As aberturas que perderam ficam guardadas no guião (`aberturas`). Só se reutilizam noutro dia e com outra imagem.
+
+**O que os espectadores ensinaram a 2/1/2027**
+- A imagem tem de ser o que a frase diz. «Sopa» com um prato de massa destrói a confiança. Sem imagem certa, muda-se a história.
+- Nada de coincidência perfeita («um ano depois, exatamente»). Quem pede emprestado devolve, e diz-se.
+- O que custa dinheiro diz-se: horas extra de DJ pagam-se.
+- «Café» é bica antes de ser negócio. Dizer «negócio» na primeira frase.
+- Fim com fala ou pergunta verdadeira prende; fim com conselho de folheto faz sair.
+- Cada frase lê-se de uma vez: duração mínima do plano = 0,2 s por palavra + 0,4 s, e nunca menos de 1,6 s. (Substitui os «3 s por frase».)
+
+**Música:** o Make não consegue pôr música do Instagram. Nos reels que o Tiago quiser empurrar, publicar à mão com uma música escolhida na app. É a única diferença do IN-003 que ainda não testámos nas outras contas.
+
 ## Antes de desenhar: a história
 1. Uma pessoa, um desejo, um obstáculo, um número. Cada batida liga-se à anterior por "mas" ou "logo". Se a ligação for "e depois", reescrever.
    A pessoa tem nome e aparece na imagem. O que lhe correu mal diz-se na primeira frase ("A Marta gastou 230 € que não eram dela"). Um objeto com frases soltas não é uma história.
    Frases inteiras, que um amigo diria em voz alta. Uma ideia e no máximo dois números por frase. Nenhuma palavra técnica sem se perceber pelo contexto ("sinal", "regime", "cruzar fontes" ficaram de fora).
-   Cada frase fica pelo menos 3 s no ecrã e a imagem muda com ela: se tirar o texto, a imagem ainda conta o essencial.
+   Cada frase fica o tempo de a ler (regra em «Modelos e variações») e a imagem muda com ela: se tirar o texto, a imagem ainda conta o essencial.
    A história é exemplo ou é real. Se for exemplo, a legenda diz "História ilustrativa". Nunca prometer no vídeo o que a app não faz: confirmar no produto.
    **Estrutura fixa (o Tiago mostrou um reel a uma pessoa e ela não percebeu, 1/1/2027):**
    a) *Desejo*: o que a pessoa quer, visível na imagem ("O Vasco ia comprar este café").
