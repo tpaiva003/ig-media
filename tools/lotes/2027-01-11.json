@@ -1,0 +1,33 @@
+[
+ {
+  "id": "CO-023",
+  "data": "2027-01-18",
+  "modelo": "prazo",
+  "abertura": "pergunta",
+  "imagem": "maos-e-objetos",
+  "fecho": "frase",
+  "som": "escritorio",
+  "dur": 11,
+  "clips": [
+   42655,
+   1781
+  ],
+  "pronto": "prazo confirmado em seg-social.pt e gov.pt a 2/1/2027"
+ },
+ {
+  "id": "RA-014",
+  "data": "2027-01-14",
+  "modelo": "resposta",
+  "abertura": "fala",
+  "imagem": "maos-e-objetos",
+  "fecho": "pergunta",
+  "som": "mesa",
+  "dur": 11.6,
+  "clips": [
+   4385,
+   2439,
+   2433
+  ],
+  "pronto": "comentário público verdadeiro, resumido e sem nome"
+ }
+]

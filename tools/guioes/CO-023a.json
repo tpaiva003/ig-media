@@ -1,0 +1,131 @@
+{
+ "id": "CO-023",
+ "versao": "a (piloto de formato)",
+ "modelo": "prazo",
+ "dur": 11,
+ "marca": {
+  "texto": "<b>Contas Organizadas</b> · contabilidade",
+  "acento": "#dcc79f",
+  "letra": "fraunces"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "PRAZO",
+  "batidas": {
+   "gancho": 0,
+   "resposta": 2.8,
+   "fecho": 9.2
+  },
+  "partilha": "a um amigo que passa recibos verdes e deixa tudo para o fim"
+ },
+ "clips": [
+  {
+   "id": 1781,
+   "fonte": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 42655,
+   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 42655,
+   "ate": 2.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Passa recibos verdes?<br><b>Tem até 31 de janeiro.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 0
+  },
+  {
+   "clip": 1781,
+   "ate": 6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Declare à Segurança Social o que recebeu <b>de outubro a dezembro.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 2.8
+  },
+  {
+   "clip": 42655,
+   "ate": 9,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "a",
+     "x": "31 é domingo.<br><b>Não deixe para a última.</b>"
+    }
+   ],
+   "desfoque": 14,
+   "escuro": 0.62,
+   "calendario": {
+    "ano": 2027,
+    "mes": 1,
+    "dia": 31,
+    "t": 0.7
+   },
+   "de": 6
+  },
+  {
+   "clip": 1781,
+   "ate": 11,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Está isento? Confirme antes.<br><b>Siga a Contas Organizadas.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 9
+  }
+ ]
+}

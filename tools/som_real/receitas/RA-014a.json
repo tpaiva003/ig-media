@@ -1,0 +1,92 @@
+{
+ "id": "RA-014a",
+ "dur": 11.6,
+ "camadas": [
+  {
+   "som": "pessoas_a_comer",
+   "t": 0,
+   "dur": 11.6,
+   "nivel": -31,
+   "ciclo": 1,
+   "curva": [
+    [
+     0,
+     0
+    ],
+    [
+     2.4,
+     0
+    ],
+    [
+     2.8,
+     -10
+    ],
+    [
+     4,
+     -10
+    ],
+    [
+     4.3,
+     0
+    ]
+   ]
+  },
+  {
+   "som": "burburinho",
+   "t": 0,
+   "dur": 11.6,
+   "nivel": -32,
+   "ciclo": 1
+  },
+  {
+   "som": "copos",
+   "t": 0.1,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.9
+  },
+  {
+   "som": "suspiro",
+   "t": 2.9,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "cortar_no_prato",
+   "t": 4.1,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 7,
+   "dur": 1.5,
+   "golpe": false
+  },
+  {
+   "som": "garfo",
+   "t": 6.7,
+   "pico": -7,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "golpe": false,
+   "dur": 1.6
+  },
+  {
+   "som": "risinho",
+   "t": 9.5,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "copos",
+   "t": 10.3,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 0.9
+  }
+ ]
+}

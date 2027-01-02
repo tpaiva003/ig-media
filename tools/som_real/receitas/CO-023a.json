@@ -1,0 +1,66 @@
+{
+ "id": "CO-023a",
+ "dur": 11,
+ "camadas": [
+  {
+   "som": "sala_329569",
+   "t": 0,
+   "dur": 11,
+   "nivel": -46,
+   "ciclo": 1
+  },
+  {
+   "som": "escrever",
+   "t": 0.1,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 2,
+   "golpe": false
+  },
+  {
+   "som": "teclado",
+   "t": 2.9,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 2.4,
+   "golpe": false
+  },
+  {
+   "som": "pagina1",
+   "t": 6.05,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "escrever",
+   "t": 6.7,
+   "pico": -8,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1,
+   "golpe": false
+  },
+  {
+   "som": "trinco",
+   "t": 8.3,
+   "pico": -15,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "teclado",
+   "t": 9.1,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 5,
+   "dur": 1.3,
+   "golpe": false
+  }
+ ]
+}

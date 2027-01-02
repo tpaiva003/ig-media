@@ -1,0 +1,137 @@
+{
+ "id": "RA-014",
+ "versao": "a (piloto de formato)",
+ "modelo": "resposta",
+ "dur": 11.6,
+ "marca": {
+  "texto": "<b>Rachar</b> · app de dividir contas",
+  "acento": "#ffb35c"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "RESPOSTA",
+  "batidas": {
+   "gancho": 0,
+   "resposta": 4,
+   "fecho": 9.4
+  },
+  "partilha": "ao amigo que não bebe e paga sempre o vinho dos outros"
+ },
+ "clips": [
+  {
+   "id": 2433,
+   "fonte": "https://mixkit.co/free-stock-video/fork-in-fettuccine-2433/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 2439,
+   "fonte": "https://mixkit.co/free-stock-video/cutting-a-pork-chop-2439/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4385,
+   "fonte": "https://mixkit.co/free-stock-video/customers-in-a-minimalist-style-restaurant-4385/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 4385,
+   "ate": 4,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": ""
+    }
+   ],
+   "parado": 1,
+   "escuro": 0.72,
+   "balao": {
+    "t": 0,
+    "lado": "e",
+    "y": 520,
+    "quem": "Comentário num post sobre jantares",
+    "x": "«Eu não bebo álcool.<br>Pedi para pagar só o meu.<br>Nunca mais me convidaram.»"
+   },
+   "de": 0
+  },
+  {
+   "clip": 2439,
+   "ate": 6.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pedir isso não é feio.<br><b>Mas pede&#8209;se antes.</b>"
+    }
+   ],
+   "de": 4
+  },
+  {
+   "clip": 2433,
+   "ate": 9.4,
+   "cx": 0.47,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "«Hoje cada um paga o seu, pode ser?»<br><b>Antes do primeiro prato.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 6.6
+  },
+  {
+   "clip": 2439,
+   "ate": 11.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "E a ti, já te aconteceu?<br><b>Segue o Rachar.</b>"
+    }
+   ],
+   "de": 9.4
+  }
+ ]
+}
