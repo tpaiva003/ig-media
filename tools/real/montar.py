@@ -13,7 +13,7 @@ CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-no
 .m{{position:absolute;left:84px;top:236px;font:500 33px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
 .b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 31px/1 I;opacity:.62;margin-bottom:12px}}
 .b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px;font-size:61px;max-width:860px}}
-.et{{position:absolute;background:#fffaf0;color:#2b2622;font:700 var(--s,120px)/1 M;padding:18px 62px 26px 40px;border-radius:6px;box-shadow:-3px 5px 5px rgba(30,15,0,.55),-10px 16px 26px rgba(30,15,0,.5);white-space:pre}}.et s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.et b{{color:#c8321f}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 18%,transparent 54%,rgba(0,0,0,.56) 84%)}}"""
+.et{{position:absolute;background:#fffaf0;color:#2b2622;font:700 var(--s,120px)/1 M;padding:18px 62px 26px 40px;border-radius:6px;box-shadow:-3px 5px 5px rgba(30,15,0,.55),-10px 16px 26px rgba(30,15,0,.5);white-space:pre}}.et s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.et b{{color:#c8321f}}.k{{position:absolute;left:84px;right:118px;top:330px;background:rgba(16,14,11,.80);border-radius:30px;padding:14px 40px;color:#fff;font:500 50px/1 I;box-shadow:0 20px 60px rgba(0,0,0,.35)}}.k div{{display:flex;justify-content:space-between;padding:25px 0;border-top:2px solid rgba(255,255,255,.14)}}.k div:first-child{{border:0}}.k span:last-child{{font-weight:600;font-variant-numeric:tabular-nums}}.k .n{{color:var(--ac)}}.k .tt{{font:700 62px/1 T;border-top:4px solid var(--ac);color:var(--ac)}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 18%,transparent 54%,rgba(0,0,0,.56) 84%)}}"""
 def camadas(g):
     """desenha os textos como imagens transparentes"""
     X=[];ac=g['marca']['acento']
@@ -24,6 +24,9 @@ def camadas(g):
         if 'balao' in p:b=p['balao'];j(f'b{i}',f"<div class='b {b['lado']}' style='top:{b['y']}px'>"+(f"<small>{b['quem']}</small>" if b.get('quem') else '')+b['x']+'</div>')
         for n,q in enumerate(p.get('quadro',[])):j(f'q{i}.{n}',f"<div class=q style='left:{q['px']}px;top:{q['py']}px;font-size:{q.get('s',120)}px;transform:rotate({q.get('r',-2)}deg)'>{q['x']}</div>")
         for n,q in enumerate(p.get('etiqueta',[])):j(f'e{i}.{n}',f"<div class=et style='--s:{q.get('s',120)}px;left:{q['px']}px;top:{q['py']}px;transform:{q.get('tf') or 'rotate(-4deg)'}'>{q['x']}</div>")
+        if 'conta' in p:
+            for n,L in enumerate((p['conta']['antes'],p['conta']['depois'])):
+                if L:j(f'c{i}.{n}','<div class=k>'+''.join(f"<div class='{'tt' if a.startswith('Total') else 'n' if n and q==len(L)-1 else ''}'><span>{a}</span><span>{b}</span></div>" for q,(a,b) in enumerate(L))+'</div>')
     R={}
     nav=os.environ.get('CHROME') or (sorted(glob.glob('/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell')+glob.glob('/opt/pw-browsers/chromium_headless_shell-*/*/chrome-headless-shell')) or [shutil.which('google-chrome') or 'chromium'])[-1]
     with tempfile.TemporaryDirectory() as d:
@@ -91,6 +94,10 @@ def main():
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)
             f=f+gr[k%6].reshape(A,W,1);f=por(f,C['marca'],1)
             if 'balao' in p:q=sai((d-p['balao']['t'])/.22);f=por(f,C[f'b{i}'],q,26*(1-q))
+            if 'conta' in p:
+                q=sai((d-p['conta']['t'])/.16)
+                if q<1 and f'c{i}.0' in C:f=por(f,C[f'c{i}.0'],1)
+                f=por(f,C[f'c{i}.1'],q)
             T=p.get('textos',[])
             for q,x in enumerate(T):
                 e=T[q+1]['t'] if q+1<len(T) else 1e9
@@ -105,6 +112,6 @@ def main():
         L=lambda s:re.sub('<[^>]+>',' ',s).replace('  ',' ').strip()
         # a última frase do ecrã fica no fim da lista, porque o selo lê-a como fecho
         fal=[L(p['balao']['x']) for p in g['planos'] if 'balao' in p];ecr=[L(x['x']) for p in g['planos'] for x in p.get('textos',[])]
-        o=pathlib.Path(out);o.with_suffix('.ficha.json').write_text(json.dumps(dict(cena='real:'+g['id'],composicao='filmagem-legenda',textos=fal+ecr,zonas='OK',dur=k/FPS,sha256=h),ensure_ascii=False,indent=1))
+        ecr=[f'{a} {b}' for p in g['planos'] if 'conta' in p for a,b in p['conta']['depois'][-1:]]+ecr;o=pathlib.Path(out);o.with_suffix('.ficha.json').write_text(json.dumps(dict(cena='real:'+g['id'],composicao='filmagem-legenda',textos=fal+ecr,zonas='OK',dur=k/FPS,sha256=h),ensure_ascii=False,indent=1))
         o.with_suffix('.imagem.json').write_text(json.dumps(dict(tipo='filmagem',sha256=h,clips=[c for c in g['clips'] if str(c['id']) in u]),ensure_ascii=False,indent=1));print(out,k/FPS,'s')
 main()

@@ -1,6 +1,6 @@
 {
 "id": "NV-008f",
-"dur": 26.8,
+"dur": 25.6,
 "camadas": [
 {
 "som": "oficina_relogio",
@@ -8,7 +8,29 @@
 "nivel": -40,
 "ciclo": 1,
 "fi": 0.05,
-"limpa": 6
+"limpa": 6,
+"curva": [
+[
+0,
+0
+],
+[
+18,
+0
+],
+[
+18.3,
+9
+],
+[
+20.5,
+9
+],
+[
+20.8,
+0
+]
+]
 },
 {
 "som": "pancada_mesa",
@@ -21,26 +43,24 @@
 {
 "som": "moedas1",
 "t": 0.5,
-"pico": -10,
+"pico": -11,
 "pan": 0.2,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
-"som": "lixadeira",
-"t": 2.15,
-"de": 1.2,
-"dur": 1.8,
-"pico": -11,
-"golpe": false,
-"fi": 0.03,
-"fo": 0.12,
+"som": "madeira",
+"t": 2.4,
+"de": 0.3,
+"dur": 1.1,
+"pico": -9,
+"lp": 5000,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "lapis_madeira",
-"t": 4.1,
+"t": 4.4,
 "de": 0.1,
 "dur": 0.65,
 "pico": -7,
@@ -49,8 +69,19 @@
 "molhado": 0.25
 },
 {
+"som": "lapis_madeira",
+"t": 5.3,
+"de": 1.2,
+"dur": 0.5,
+"pico": -9,
+"golpe": false,
+"vel": 1.03,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
 "som": "telemovel_vibra",
-"t": 8.4,
+"t": 6.35,
 "de": 0,
 "dur": 0.75,
 "pico": -7,
@@ -60,7 +91,7 @@
 },
 {
 "som": "telemovel_vibra",
-"t": 9.4,
+"t": 7.35,
 "de": 0,
 "dur": 0.75,
 "pico": -10,
@@ -69,29 +100,8 @@
 "molhado": 0.25
 },
 {
-"som": "papel_folhear",
-"t": 5.6,
-"de": 3,
-"dur": 0.6,
-"pico": -15,
-"pan": 0.3,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
-"som": "madeira",
-"t": 6.8,
-"de": 0.3,
-"dur": 1.0,
-"pico": -13,
-"lp": 3500,
-"pan": 0.3,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
 "som": "teclado",
-"t": 10.9,
+"t": 8.65,
 "hp": 200,
 "abre": 20,
 "de": 1.85,
@@ -103,81 +113,93 @@
 },
 {
 "som": "livro1",
-"t": 11.5,
+"t": 9.1,
+"pico": -9,
+"pan": 0.2,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "impressora_talao",
+"t": 10.3,
+"dur": 0.6,
+"pico": -10,
+"golpe": false,
+"fo": 0.1
+},
+{
+"som": "motor",
+"t": 11.85,
+"dur": 1.8,
+"pico": -10,
+"golpe": false,
+"fi": 0.08,
+"fo": 0.15
+},
+{
+"som": "rua",
+"t": 11.85,
+"dur": 1.8,
+"nivel": -26,
+"fi": 0.08,
+"fo": 0.15
+},
+{
+"som": "impressora_talao",
+"t": 12.0,
+"de": 0.6,
+"dur": 0.5,
+"pico": -11,
+"golpe": false,
+"fo": 0.1
+},
+{
+"som": "lixadeira",
+"t": 13.55,
+"de": 1.2,
+"dur": 1.75,
+"pico": -11,
+"golpe": false,
+"fi": 0.03,
+"fo": 0.1,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "impressora_talao",
+"t": 13.75,
+"de": 1.1,
+"dur": 0.5,
+"pico": -10,
+"golpe": false,
+"fo": 0.1
+},
+{
+"som": "pancada_mesa",
+"t": 15.5,
+"pico": -7,
+"lp": 5000,
+"sala": "acustica_quarto",
+"molhado": 0.25
+},
+{
+"som": "moedas2",
+"t": 16.5,
 "pico": -10,
 "pan": 0.2,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
-"som": "lapis_madeira",
-"t": 13.3,
-"de": 0.1,
-"dur": 0.62,
-"pico": -6,
-"golpe": false,
-"vel": 0.99,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
-"som": "lapis_madeira",
-"t": 14.1,
-"de": 1.2,
-"dur": 0.62,
-"pico": -5,
-"golpe": false,
-"vel": 0.96,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
-"som": "pancada_mesa",
-"t": 15.0,
-"pico": -12,
-"lp": 3500,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
-"som": "lapis_madeira",
-"t": 17.35,
-"de": 0.1,
-"dur": 0.35,
-"pico": -7,
-"golpe": false,
-"vel": 1.05,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
-"som": "moedas2",
-"t": 18.1,
-"pico": -11,
-"pan": 0.2,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
 "som": "suspiro",
-"t": 20.0,
-"pico": -13,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
-"som": "papel_folhear",
-"t": 20.9,
-"de": 5,
-"dur": 0.7,
-"pico": -16,
-"lp": 5000,
+"t": 18.5,
+"pico": -14,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "lapis_madeira",
-"t": 22.2,
+"t": 21.1,
 "de": 0.1,
 "dur": 0.65,
 "pico": -9,
@@ -187,26 +209,16 @@
 "molhado": 0.25
 },
 {
-"som": "lapis_madeira",
-"t": 23.1,
-"de": 1.2,
-"dur": 0.6,
-"pico": -10,
-"golpe": false,
-"sala": "acustica_quarto",
-"molhado": 0.25
-},
-{
 "som": "trinco",
-"t": 24.5,
-"pico": -13,
+"t": 23.3,
+"pico": -12,
 "pan": 0.3,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "madeira",
-"t": 25.3,
+"t": 24.2,
 "de": 0.3,
 "dur": 1.0,
 "pico": -12,
