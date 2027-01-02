@@ -44,6 +44,7 @@ Guião antes da imagem: `tools/guioes/<ID>.json`, com frase, plano e som de cada
 - Montagem: `tools/real/montar.py guiao.json pasta_clips saida.mp4`, depois `som_real/misturar.py`. Exemplo completo: `guioes/NV-008f.json`. O objeto da história (a mesa, com a etiqueta do preço) abre o vídeo e volta mudado no desfecho.
 - Limite dos bancos: percebe-se que são clips juntos e não é a mesma pessoa. Filmado pelo Tiago no telemóvel vale mais do que qualquer banco. Lista de planos em `guioes/`.
 - Cada vídeo leva `<video>.imagem.json`: tipo, sha256 e, nas filmagens, cada plano com id, fonte, licença, `ia: false`, `cara: false`.
+- Cada custo ou passo tem a sua própria imagem. Nada de letra a fingir de manuscrita nem papéis colados: números e somas vão num painel limpo (`conta` no guião) que cresce linha a linha.
 - Ritmo: plano novo a cada 1,5 a 3,5 s; grande plano no pior momento; o plano mais calmo vem logo antes da viragem.
 - Voz: só humana e gravada. Sem voz gravada, vai sem voz. Nunca voz sintética.
 
