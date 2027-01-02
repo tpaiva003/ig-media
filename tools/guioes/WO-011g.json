@@ -30,6 +30,14 @@
  },
  "clips": [
   {
+   "id": 241,
+   "fonte": "https://mixkit.co/free-stock-video/signing-a-contract-241/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
    "id": 830,
    "fonte": "https://mixkit.co/free-stock-video/dj-turntable-830/",
    "autor": "Mixkit (Envato)",
@@ -48,14 +56,6 @@
   {
    "id": 5223,
    "fonte": "https://mixkit.co/free-stock-video/hands-of-a-bride-with-the-ring-and-her-bouquet-5223/",
-   "autor": "Mixkit (Envato)",
-   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
-   "ia": false,
-   "cara": false
-  },
-  {
-   "id": 42655,
-   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
    "autor": "Mixkit (Envato)",
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
@@ -112,7 +112,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "E a música parou."
+     "x": "Avisou-os da cabine."
     }
    ],
    "balao": {
@@ -125,9 +125,9 @@
    "de": 4.5
   },
   {
-   "clip": 42655,
+   "clip": 241,
    "ate": 9.4,
-   "cx": 0.55,
+   "cx": 0.5,
    "zoom": [
     1,
     1.06
@@ -137,7 +137,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Os noivos assinaram <b>sem ler essa linha.</b>"
+     "x": "E eles tinham assinado <b>sem ler essa linha.</b>"
     }
    ],
    "de": 7
@@ -155,20 +155,20 @@
     {
      "t": 0,
      "c": "",
-     "x": "Podia durar até às 3. Mas isso <b>pede&#8209;se e paga&#8209;se antes.</b>"
+     "x": "Mais duas horas? <b>Pedem&#8209;se e pagam&#8209;se antes.</b>"
     }
    ],
    "de": 9.4
   },
   {
-   "clip": 42655,
+   "clip": 241,
    "ate": 14.3,
-   "cx": 0.55,
+   "cx": 0.5,
    "zoom": [
     1,
     1.06
    ],
-   "in": 5.2,
+   "in": 5,
    "textos": [
     {
      "t": 0,

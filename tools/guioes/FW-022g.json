@@ -2,7 +2,7 @@
  "id": "FW-022",
  "versao": "g (curto, imagem real)",
  "modelo": "conversa",
- "dur": 16,
+ "dur": 15,
  "marca": {
   "texto": "<b>Financial Wellness Club</b> · poupar",
   "acento": "#8fe0b0"
@@ -24,11 +24,19 @@
    "pior": 5.4,
    "viragem": 6.8,
    "desfecho": 11.4,
-   "licao": 13.8
+   "licao": 12.2
   },
   "partilha": "à irmã ou ao irmão que já nos safou uma vez"
  },
  "clips": [
+  {
+   "id": 2847,
+   "fonte": "https://mixkit.co/free-stock-video/marking-the-calendar-2847/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
   {
    "id": 4716,
    "fonte": "https://mixkit.co/free-stock-video/mechanic-repairing-a-car-engine-4716/",
@@ -40,14 +48,6 @@
   {
    "id": 4915,
    "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
-   "autor": "Mixkit (Envato)",
-   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
-   "ia": false,
-   "cara": false
-  },
-  {
-   "id": 18263,
-   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-man-counting-coins-close-up-view-18263/",
    "autor": "Mixkit (Envato)",
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
@@ -140,14 +140,14 @@
    "de": 4.6
   },
   {
-   "clip": 18263,
+   "clip": 2847,
    "ate": 9.2,
-   "cx": 0.52,
+   "cx": 0.57,
    "zoom": [
     1,
-    1.06
+    1.04
    ],
-   "in": 1,
+   "in": 0.6,
    "textos": [
     {
      "t": 0,
@@ -155,8 +155,16 @@
      "x": "Devolveu tudo. E passou a guardar <b>25 € por mês.</b>"
     }
    ],
-   "base": 1.25,
-   "cy": 0.3,
+   "base": 1.6,
+   "cy": 0.69,
+   "cor": {
+    "preto": 0.03,
+    "branco": 1.05,
+    "sat": 1.0,
+    "gama": 1.25,
+    "b": 0.97,
+    "r": 1.02
+   },
    "de": 6.8
   },
   {
@@ -179,7 +187,7 @@
   },
   {
    "clip": 4915,
-   "ate": 13.8,
+   "ate": 15,
    "cx": 0.5,
    "zoom": [
     1,
@@ -189,8 +197,8 @@
    "textos": [
     {
      "t": 0,
-     "c": "",
-     "x": "Desta vez, <b>a mensagem foi outra.</b>"
+     "c": "p",
+     "x": "Desta vez, <b>a mensagem foi outra.</b><br>Segue o Financial Wellness Club."
     }
    ],
    "cor": {
@@ -209,26 +217,6 @@
     "x": "Mana, desta vez<br>paguei eu."
    },
    "de": 11.4
-  },
-  {
-   "clip": 18263,
-   "ate": 16,
-   "cx": 0.52,
-   "zoom": [
-    1,
-    1.06
-   ],
-   "in": 7,
-   "textos": [
-    {
-     "t": 0,
-     "c": "p",
-     "x": "Começa com o que conseguires.<br><b>Segue a FWC.</b>"
-    }
-   ],
-   "base": 1.25,
-   "cy": 0.3,
-   "de": 13.8
   }
  ]
 }

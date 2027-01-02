@@ -38,6 +38,14 @@
    "cara": false
   },
   {
+   "id": 2875,
+   "fonte": "https://mixkit.co/free-stock-video/long-wooden-pier-on-a-paradisiacal-beach-2875/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
    "id": 4533,
    "fonte": "https://mixkit.co/free-stock-video/woman-doing-accounts-on-a-calculator-4533/",
    "autor": "Mixkit (Envato)",
@@ -46,8 +54,8 @@
    "cara": false
   },
   {
-   "id": 4915,
-   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+   "id": 41165,
+   "fonte": "https://mixkit.co/free-stock-video/man-answering-a-whatsapp-41165/",
    "autor": "Mixkit (Envato)",
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
@@ -60,26 +68,18 @@
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
    "cara": false
-  },
-  {
-   "id": 51502,
-   "fonte": "https://mixkit.co/free-stock-video/overhead-view-of-a-rocky-coast-and-waves-crashing-51502/",
-   "autor": "Mixkit (Envato)",
-   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
-   "ia": false,
-   "cara": false
   }
  ],
  "planos": [
   {
-   "clip": 4915,
+   "clip": 41165,
    "ate": 2.6,
-   "cx": 0.5,
+   "cx": 0.33,
    "zoom": [
     1,
     1.06
    ],
-   "in": 0.3,
+   "in": 12,
    "textos": [
     {
      "t": 0,
@@ -188,14 +188,14 @@
    "de": 7
   },
   {
-   "clip": 51502,
+   "clip": 2875,
    "ate": 11.4,
    "cx": 0.5,
    "zoom": [
     1,
     1.06
    ],
-   "in": 2,
+   "in": 1,
    "textos": [
     {
      "t": 0,
@@ -203,14 +203,6 @@
      "x": "Se os gastar nas férias..."
     }
    ],
-   "cor": {
-    "preto": 0.0,
-    "branco": 0.72,
-    "sat": 1.1,
-    "gama": 0.8,
-    "b": 1,
-    "r": 1
-   },
    "de": 9.2
   },
   {

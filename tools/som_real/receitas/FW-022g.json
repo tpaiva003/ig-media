@@ -1,11 +1,11 @@
 {
  "id": "FW-022g",
- "dur": 16,
+ "dur": 15,
  "camadas": [
   {
    "som": "sala_329533",
    "t": 0,
-   "dur": 16,
+   "dur": 15,
    "nivel": -46,
    "ciclo": 1
   },
@@ -66,13 +66,19 @@
    "molhado": 0.25
   },
   {
-   "som": "moedas_mao",
-   "t": 6.95,
-   "pico": -8,
+   "som": "lapis_madeira",
+   "t": 7.3,
+   "pico": -9,
    "sala": "acustica_quarto",
    "molhado": 0.25,
-   "dur": 2.2,
    "golpe": false
+  },
+  {
+   "som": "moedas1",
+   "t": 8.4,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
   },
   {
    "som": "rua",
@@ -100,24 +106,19 @@
   },
   {
    "som": "risinho",
-   "t": 12.6,
-   "pico": -12,
-   "sala": "acustica_quarto",
-   "molhado": 0.25
-  },
-  {
-   "som": "moedas1",
-   "t": 14,
-   "pico": -9,
-   "sala": "acustica_quarto",
-   "molhado": 0.25
-  },
-  {
-   "som": "moedas2",
-   "t": 14.9,
+   "t": 12.7,
    "pico": -11,
    "sala": "acustica_quarto",
    "molhado": 0.25
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 13.7,
+   "pico": -14,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.5,
+   "golpe": false
   }
  ]
 }

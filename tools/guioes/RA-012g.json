@@ -19,7 +19,7 @@
   "estrutura": "MAS/LOGO",
   "batidas": {
    "gancho": 0,
-   "desejo": 2.5,
+   "desejo": 2.7,
    "problema": 4.7,
    "pior": 7.3,
    "viragem": 9.3,
@@ -52,12 +52,20 @@
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
    "cara": false
+  },
+  {
+   "id": 22734,
+   "fonte": "https://mixkit.co/free-stock-video/pouring-red-wine-from-a-bottle-very-close-view-22734/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
   }
  ],
  "planos": [
   {
    "clip": 2433,
-   "ate": 2.5,
+   "ate": 2.7,
    "cx": 0.47,
    "zoom": [
     1,
@@ -68,28 +76,46 @@
     {
      "t": 0,
      "c": "",
-     "x": "Comeu uma massa de 9 €.<br><b>Pagou 25 €.</b>"
+     "x": "A Rita comeu uma massa de 9 €.<br><b>Pagou 25 €.</b>"
     }
    ],
    "de": 0
   },
   {
    "clip": 2439,
-   "ate": 4.7,
+   "ate": 3.7,
    "cx": 0.5,
    "zoom": [
     1,
-    1.06
+    1.03
    ],
    "in": 0.3,
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "Os três amigos pediram carne e vinho."
+     "x": "Os três amigos pediram carne..."
     }
    ],
-   "de": 2.5
+   "de": 2.7
+  },
+  {
+   "clip": 22734,
+   "ate": 4.7,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "...e vinho."
+    }
+   ],
+   "de": 3.7
   },
   {
    "clip": 4385,
@@ -130,7 +156,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "A Rita fez a conta de cabeça."
+     "x": "Ela fez a conta de cabeça."
     }
    ],
    "de": 7.3
