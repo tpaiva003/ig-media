@@ -1,0 +1,299 @@
+{
+ "id": "CO-022",
+ "versao": "m (app verdadeira no Rachar, uma só cara na Contas Organizadas)",
+ "modelo": "conta-que-falta",
+ "dur": 18,
+ "marca": {
+  "texto": "<b>Contas Organizadas</b> · contabilidade",
+  "acento": "#dcc79f",
+  "letra": "fraunces"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.8,
+   "pior": 7,
+   "viragem": 9.8,
+   "desfecho": 12.6,
+   "licao": 15.4
+  },
+  "partilha": "a alguém que começou agora a passar faturas"
+ },
+ "clips": [
+  {
+   "id": 1711,
+   "fonte": "https://mixkit.co/free-stock-video/a-person-texting-on-a-smartphone-1711/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4533,
+   "fonte": "https://mixkit.co/free-stock-video/woman-doing-accounts-on-a-calculator-4533/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4672,
+   "fonte": "https://mixkit.co/free-stock-video/waiter-serving-meat-stew-in-a-restaurant-4672/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4805,
+   "fonte": "https://mixkit.co/free-stock-video/well-dressed-businessman-sending-messages-on-his-cell-phone-4805/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 4830,
+   "fonte": "https://mixkit.co/free-stock-video/man-in-a-suit-works-from-the-kitchen-4830/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  }
+ ],
+ "planos": [
+  {
+   "clip": 4805,
+   "ate": 2.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O Paulo achou que <b>era tudo dele.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.05,
+    "gama": 0.95,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "balao": {
+    "t": 0,
+    "lado": "e",
+    "y": 330,
+    "quem": "Banco",
+    "x": "Recebeu 1 230 €."
+   },
+   "de": 0
+  },
+  {
+   "clip": 4830,
+   "ate": 4.8,
+   "cx": 0.6,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Era um trabalho de 1 000 €, mais IVA."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.05,
+    "gama": 0.95,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "de": 2.6
+  },
+  {
+   "clip": 4672,
+   "ate": 7,
+   "cx": 0.47,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pagou a renda, foi jantar fora. <b>Gastou quase tudo.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.75,
+    "sat": 1.1,
+    "gama": 0.75,
+    "b": 1,
+    "r": 1
+   },
+   "sombra_baixo": 1,
+   "de": 4.8
+  },
+  {
+   "clip": 4805,
+   "ate": 9.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Meses depois, <b>chegou o dia do IVA.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.05,
+    "gama": 0.95,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "balao": {
+    "t": 0.05,
+    "lado": "e",
+    "y": 330,
+    "quem": "Calendário",
+    "x": "Hoje: pagar o IVA<br>do trimestre, 230 €"
+   },
+   "de": 7
+  },
+  {
+   "clip": 4533,
+   "ate": 12.6,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Já só tinha 40 €. <b>Faltavam 190 €.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "conta": {
+    "t": 0.5,
+    "antes": [
+     [
+      "IVA a entregar",
+      "230 €"
+     ],
+     [
+      "Na conta",
+      "40 €"
+     ]
+    ],
+    "depois": [
+     [
+      "IVA a entregar",
+      "230 €"
+     ],
+     [
+      "Na conta",
+      "40 €"
+     ],
+     [
+      "Faltam",
+      "190 €"
+     ]
+    ]
+   },
+   "de": 9.8
+  },
+  {
+   "clip": 1711,
+   "ate": 15.4,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Por um dinheiro <b>que nunca foi dele.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.9,
+    "r": 1.08
+   },
+   "sombra_baixo": 1,
+   "balao": {
+    "t": 0.05,
+    "lado": "d",
+    "y": 400,
+    "quem": "Paulo",
+    "x": "Mano, emprestas&#8209;me<br>190 € até ao fim do mês?"
+   },
+   "de": 12.6
+  },
+  {
+   "clip": 4533,
+   "ate": 18,
+   "cx": 0.58,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 17.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Recebeu? Ponha logo o IVA de lado.<br><b>Siga a Contas Organizadas.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 15.4
+  }
+ ]
+}
