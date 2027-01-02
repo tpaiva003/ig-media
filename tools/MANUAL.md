@@ -2,6 +2,30 @@
 
 Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta disser diferente, vale este.
 
+## Fluxo oficial (2/1/2027, aprovado pelo Tiago; vale sobre tudo o resto)
+«Parece-me mais sólido que o atual. Manter a consistência na imagem, no texto e no som, e acrescentar variabilidade.»
+
+**O que é sempre igual** está em `tools/formatos.json`, campo `fixo` e `contas`: resolução, letra e cor de cada marca, tamanho e tempo do texto, zona segura, som só de gravações reais com volume entre -19 e -13 LUFS. O `selo.py` mede.
+
+**O que tem de mudar**: modelo, abertura, imagem, fecho e som. O `variedade.py` mede.
+- Nunca o mesmo modelo duas vezes seguidas na mesma conta; no máximo 2 destas 5 coisas iguais ao reel anterior da conta.
+- No máximo 2 reels do mesmo modelo por semana, somando todas as contas.
+- O mesmo clip não volta antes de 28 dias, em conta nenhuma.
+- No máximo 2 formatos «a testar» por semana.
+
+**Passos, por esta ordem**
+1. `python3 tools/variedade.py sugerir RA CO WO FW NV SS`: modelos possíveis, abertura e fecho de cada conta.
+2. História e três aberturas em texto (secção seguinte). Dado com fonte aberta, ou sem dado.
+3. Guião em `tools/guioes/` com `tools/real/montar.py`, receita de som em `tools/som_real/receitas/`.
+4. Lote com modelo, abertura, imagem, fecho, som e clips: `python3 tools/variedade.py verificar lote.json`. Só se monta o que der `VARIEDADE OK`.
+5. Montar com `tools/real/tudo.sh`. Espectadores de teste, revisor e `selo.py`.
+6. Folha em `rascunho`. Só o Tiago aprova. Depois de aprovado: `variedade.py registar lote.json`.
+
+**Formatos novos.** O catálogo tem três estados: `em uso`, `a testar` e `por fazer` (falta alguma coisa, dita em `precisa`). Em cada revisão semanal propõe-se ao Tiago no máximo um formato novo, com um piloto já testado. Um formato passa a `em uso` quando o piloto passa nos testes e o Tiago o aprova; sai ao fim de 5 publicados se não segurar mais gente do que a mediana da conta.
+- `sondagem`: o dado é a resposta a uma pergunta feita a quem vê. Foi a maneira de a estatística deixar de interromper a história.
+- `dois-lados`: ecrã dividido, o que se imagina em cima e a verdade em baixo.
+- Os formatos `curto` não precisam das seis batidas: só gancho, resposta (20% a 75%) e fecho.
+
 ## Modelos e variações (2/1/2027, vale sobre o resto)
 Pedido do Tiago: «várias variações e modelos; o foco é agradar e captar a pessoa que estiver a ver».
 
