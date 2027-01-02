@@ -1,0 +1,214 @@
+{
+ "id": "SS-030",
+ "versao": "g (curto, imagem real)",
+ "modelo": "detetive",
+ "dur": 14.2,
+ "marca": {
+  "texto": "<b>Sem Suor</b> · usar IA sem sustos",
+  "acento": "#c6f24e"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.8,
+   "problema": 4.8,
+   "pior": 5.9,
+   "viragem": 6.9,
+   "desfecho": 9,
+   "licao": 11.4
+  },
+  "partilha": "ao colega que pergunta tudo ao ChatGPT"
+ },
+ "clips": [
+  {
+   "id": 205,
+   "fonte": "https://mixkit.co/free-stock-video/a-waiter-serves-coffee-to-a-customer-205/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 3574,
+   "fonte": "https://mixkit.co/free-stock-video/serving-coffee-in-a-cup-at-a-coffee-shop-3574/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4385,
+   "fonte": "https://mixkit.co/free-stock-video/customers-in-a-minimalist-style-restaurant-4385/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4600,
+   "fonte": "https://mixkit.co/free-stock-video/narrow-and-old-alley-in-venice-4600/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 41865,
+   "fonte": "https://mixkit.co/free-stock-video/cup-being-filled-with-coffee-in-a-coffee-machine-41865/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 3574,
+   "ate": 2.8,
+   "cx": 0.62,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A IA quase estragou este negócio."
+    }
+   ],
+   "balao": {
+    "t": 0,
+    "lado": "e",
+    "y": 430,
+    "quem": "IA",
+    "x": "Não compres este café.<br>Já há outro na mesma rua."
+   },
+   "de": 0
+  },
+  {
+   "clip": 4385,
+   "ate": 4.8,
+   "cx": 0.6,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O Vasco queria comprá-lo.<br>Ficou com medo."
+    }
+   ],
+   "de": 2.8
+  },
+  {
+   "clip": 4600,
+   "ate": 6.9,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Foi à rua à procura <b>do outro café.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.0,
+    "branco": 0.72,
+    "sat": 1.1,
+    "gama": 0.8,
+    "b": 1,
+    "r": 1
+   },
+   "de": 4.8
+  },
+  {
+   "clip": 4600,
+   "ate": 9,
+   "cx": 0.55,
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "in": 6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Não havia outro."
+    }
+   ],
+   "cor": {
+    "preto": 0.0,
+    "branco": 0.72,
+    "sat": 1.1,
+    "gama": 0.8,
+    "b": 1,
+    "r": 1
+   },
+   "de": 6.9
+  },
+  {
+   "clip": 41865,
+   "ate": 11.4,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A IA tinha contado <b>o mesmo café duas vezes.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.0,
+    "branco": 0.72,
+    "sat": 1.1,
+    "gama": 0.8,
+    "b": 1,
+    "r": 1
+   },
+   "de": 9
+  },
+  {
+   "clip": 205,
+   "ate": 14.2,
+   "cx": 0.3,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 13,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Pergunta à IA.<br>Mas vai lá ver.<br><b>Segue a Sem Suor.</b>"
+    }
+   ],
+   "de": 11.4
+  }
+ ]
+}

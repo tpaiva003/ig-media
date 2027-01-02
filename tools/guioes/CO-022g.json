@@ -1,0 +1,253 @@
+{
+ "id": "CO-022",
+ "versao": "g (curto, imagem real)",
+ "modelo": "pergunta-ao-dinheiro",
+ "dur": 16.2,
+ "marca": {
+  "texto": "<b>Contas Organizadas</b> · contabilidade",
+  "acento": "#f0c987"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.8,
+   "pior": 7,
+   "viragem": 9.2,
+   "desfecho": 11.4,
+   "licao": 13.8
+  },
+  "partilha": "a alguém que começou agora a passar faturas"
+ },
+ "clips": [
+  {
+   "id": 1781,
+   "fonte": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4533,
+   "fonte": "https://mixkit.co/free-stock-video/woman-doing-accounts-on-a-calculator-4533/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4915,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 42655,
+   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 51502,
+   "fonte": "https://mixkit.co/free-stock-video/overhead-view-of-a-rocky-coast-and-waves-crashing-51502/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 4915,
+   "ate": 2.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Quanto deste dinheiro <b>é seu?</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "balao": {
+    "t": 0,
+    "lado": "e",
+    "y": 430,
+    "quem": "Banco",
+    "x": "Recebeu uma transferência<br>de 1 230 €."
+   },
+   "de": 0
+  },
+  {
+   "clip": 1781,
+   "ate": 4.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Fez um trabalho, passou fatura com IVA e o cliente pagou."
+    }
+   ],
+   "de": 2.6
+  },
+  {
+   "clip": 4533,
+   "ate": 7,
+   "cx": 0.62,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Do trabalho, são <b>1 000 €.</b>"
+    }
+   ],
+   "conta": {
+    "t": 0.2,
+    "antes": [],
+    "depois": [
+     [
+      "O seu trabalho",
+      "1 000 €"
+     ]
+    ]
+   },
+   "de": 4.8
+  },
+  {
+   "clip": 4533,
+   "ate": 9.2,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Os outros 230 € <b>são do Estado.</b>"
+    }
+   ],
+   "conta": {
+    "t": 0.2,
+    "antes": [
+     [
+      "O seu trabalho",
+      "1 000 €"
+     ]
+    ],
+    "depois": [
+     [
+      "O seu trabalho",
+      "1 000 €"
+     ],
+     [
+      "IVA a entregar",
+      "230 €"
+     ]
+    ]
+   },
+   "de": 7
+  },
+  {
+   "clip": 51502,
+   "ate": 11.4,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Se os gastar nas férias..."
+    }
+   ],
+   "cor": {
+    "preto": 0.0,
+    "branco": 0.72,
+    "sat": 1.1,
+    "gama": 0.8,
+    "b": 1,
+    "r": 1
+   },
+   "de": 9.2
+  },
+  {
+   "clip": 4533,
+   "ate": 13.8,
+   "cx": 0.6,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 14,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "...vão fazer falta <b>no dia de entregar o IVA.</b>"
+    }
+   ],
+   "de": 11.4
+  },
+  {
+   "clip": 42655,
+   "ate": 16.2,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Recebeu? Ponha logo o IVA de lado.<br><b>Siga a Contas Organizadas.</b>"
+    }
+   ],
+   "de": 13.8
+  }
+ ]
+}

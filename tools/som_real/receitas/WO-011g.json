@@ -1,0 +1,103 @@
+{
+ "id": "WO-011g",
+ "dur": 16.4,
+ "camadas": [
+  {
+   "som": "sala_329569",
+   "t": 0,
+   "dur": 16.4,
+   "nivel": -50,
+   "ciclo": 1
+  },
+  {
+   "som": "batida_dj",
+   "t": 0,
+   "dur": 5.05,
+   "nivel": -19,
+   "ciclo": 1,
+   "lp": 3500,
+   "fi": 0.02,
+   "fo": 0.02,
+   "sala": "acustica_salao",
+   "molhado": 0.45
+  },
+  {
+   "som": "festa",
+   "t": 0,
+   "dur": 2.8,
+   "nivel": -24,
+   "de": 1,
+   "fi": 0.03,
+   "fo": 0.4
+  },
+  {
+   "som": "trinco",
+   "t": 5.05,
+   "pico": -6,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "espanto",
+   "t": 5.2,
+   "pico": -10,
+   "sala": "acustica_salao",
+   "molhado": 0.5,
+   "dur": 2.2,
+   "golpe": false,
+   "fo": 0.9
+  },
+  {
+   "som": "escrever",
+   "t": 7.1,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 2.1,
+   "golpe": false
+  },
+  {
+   "som": "batida_dj",
+   "t": 9.4,
+   "dur": 2.5,
+   "nivel": -21,
+   "ciclo": 1,
+   "lp": 2200,
+   "fi": 0.05,
+   "fo": 0.03,
+   "sala": "acustica_salao",
+   "molhado": 0.5
+  },
+  {
+   "som": "festa",
+   "t": 9.4,
+   "dur": 2.5,
+   "nivel": -26,
+   "de": 9.6
+  },
+  {
+   "som": "escrever",
+   "t": 12,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1.9,
+   "golpe": false
+  },
+  {
+   "som": "pagina1",
+   "t": 14.4,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "livro2",
+   "t": 15.3,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "SS-030g",
+ "dur": 14.2,
+ "camadas": [
+  {
+   "som": "sala_426767",
+   "t": 0,
+   "dur": 14.2,
+   "nivel": -46,
+   "ciclo": 1
+  },
+  {
+   "som": "burburinho",
+   "t": 0,
+   "dur": 4.8,
+   "nivel": -33
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 0.05,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.6,
+   "golpe": false
+  },
+  {
+   "som": "taca_e_prato",
+   "t": 1.2,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.4,
+   "golpe": false
+  },
+  {
+   "som": "pratos",
+   "t": 3,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.5
+  },
+  {
+   "som": "rua_rio",
+   "t": 4.8,
+   "dur": 4.25,
+   "nivel": -31,
+   "fi": 0.05,
+   "fo": 0.05
+  },
+  {
+   "som": "passos",
+   "t": 4.9,
+   "pico": -8,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 4,
+   "golpe": false
+  },
+  {
+   "som": "taca_e_prato",
+   "t": 9.15,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1.1,
+   "golpe": false
+  },
+  {
+   "som": "taca_e_prato",
+   "t": 10.3,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1.1,
+   "golpe": false,
+   "vel": 1.04
+  },
+  {
+   "som": "burburinho",
+   "t": 9,
+   "dur": 5.2,
+   "nivel": -34
+  },
+  {
+   "som": "copos",
+   "t": 11.6,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.2
+  },
+  {
+   "som": "colher_madeira",
+   "t": 13,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  }
+ ]
+}

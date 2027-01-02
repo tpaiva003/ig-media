@@ -1,0 +1,200 @@
+{
+ "id": "WO-011",
+ "versao": "g (curto, imagem real)",
+ "modelo": "momento",
+ "dur": 16.4,
+ "marca": {
+  "texto": "<b>WeddingOS</b> · app para noivos",
+  "acento": "#e3c37a"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.7,
+   "problema": 4.5,
+   "pior": 5.6,
+   "viragem": 7,
+   "desfecho": 9.4,
+   "licao": 11.9
+  },
+  "partilha": "à amiga que está a planear o casamento"
+ },
+ "clips": [
+  {
+   "id": 830,
+   "fonte": "https://mixkit.co/free-stock-video/dj-turntable-830/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4344,
+   "fonte": "https://mixkit.co/free-stock-video/people-dancing-at-a-night-club-4344/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 5223,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-bride-with-the-ring-and-her-bouquet-5223/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 42655,
+   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 4344,
+   "ate": 2.7,
+   "cx": 0.35,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "01h00, pista cheia.<br><b>E o DJ começou a arrumar.</b>"
+    }
+   ],
+   "de": 0
+  },
+  {
+   "clip": 5223,
+   "ate": 4.5,
+   "cx": 0.45,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Era o casamento da Inês e do Rui."
+    }
+   ],
+   "de": 2.7
+  },
+  {
+   "clip": 830,
+   "ate": 7,
+   "cx": 0.52,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "E a música parou."
+    }
+   ],
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 430,
+    "quem": "DJ",
+    "x": "O nosso contrato<br>era só até à uma."
+   },
+   "de": 4.5
+  },
+  {
+   "clip": 42655,
+   "ate": 9.4,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Os noivos assinaram <b>sem ler essa linha.</b>"
+    }
+   ],
+   "de": 7
+  },
+  {
+   "clip": 4344,
+   "ate": 11.9,
+   "cx": 0.35,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Podia durar até às 3. Mas isso <b>combina-se e paga-se antes.</b>"
+    }
+   ],
+   "de": 9.4
+  },
+  {
+   "clip": 42655,
+   "ate": 14.3,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Antes de assinar, perguntem:<br><b>«A que horas acaba?»</b>"
+    }
+   ],
+   "de": 11.9
+  },
+  {
+   "clip": 5223,
+   "ate": 16.4,
+   "cx": 0.45,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "E a vossa festa, acaba a que horas?<br><b>Sigam o WeddingOS.</b>"
+    }
+   ],
+   "de": 14.3
+  }
+ ]
+}

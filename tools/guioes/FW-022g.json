@@ -1,0 +1,230 @@
+{
+ "id": "FW-022",
+ "versao": "g (curto, imagem real)",
+ "modelo": "conversa",
+ "dur": 16,
+ "marca": {
+  "texto": "<b>Financial Wellness Club</b> · poupar",
+  "acento": "#8fe0b0"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.6,
+   "pior": 5.4,
+   "viragem": 6.8,
+   "desfecho": 11.4,
+   "licao": 13.8
+  },
+  "partilha": "à irmã ou ao irmão que já nos safou uma vez"
+ },
+ "clips": [
+  {
+   "id": 4716,
+   "fonte": "https://mixkit.co/free-stock-video/mechanic-repairing-a-car-engine-4716/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4915,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 18263,
+   "fonte": "https://mixkit.co/free-stock-video/coins-falling-into-a-hand-18263/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 4915,
+   "ate": 2.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A mensagem que a Ana não queria enviar."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "balao": {
+    "t": 0,
+    "lado": "d",
+    "y": 430,
+    "quem": "Ana",
+    "x": "Mana, emprestas-me 280 €?"
+   },
+   "de": 0
+  },
+  {
+   "clip": 4716,
+   "ate": 4.6,
+   "cx": 0.3,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O carro avariou. Ela não tinha o dinheiro."
+    }
+   ],
+   "de": 2.6
+  },
+  {
+   "clip": 4915,
+   "ate": 6.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A irmã emprestou.<br><b>Mas custou pedir.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 430,
+    "quem": "Irmã",
+    "x": "Claro que sim.<br>Está tudo bem?"
+   },
+   "de": 4.6
+  },
+  {
+   "clip": 18263,
+   "ate": 9.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Devolveu tudo. E passou a guardar <b>25 € por mês.</b>"
+    }
+   ],
+   "de": 6.8
+  },
+  {
+   "clip": 4716,
+   "ate": 11.4,
+   "cx": 0.3,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Um ano e meio depois, o carro avariou outra vez."
+    }
+   ],
+   "de": 9.2
+  },
+  {
+   "clip": 4915,
+   "ate": 13.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Desta vez, <b>a mensagem foi outra.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "d",
+    "y": 430,
+    "quem": "Ana",
+    "x": "Mana, desta vez<br>paguei eu."
+   },
+   "de": 11.4
+  },
+  {
+   "clip": 18263,
+   "ate": 16,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Começa com o que conseguires.<br><b>Segue a FWC.</b>"
+    }
+   ],
+   "de": 13.8
+  }
+ ]
+}
