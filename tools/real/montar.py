@@ -9,7 +9,7 @@ H=pathlib.Path(__file__).resolve().parent;W,A,FPS=1080,1920,24
 FT=H.parent/'reels'/'fonts'
 CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-normal.woff2);font-weight:700}}@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-500-normal.woff2);font-weight:500}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-400-normal.woff2);font-weight:400}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-600-normal.woff2);font-weight:600}}@font-face{{font-family:M;src:url(file://{H}/fontes/caveat-latin-700-normal.woff2)}}
 *{{box-sizing:border-box}}html,body{{margin:0;width:{W}px;height:{A}px;background:transparent;overflow:hidden}}
-.t{{position:absolute;left:84px;right:118px;top:1130px;height:400px;display:flex;flex-direction:column;justify-content:flex-end;font:700 82px/1.1 T;letter-spacing:-.02em;color:#fff;text-wrap:balance;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 40px rgba(0,0,0,.75)}}.t b{{color:var(--ac)}}.t.p{{font-size:66px}}.t small{{display:block;font:500 35px/1.25 I;letter-spacing:0;color:#fff;opacity:.88;margin-top:22px}}.t.a{{top:400px;justify-content:flex-start}}
+.t{{position:absolute;left:84px;right:118px;top:1130px;height:400px;display:flex;flex-direction:column;justify-content:flex-end;font:700 82px/1.1 T;letter-spacing:-.02em;color:#fff;text-wrap:balance;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 40px rgba(0,0,0,.75)}}.t b{{color:var(--ac)}}.t.p{{font-size:66px}}.t small{{display:block;font:500 41px/1.25 I;letter-spacing:0;color:#fff;opacity:.88;margin-top:22px}}.t.a{{top:400px;justify-content:flex-start}}
 .m{{position:absolute;left:84px;top:236px;font:500 40px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
 .b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 37px/1 I;opacity:.7;margin-bottom:12px}}
 .b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px;font-size:61px;max-width:860px}}
@@ -102,6 +102,7 @@ def main():
                 b_=cv2.GaussianBlur(f,(0,0),11);hs=cv2.cvtColor(np.clip(b_,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV);mk=cv2.GaussianBlur(((hs[...,2]>135)&(hs[...,1]<62)).astype(np.float32),(0,0),7)[...,None];f=f*(1-mk)+b_*mk
             if p.get('desfoque'):f=cv2.GaussianBlur(f,(0,0),p['desfoque'])  # fundo fora de foco: caras de quem passa não se reconhecem
             if p.get('escuro'):f*=p['escuro']
+            if p.get('sombra_baixo'):f*=(1-.55*np.clip((np.arange(A)-880)/330,0,1))[:,None,None].astype(np.float32)
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)
             f=f+gr[k%6].reshape(A,W,1);f=por(f,C['marca'],1)
             if 'balao' in p:q=1 if p['balao']['t']==0 else sai((d-p['balao']['t'])/.22);f=por(f,C[f'b{i}'],q,26*(1-q))

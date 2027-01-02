@@ -1,0 +1,149 @@
+{
+ "id": "FW-022i",
+ "dur": 19.2,
+ "camadas": [
+  {
+   "som": "sala_329533",
+   "t": 0,
+   "dur": 19.2,
+   "nivel": -46,
+   "ciclo": 1
+  },
+  {
+   "som": "teclado",
+   "t": 0.1,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 1,
+   "dur": 1.6,
+   "golpe": false
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 1.8,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.5,
+   "golpe": false
+  },
+  {
+   "som": "rua",
+   "t": 2.6,
+   "dur": 2,
+   "nivel": -31
+  },
+  {
+   "som": "lata",
+   "t": 2.75,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "martelo",
+   "t": 3.7,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.7
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 4.7,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.6,
+   "golpe": false
+  },
+  {
+   "som": "suspiro",
+   "t": 5.8,
+   "pico": -15,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "rua",
+   "t": 6.8,
+   "dur": 3,
+   "nivel": -34
+  },
+  {
+   "som": "cartao1",
+   "t": 7,
+   "pico": -13,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "escrever",
+   "t": 9.9,
+   "pico": -8,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.6,
+   "golpe": false
+  },
+  {
+   "som": "escrever",
+   "t": 11.8,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1.5,
+   "golpe": false
+  },
+  {
+   "som": "rua",
+   "t": 13.6,
+   "dur": 2.2,
+   "nivel": -31
+  },
+  {
+   "som": "arranque_carro",
+   "t": 13.7,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.4,
+   "golpe": false
+  },
+  {
+   "som": "moedas1",
+   "t": 15,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "teclado",
+   "t": 15.9,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1.2,
+   "golpe": false
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 17.1,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.5,
+   "golpe": false
+  },
+  {
+   "som": "risinho",
+   "t": 17.9,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  }
+ ]
+}

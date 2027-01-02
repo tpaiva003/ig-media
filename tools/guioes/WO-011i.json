@@ -1,0 +1,258 @@
+{
+ "id": "WO-011",
+ "versao": "i (com dado provado e ponte na história)",
+ "modelo": "momento",
+ "dur": 17.6,
+ "marca": {
+  "texto": "<b>WeddingOS</b> · app para noivos",
+  "acento": "#e3c37a"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.2,
+   "pior": 6.6,
+   "viragem": 8.8,
+   "desfecho": 10.6,
+   "licao": 14.6
+  },
+  "partilha": "à amiga que está a planear o casamento"
+ },
+ "clips": [
+  {
+   "id": 241,
+   "fonte": "https://mixkit.co/free-stock-video/signing-a-contract-241/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 337,
+   "fonte": "https://mixkit.co/free-stock-video/couple-dancing-together-at-a-nightclub-337/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 4127,
+   "fonte": "https://mixkit.co/free-stock-video/dj-mixing-acetate-discs-4127/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 5224,
+   "fonte": "https://mixkit.co/free-stock-video/sequence-of-a-decorated-wedding-table-5224/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 5227,
+   "fonte": "https://mixkit.co/free-stock-video/gala-party-seen-from-above-a-table-5227/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 337,
+   "ate": 2.6,
+   "cx": 0.84,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "01h00, casamento cheio.<br><b>E a música parou.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.05,
+    "branco": 1.0,
+    "sat": 0.78,
+    "gama": 0.95,
+    "b": 1.0,
+    "r": 1.0
+   },
+   "escuro": 0.72,
+   "sombra_baixo": 1,
+   "de": 0
+  },
+  {
+   "clip": 5224,
+   "ate": 4.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7.6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Era a festa da Inês e do Rui."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "escuro": 0.85,
+   "de": 2.6
+  },
+  {
+   "clip": 4127,
+   "ate": 6.6,
+   "cx": 0.42,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O DJ explicou."
+    }
+   ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 1.05,
+    "sat": 0.85,
+    "gama": 1.0,
+    "b": 1.05,
+    "r": 0.97
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 430,
+    "quem": "DJ",
+    "x": "Já é uma hora.<br>O contrato acabava agora."
+   },
+   "de": 4.2
+  },
+  {
+   "clip": 241,
+   "ate": 8.8,
+   "cx": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Estava escrito. <b>Eles não leram essa linha.</b>"
+    }
+   ],
+   "papel": 1,
+   "de": 6.6
+  },
+  {
+   "clip": 337,
+   "ate": 11.4,
+   "cx": 0.34,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 8.6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pagaram 200 € por mais duas horas. <b>E a festa continuou.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.05,
+    "branco": 1.0,
+    "sat": 0.78,
+    "gama": 0.95,
+    "b": 1.0,
+    "r": 1.0
+   },
+   "escuro": 0.72,
+   "sombra_baixo": 1,
+   "de": 8.8
+  },
+  {
+   "clip": 5227,
+   "ate": 14.6,
+   "cx": 0.4,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "<b>3 em cada 4 casais</b> tiveram pelo menos um custo inesperado.<small>Zola, inquérito a 720 casais, 2026</small>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "escuro": 0.45,
+   "desfoque": 5,
+   "de": 11.4
+  },
+  {
+   "clip": 241,
+   "ate": 17.6,
+   "cx": 0.42,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 9,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Antes de assinar, perguntem <b>a que horas acaba.</b><br>Sigam o WeddingOS."
+    }
+   ],
+   "papel": 1,
+   "de": 14.6
+  }
+ ]
+}

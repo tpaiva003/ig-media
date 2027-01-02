@@ -1,0 +1,242 @@
+{
+ "id": "CO-022",
+ "versao": "i (com dado provado e ponte na história)",
+ "modelo": "conta-que-falta",
+ "dur": 17.8,
+ "marca": {
+  "texto": "<b>Contas Organizadas</b> · contabilidade",
+  "acento": "#f0c987"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.8,
+   "problema": 4.8,
+   "pior": 7,
+   "viragem": 9.2,
+   "desfecho": 12,
+   "licao": 15.2
+  },
+  "partilha": "a alguém que começou agora a passar faturas"
+ },
+ "clips": [
+  {
+   "id": 1711,
+   "fonte": "https://mixkit.co/free-stock-video/a-person-texting-on-a-smartphone-1711/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 1781,
+   "fonte": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4533,
+   "fonte": "https://mixkit.co/free-stock-video/woman-doing-accounts-on-a-calculator-4533/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4672,
+   "fonte": "https://mixkit.co/free-stock-video/waiter-serving-meat-stew-in-a-restaurant-4672/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 1711,
+   "ate": 2.8,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O Paulo achou que <b>era tudo dele.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.9,
+    "r": 1.08
+   },
+   "balao": {
+    "t": 0,
+    "lado": "e",
+    "y": 430,
+    "quem": "Banco",
+    "x": "Recebeu 1 230 €."
+   },
+   "de": 0
+  },
+  {
+   "clip": 1781,
+   "ate": 4.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Era um trabalho, com fatura e IVA."
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 2.8
+  },
+  {
+   "clip": 4672,
+   "ate": 7,
+   "cx": 0.47,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pagou contas, foi jantar fora. <b>Gastou tudo.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "sombra_baixo": 1,
+   "de": 4.8
+  },
+  {
+   "clip": 4533,
+   "ate": 9.2,
+   "cx": 0.6,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 14,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Até chegar o dia <b>de entregar o IVA.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 7
+  },
+  {
+   "clip": 4533,
+   "ate": 12,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "<b>230 € nunca foram dele.</b><br>Eram para o Estado."
+    }
+   ],
+   "sombra_baixo": 1,
+   "conta": {
+    "t": 0.2,
+    "antes": [
+     [
+      "O trabalho",
+      "1 000 €"
+     ]
+    ],
+    "depois": [
+     [
+      "O trabalho",
+      "1 000 €"
+     ],
+     [
+      "IVA (23%)",
+      "230 €"
+     ]
+    ]
+   },
+   "de": 9.2
+  },
+  {
+   "clip": 1781,
+   "ate": 15.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "<b>Quase metade dos independentes</b> não põe dinheiro de lado todos os meses para impostos.<small>47% de 1 003, Estados Unidos. Independent Economy Council, 2022</small>"
+    }
+   ],
+   "desfoque": 8,
+   "escuro": 0.45,
+   "de": 12
+  },
+  {
+   "clip": 4533,
+   "ate": 17.8,
+   "cx": 0.58,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 17.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Recebeu? Ponha logo o IVA de lado.<br><b>Siga a Contas Organizadas.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 15.2
+  }
+ ]
+}

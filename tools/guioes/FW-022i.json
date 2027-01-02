@@ -1,0 +1,259 @@
+{
+ "id": "FW-022",
+ "versao": "i (com dado provado e ponte na história)",
+ "modelo": "conversa",
+ "dur": 19.2,
+ "marca": {
+  "texto": "<b>Financial Wellness Club</b> · poupar",
+  "acento": "#8fe0b0"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.6,
+   "pior": 5.6,
+   "viragem": 9.8,
+   "desfecho": 13.6,
+   "licao": 15.8
+  },
+  "partilha": "à irmã ou ao irmão que já nos safou uma vez"
+ },
+ "clips": [
+  {
+   "id": 4716,
+   "fonte": "https://mixkit.co/free-stock-video/mechanic-repairing-a-car-engine-4716/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4915,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 39774,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-young-woman-typing-on-her-smartphone-39774/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 42655,
+   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 39774,
+   "ate": 2.6,
+   "cx": 0.27,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A mensagem que a Ana não queria enviar."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.9,
+    "sat": 0.95,
+    "gama": 0.85,
+    "b": 1.0,
+    "r": 1.0
+   },
+   "balao": {
+    "t": 0,
+    "lado": "d",
+    "y": 430,
+    "quem": "Ana",
+    "x": "Mana, emprestas&#8209;me<br>280 €?"
+   },
+   "de": 0
+  },
+  {
+   "clip": 4716,
+   "ate": 4.6,
+   "cx": 0.3,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O carro avariou. Ela não tinha o dinheiro."
+    }
+   ],
+   "de": 2.6
+  },
+  {
+   "clip": 4915,
+   "ate": 6.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A irmã emprestou.<br><b>Mas custou pedir.</b>"
+    }
+   ],
+   "espelho": 1,
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 430,
+    "quem": "Irmã",
+    "x": "Claro que sim.<br>Está tudo bem?"
+   },
+   "de": 4.6
+  },
+  {
+   "clip": 4716,
+   "ate": 9.8,
+   "cx": 0.36,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "<b>3 em cada 10 pessoas</b> vivem em casas sem dinheiro próprio para um imprevisto.<small>Eurostat, Portugal, 2025 (29,2%)</small>"
+    }
+   ],
+   "desfoque": 8,
+   "escuro": 0.5,
+   "de": 6.8
+  },
+  {
+   "clip": 42655,
+   "ate": 11.7,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Em quatro meses, devolveu tudo."
+    }
+   ],
+   "de": 9.8
+  },
+  {
+   "clip": 42655,
+   "ate": 13.6,
+   "cx": 0.5,
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "in": 3.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Depois, guardou <b>25 € por mês.</b>"
+    }
+   ],
+   "de": 11.7
+  },
+  {
+   "clip": 4716,
+   "ate": 15.8,
+   "cx": 0.3,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Ano e meio depois, nova avaria.<br><b>Já tinha 450 €.</b>"
+    }
+   ],
+   "de": 13.6
+  },
+  {
+   "clip": 39774,
+   "ate": 19.2,
+   "cx": 0.27,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 8,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Desta vez, foi outra mensagem.<br><b>Segue a FWC.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.9,
+    "sat": 0.95,
+    "gama": 0.85,
+    "b": 1.0,
+    "r": 1.0
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "d",
+    "y": 430,
+    "quem": "Ana",
+    "x": "O carro avariou outra vez.<br>Mas já paguei eu."
+   },
+   "de": 15.8
+  }
+ ]
+}

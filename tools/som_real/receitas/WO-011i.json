@@ -1,0 +1,133 @@
+{
+ "id": "WO-011i",
+ "dur": 17.6,
+ "camadas": [
+  {
+   "som": "sala_329569",
+   "t": 0,
+   "dur": 17.6,
+   "nivel": -50,
+   "ciclo": 1
+  },
+  {
+   "som": "batida_dj",
+   "t": 0,
+   "dur": 1.35,
+   "nivel": -18,
+   "ciclo": 1,
+   "lp": 3500,
+   "fi": 0.02,
+   "fo": 0.02,
+   "sala": "acustica_salao",
+   "molhado": 0.45
+  },
+  {
+   "som": "festa",
+   "t": 0,
+   "dur": 1.8,
+   "nivel": -24,
+   "de": 1,
+   "fi": 0.03,
+   "fo": 0.3
+  },
+  {
+   "som": "trinco",
+   "t": 1.35,
+   "pico": -6,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "espanto",
+   "t": 1.5,
+   "pico": -10,
+   "sala": "acustica_salao",
+   "molhado": 0.5,
+   "dur": 2.4,
+   "golpe": false,
+   "fo": 1
+  },
+  {
+   "som": "burburinho",
+   "t": 2.6,
+   "dur": 4,
+   "nivel": -36,
+   "lp": 3500
+  },
+  {
+   "som": "trinco",
+   "t": 4.3,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "pagina1",
+   "t": 6.7,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "escrever",
+   "t": 7.3,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.4,
+   "golpe": false
+  },
+  {
+   "som": "moedas_mao",
+   "t": 8.9,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.8,
+   "golpe": false
+  },
+  {
+   "som": "batida_dj",
+   "t": 9.7,
+   "dur": 1.75,
+   "nivel": -18,
+   "ciclo": 1,
+   "lp": 3500,
+   "fi": 0.02,
+   "fo": 0.05,
+   "sala": "acustica_salao",
+   "molhado": 0.45
+  },
+  {
+   "som": "festa",
+   "t": 9.6,
+   "dur": 1.9,
+   "nivel": -22,
+   "de": 9.6
+  },
+  {
+   "som": "burburinho",
+   "t": 11.4,
+   "dur": 3.2,
+   "nivel": -36
+  },
+  {
+   "som": "copos",
+   "t": 11.7,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.2
+  },
+  {
+   "som": "escrever",
+   "t": 14.8,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1.9,
+   "golpe": false
+  }
+ ]
+}
