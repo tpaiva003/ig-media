@@ -30,6 +30,14 @@
  },
  "clips": [
   {
+   "id": 144,
+   "fonte": "https://mixkit.co/free-stock-video/hands-shown-texting-on-a-smartphone-144/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
    "id": 4716,
    "fonte": "https://mixkit.co/free-stock-video/mechanic-repairing-a-car-engine-4716/",
    "autor": "Mixkit (Envato)",
@@ -127,7 +135,7 @@
    "de": 4.6
   },
   {
-   "clip": 39774,
+   "clip": 144,
    "ate": 9.6,
    "cx": 0.4,
    "zoom": [
