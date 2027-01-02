@@ -149,3 +149,10 @@ Dentro de cada conta e de cada formato: saídas antes dos 3 s, retenção, parti
 - Quando o reel fala de um produto, mostra-se a app a funcionar, gravada por nós: corre-se a app localmente com uma conta demo e dados inventados, nunca dados reais nem a base de dados de produção. No guião, o plano leva `app: {clip, in}` e o vídeo fica dentro do telemóvel, com um clip desfocado por trás.
 - Só se mostra o que a app faz mesmo. Se a história precisa de uma função que não existe, muda-se a história.
 - Contas Organizadas: os reels são sobre os temas de quem tem um negócio (IVA, prazos, faturas, recibos). O portal entra de vez em quando, no máximo 1 em cada 4 (pedido do Tiago, 2 jan 2027: «não precisa de ser do Portal», «algumas vezes, mas não sempre»).
+
+## O que aprendemos com RA-012 e CO-022 (versões k, l e m, 2 jan 2027)
+- A app verdadeira funciona melhor com UM ecrã que mostra a conta inteira (quem paga quanto). Formulários a serem preenchidos fazem as pessoas sair.
+- Uma história, um momento. «Na vez seguinte» com pessoas novas perde toda a gente.
+- A estatística a meio da história foi o ponto de saída em todos os testes do Rachar. Pôr o dado na legenda ou no 1.º comentário, ou ter um dado português que caiba na frase. Decisão do Tiago.
+- Duas pessoas parecidas não passam por uma: se o banco não tem mais filmagem da mesma pessoa, a segunda parte vai sem cara.
+- O realismo fica entre 4 e 5 com modelos de banco, em seis espectadores. Não fazer mais rondas de montagem: filmar pessoas ou mãos verdadeiras.
