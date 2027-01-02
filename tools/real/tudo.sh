@@ -1,6 +1,7 @@
 #!/bin/bash
 # Tudo de um reel: bash tools/real/tudo.sh RA-012g pasta_clips pasta_saida  (monta, mistura, prova de origem, folhas para ver)
 set -e; i=$1; c=$2; o=$3; cd "$(dirname "$0")/../.."; mkdir -p $o/_$i
+python3 tools/variedade.py leitura tools/guioes/$i.json || echo 'AVISO: há planos sem tempo para ler'
 python3 tools/real/montar.py tools/guioes/$i.json $c $o/_$i/img.mp4
 python3 tools/som_real/misturar.py tools/som_real/receitas/$i.json $o/_$i/img.mp4 $o/$i.mp4
 python3 - $i $o <<'P'

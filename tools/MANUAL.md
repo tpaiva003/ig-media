@@ -5,7 +5,7 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 ## Fluxo oficial (2/1/2027, aprovado pelo Tiago; vale sobre tudo o resto)
 «Parece-me mais sólido que o atual. Manter a consistência na imagem, no texto e no som, e acrescentar variabilidade.»
 
-**O que é sempre igual** está em `tools/formatos.json`, campo `fixo` e `contas`: resolução, letra e cor de cada marca, tamanho e tempo do texto, zona segura, som só de gravações reais com volume entre -19 e -13 LUFS. O `selo.py` mede.
+**O que é sempre igual** está em `tools/formatos.json`, campo `fixo` e `contas`: resolução, letra e cor de cada marca, tamanho e tempo do texto, zona segura, som só de gravações reais com volume entre -19 e -13 LUFS. O `selo.py` mede a resolução, o volume e a origem do som e da imagem; `variedade.py leitura` mede o tempo de leitura. A letra e a cor vêm do gerador e são vistas pelo revisor.
 
 **O que tem de mudar**: modelo, abertura, imagem, fecho e som. O `variedade.py` mede.
 - Nunca o mesmo modelo duas vezes seguidas na mesma conta; no máximo 2 destas 5 coisas iguais ao reel anterior da conta.
@@ -14,7 +14,7 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 - No máximo 2 formatos «a testar» por semana.
 
 **Passos, por esta ordem**
-1. `python3 tools/variedade.py sugerir RA CO WO FW NV SS`: modelos possíveis, abertura e fecho de cada conta.
+1. `python3 tools/variedade.py sugerir RA CO WO FW NV SS IN`: modelos possíveis, abertura e fecho de cada conta.
 2. História e três aberturas em texto (secção seguinte). Dado com fonte aberta, ou sem dado.
 3. Guião em `tools/guioes/` com `tools/real/montar.py`, receita de som em `tools/som_real/receitas/`.
 4. Lote com modelo, abertura, imagem, fecho, som e clips: `python3 tools/variedade.py verificar lote.json`. Só se monta o que der `VARIEDADE OK`.
@@ -24,6 +24,8 @@ Reconstrução pedida pelo Tiago a 1/1/2027. Onde outro documento desta pasta di
 **Formatos novos.** O catálogo tem três estados: `em uso`, `a testar` e `por fazer` (falta alguma coisa, dita em `precisa`). Em cada revisão semanal propõe-se ao Tiago no máximo um formato novo, com um piloto já testado. Um formato passa a `em uso` quando o piloto passa nos testes e o Tiago o aprova; sai ao fim de 5 publicados se não segurar mais gente do que a mediana da conta.
 - `sondagem`: o dado é a resposta a uma pergunta feita a quem vê. Foi a maneira de a estatística deixar de interromper a história.
 - `dois-lados`: ecrã dividido, o que se imagina em cima e a verdade em baixo.
+- Exceções às secções seguintes: as durações são as de `formatos.json`; a `sondagem` pode mostrar as percentagens das respostas; o dado é obrigatório só quando há fonte boa; o catálogo manda sobre a lista antiga de sete modelos.
+- O que os dois pilotos ensinaram (2/1/2027): metade do ecrã às escuras parece avaria; «comeste 9 €» soa mal, diz-se «o teu prato custou 9 €»; fundo desfocado e parado durante 6 s faz sair; sem pessoas nem talão, não parece verdade.
 - Os formatos `curto` não precisam das seis batidas: só gancho, resposta (20% a 75%) e fecho.
 
 ## Modelos e variações (2/1/2027, vale sobre o resto)

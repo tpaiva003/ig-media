@@ -14,7 +14,7 @@ Resultado: SELO (pode ser aprovado) · CONDICIONADO (falta uma confirmação do 
 """
 import hashlib,json,pathlib,re,subprocess,sys
 H=pathlib.Path(__file__).resolve().parent;sys.path.insert(0,str(H))
-import qa_reels,qa_abertura
+import qa_reels,qa_abertura,variedade
 FECHO=re.compile(r"(?i)\b(?:segue|siga|sigam): a seguir\b");SEGUE=re.compile(r"(?i)\b(?:segue|siga|sigam|segue-nos)\b")
 def sha(p):return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
 CAT=H/'som_real'/'catalogo.json'
@@ -160,7 +160,7 @@ def main():
     for i in L:
         e,h=um(i);s='SEM SELO' if e else 'CONDICIONADO' if i.get('pendente') else 'SELO';mau+=bool(e)
         R.append({'id':i['id'],'selo':s,'sha256':h,'erros':e,'pendente':i.get('pendente',[])});print(f"{i['id']:8s} {s:13s}",'; '.join(e or i.get('pendente',[])))
-    g=lote(L)
+    g=lote(L)+['variedade: '+x for x in variedade.verificar(L,variedade.hist())]
     if g:
         mau+=1;print('LOTE SEM SELO:','; '.join(g))
         for r in R:r['selo']='SEM SELO';r['erros'].append('lote: '+'; '.join(g))
