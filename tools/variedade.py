@@ -39,7 +39,7 @@ def verificar(L,A):
         if not m['dur'][0]<=i['dur']<=m['dur'][1]:e.append(f"{n}: {i['dur']} s, e «{i['modelo']}» tem {m['dur'][0]} a {m['dur'][1]} s")
         for x in('abertura','imagem','fecho','som'):
             if i.get(x) not in EX[x]:e.append(f"{n}: falta ou está errado «{x}» ({i.get(x)})")
-        C=[a for a in T if conta(a)==conta(i)];k=C.index(i);so=sum(conta(i) in v['contas'] for v in M.values())<2
+        C=[a for a in T if conta(a)==conta(i)];k=C.index(i);so=sum(conta(i) in v['contas'] for v in M.values())<3
         for a in C[max(0,k-1):k]+C[k+1:k+2]:  # o de antes e o de depois
             p=frozenset((n,a['id']))
             if p in pares:continue
