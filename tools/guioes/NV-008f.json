@@ -1,7 +1,7 @@
 {
  "id": "NV-008",
  "versao": "i (custos esquecidos, ideia do Tiago)",
- "dur": 27,
+ "dur": 26.8,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
   "acento": "#ffe24a"
@@ -22,8 +22,8 @@
    "problema": 5.5,
    "pior": 10.8,
    "viragem": 12.7,
-   "desfecho": 16.9,
-   "licao": 21.4
+   "desfecho": 17.4,
+   "licao": 21.9
   },
   "partilha": "a um amigo que trabalha por conta própria e faz preços a olho"
  },
@@ -180,9 +180,41 @@
    ]
   },
   {
-   "clip": 4915,
+   "clip": 773,
    "de": 5.5,
-   "ate": 8.0,
+   "ate": 8.3,
+   "in": 4.4,
+   "cx": 0.66,
+   "zoom": [
+    1,
+    1.05
+   ],
+   "balao": {
+    "t": 0.12,
+    "lado": "p",
+    "y": 640,
+    "x": "130 menos 100…<br>Ganho 30 €!"
+   },
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Fez a conta de cabeça."
+    }
+   ],
+   "cor": {
+    "preto": 0.1,
+    "branco": 0.97,
+    "sat": 1.08,
+    "gama": 1.05,
+    "b": 1.1,
+    "r": 1.0
+   }
+  },
+  {
+   "clip": 4915,
+   "de": 8.3,
+   "ate": 10.8,
    "in": 0.3,
    "cx": 0.5,
    "zoom": [
@@ -211,38 +243,6 @@
    ]
   },
   {
-   "clip": 773,
-   "de": 8.0,
-   "ate": 10.8,
-   "in": 4.4,
-   "cx": 0.66,
-   "zoom": [
-    1,
-    1.05
-   ],
-   "balao": {
-    "t": 0.12,
-    "lado": "p",
-    "y": 640,
-    "x": "130 menos 100…<br>Ganho 30 €!"
-   },
-   "textos": [
-    {
-     "t": 0,
-     "c": "",
-     "x": "Ele fez a conta de cabeça."
-    }
-   ],
-   "cor": {
-    "preto": 0.1,
-    "branco": 0.97,
-    "sat": 1.08,
-    "gama": 1.05,
-    "b": 1.1,
-    "r": 1.0
-   }
-  },
-  {
    "clip": 778,
    "de": 10.8,
    "ate": 12.7,
@@ -265,14 +265,14 @@
     {
      "t": 0,
      "c": "",
-     "x": "E fechou o negócio."
+     "x": "E ele fechou o negócio."
     }
    ]
   },
   {
    "clip": 771,
    "de": 12.7,
-   "ate": 16.2,
+   "ate": 16.7,
    "in": 6,
    "cx": 0.27,
    "zoom": [
@@ -324,8 +324,8 @@
   },
   {
    "clip": 3110,
-   "de": 16.2,
-   "ate": 19.1,
+   "de": 16.7,
+   "ate": 19.5,
    "in": 9.4,
    "cx": 0.58,
    "cy": 1,
@@ -373,8 +373,8 @@
   },
   {
    "clip": 773,
-   "de": 19.1,
-   "ate": 21.4,
+   "de": 19.5,
+   "ate": 21.9,
    "in": 19.2,
    "cx": 0.6,
    "cy": 1,
@@ -387,7 +387,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "E nem contou <b>as horas de trabalho.</b>"
+     "x": "E trabalhou <b>10 horas de graça.</b>"
     }
    ],
    "cor": {
@@ -401,8 +401,8 @@
   },
   {
    "clip": 778,
-   "de": 21.4,
-   "ate": 23.9,
+   "de": 21.9,
+   "ate": 24.2,
    "in": 12.3,
    "cx": 0.512,
    "cy": 0.616,
@@ -421,8 +421,8 @@
   },
   {
    "clip": 773,
-   "de": 23.9,
-   "ate": 27,
+   "de": 24.2,
+   "ate": 26.8,
    "in": 11.3,
    "cx": 0.6,
    "cy": 0.5,
@@ -434,7 +434,7 @@
     {
      "t": 0,
      "c": "p",
-     "x": "E tu, o que te esqueces de somar? <b>Segue O Nervo.</b>"
+     "x": "E tu, o que é que te esqueces de somar? <b>Segue O Nervo.</b>"
     }
    ],
    "cor": {

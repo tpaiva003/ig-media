@@ -1,6 +1,6 @@
 {
 "id": "NV-008f",
-"dur": 27.0,
+"dur": 26.8,
 "camadas": [
 {
 "som": "oficina_relogio",
@@ -50,7 +50,7 @@
 },
 {
 "som": "telemovel_vibra",
-"t": 5.6,
+"t": 8.4,
 "de": 0,
 "dur": 0.75,
 "pico": -7,
@@ -60,7 +60,7 @@
 },
 {
 "som": "telemovel_vibra",
-"t": 6.6,
+"t": 9.4,
 "de": 0,
 "dur": 0.75,
 "pico": -10,
@@ -70,7 +70,7 @@
 },
 {
 "som": "papel_folhear",
-"t": 8.1,
+"t": 5.6,
 "de": 3,
 "dur": 0.6,
 "pico": -15,
@@ -80,7 +80,7 @@
 },
 {
 "som": "madeira",
-"t": 9.3,
+"t": 6.8,
 "de": 0.3,
 "dur": 1.0,
 "pico": -13,
@@ -141,7 +141,7 @@
 },
 {
 "som": "lapis_madeira",
-"t": 16.85,
+"t": 17.35,
 "de": 0.1,
 "dur": 0.35,
 "pico": -7,
@@ -152,7 +152,7 @@
 },
 {
 "som": "moedas2",
-"t": 17.6,
+"t": 18.1,
 "pico": -11,
 "pan": 0.2,
 "sala": "acustica_quarto",
@@ -160,14 +160,14 @@
 },
 {
 "som": "suspiro",
-"t": 19.5,
+"t": 20.0,
 "pico": -13,
 "sala": "acustica_quarto",
 "molhado": 0.25
 },
 {
 "som": "papel_folhear",
-"t": 20.4,
+"t": 20.9,
 "de": 5,
 "dur": 0.7,
 "pico": -16,
@@ -177,7 +177,7 @@
 },
 {
 "som": "lapis_madeira",
-"t": 21.8,
+"t": 22.2,
 "de": 0.1,
 "dur": 0.65,
 "pico": -9,
@@ -188,7 +188,7 @@
 },
 {
 "som": "lapis_madeira",
-"t": 22.8,
+"t": 23.1,
 "de": 1.2,
 "dur": 0.6,
 "pico": -10,
@@ -198,7 +198,7 @@
 },
 {
 "som": "trinco",
-"t": 24.4,
+"t": 24.5,
 "pico": -13,
 "pan": 0.3,
 "sala": "acustica_quarto",
