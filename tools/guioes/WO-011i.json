@@ -85,16 +85,16 @@
     {
      "t": 0,
      "c": "",
-     "x": "01h00, casamento cheio.<br><b>E a música parou.</b>"
+     "x": "Casamento, 01h00.<br><b>E a música parou.</b>"
     }
    ],
    "cor": {
     "preto": 0.05,
     "branco": 1.0,
-    "sat": 0.78,
-    "gama": 0.95,
-    "b": 1.0,
-    "r": 1.0
+    "sat": 0.55,
+    "gama": 0.9,
+    "b": 1.06,
+    "r": 1.06
    },
    "escuro": 0.72,
    "sombra_baixo": 1,
@@ -182,26 +182,26 @@
   {
    "clip": 337,
    "ate": 11.4,
-   "cx": 0.34,
+   "cx": 0.66,
    "zoom": [
     1,
     1.06
    ],
-   "in": 8.6,
+   "in": 6.2,
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "Pagaram 200 € por mais duas horas. <b>E a festa continuou.</b>"
+     "x": "Pagaram 200 € por mais duas horas.<br><b>E a festa continuou.</b>"
     }
    ],
    "cor": {
     "preto": 0.05,
     "branco": 1.0,
-    "sat": 0.78,
-    "gama": 0.95,
-    "b": 1.0,
-    "r": 1.0
+    "sat": 0.55,
+    "gama": 0.9,
+    "b": 1.06,
+    "r": 1.06
    },
    "escuro": 0.72,
    "sombra_baixo": 1,
