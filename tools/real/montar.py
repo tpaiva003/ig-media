@@ -16,7 +16,8 @@ CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-no
 .et{{position:absolute;background:#fffaf0;color:#2b2622;font:700 var(--s,120px)/1 M;padding:18px 62px 26px 40px;border-radius:6px;box-shadow:-3px 5px 5px rgba(30,15,0,.55),-10px 16px 26px rgba(30,15,0,.5);white-space:pre}}.et s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.et b{{color:#c8321f}}.k{{position:absolute;left:84px;right:118px;top:330px;background:rgba(16,14,11,.80);border-radius:30px;padding:14px 40px;color:#fff;font:500 50px/1 I;box-shadow:0 20px 60px rgba(0,0,0,.35)}}.k div{{display:flex;justify-content:space-between;padding:25px 0;border-top:2px solid rgba(255,255,255,.14)}}.k div:first-child{{border:0}}.k span:last-child{{font-weight:600;font-variant-numeric:tabular-nums}}.k .n{{color:var(--ac)}}.k .tt{{font:700 62px/1 T;border-top:4px solid var(--ac);color:var(--ac)}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 18%,transparent 54%,rgba(0,0,0,.56) 84%)}}"""
 def camadas(g):
     """desenha os textos como imagens transparentes"""
-    X=[];ac=g['marca']['acento']
+    X=[];ac=g['marca']['acento'];css=CSS
+    if g['marca'].get('letra')=='fraunces':css=css.replace('space-grotesk-latin-700','fraunces-latin-600').replace('space-grotesk-latin-500','inter-latin-600')  # marca Contas Organizadas: só Fraunces e Inter
     def j(k,html):X.append((k,html))
     j('marca','<div class=g></div><div class=m>'+g['marca']['texto']+'</div>')
     for i,p in enumerate(g['planos']):
@@ -32,7 +33,7 @@ def camadas(g):
     with tempfile.TemporaryDirectory() as d:
         f=pathlib.Path(d)/'p.html';o=pathlib.Path(d)/'p.png'
         for k,h in X:
-            f.write_text(f'<meta charset=utf-8><svg width=0 height=0 style="position:absolute"><filter id=mao x=-5% y=-5% width=110% height=110%><feTurbulence type=fractalNoise baseFrequency=.018 numOctaves=2 seed={len(k)+ord(k[-1])} /><feDisplacementMap in=SourceGraphic scale=13 /></filter></svg><style>.q,.et{{{{filter:url(#mao)}}}}:root{{--ac:{ac}}}{CSS}</style>{h}')
+            f.write_text(f'<meta charset=utf-8><svg width=0 height=0 style="position:absolute"><filter id=mao x=-5% y=-5% width=110% height=110%><feTurbulence type=fractalNoise baseFrequency=.018 numOctaves=2 seed={len(k)+ord(k[-1])} /><feDisplacementMap in=SourceGraphic scale=13 /></filter></svg><style>.q,.et{{{{filter:url(#mao)}}}}:root{{--ac:{ac}}}{css}</style>{h}')
             for _ in range(6):  # o navegador leve cai de vez em quando: repetir
                 try:subprocess.run([nav,'--headless','--no-sandbox','--disable-gpu','--disable-dev-shm-usage','--single-process','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={d}/u','--default-background-color=00000000',f'--window-size={W},{A+200}',f'--screenshot={o}',f'file://{f}'],capture_output=True,timeout=40)
                 except subprocess.TimeoutExpired:continue
@@ -71,8 +72,8 @@ def telemovel():
         i=Image.new('L',(W*2,A*2),0);ImageDraw.Draw(i).rounded_rectangle([2*x,2*y,2*X,2*Y],2*q,fill=255);return np.asarray(i.resize((W,A),Image.LANCZOS),np.float32)[...,None]/255
     x=(W-TW)//2;return r(x,TY,x+TW,A+300,TR-TB),r(x-TB,TY-TB,x+TW+TB,A+300,TR),x
 def ecra(p,pasta):
-    a=p['app'];n=round(p['ate']*FPS)-round(p['de']*FPS);h=A-TY
-    P=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(a['in']),'-i',str(pathlib.Path(pasta)/(a['clip']+'.mp4')),'-vf',f'fps={FPS},scale={TW}:-2:flags=lanczos,crop={TW}:{h}:0:0,tpad=stop_mode=clone:stop_duration=9','-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
+    a=p['app'];z,y=a.get('z',1),a.get('y',0);n=round(p['ate']*FPS)-round(p['de']*FPS);h=A-TY
+    P=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(a['in']),'-i',str(pathlib.Path(pasta)/(a['clip']+'.mp4')),'-vf',f'fps={FPS},crop=iw/{z}:ih-{y}*2.6:{a.get("x",0)}*2.6:{y}*2.6,scale={TW}:-2:flags=lanczos,pad={TW}:max(ih\\,{h}):0:0:color=0xf8f7f3,crop={TW}:{h}:0:0,tpad=stop_mode=clone:stop_duration=9','-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
     for i in range(n):yield np.frombuffer(P.stdout.read(TW*h*3),np.uint8).reshape(h,TW,3).astype(np.float32)
     P.stdout.close();P.wait()
 def parado(q,p):

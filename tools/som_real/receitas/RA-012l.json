@@ -1,0 +1,162 @@
+{
+ "id": "RA-012l",
+ "dur": 19.2,
+ "camadas": [
+  {
+   "som": "pessoas_a_comer",
+   "t": 0,
+   "dur": 19.2,
+   "nivel": -31,
+   "ciclo": 1,
+   "curva": [
+    [
+     0,
+     0
+    ],
+    [
+     10.2,
+     0
+    ],
+    [
+     10.5,
+     -9
+    ],
+    [
+     16.6,
+     -9
+    ],
+    [
+     16.9,
+     0
+    ]
+   ]
+  },
+  {
+   "som": "burburinho",
+   "t": 0,
+   "dur": 19.2,
+   "nivel": -34,
+   "ciclo": 1,
+   "curva": [
+    [
+     0,
+     0
+    ],
+    [
+     6.9,
+     0
+    ],
+    [
+     7.2,
+     -12
+    ],
+    [
+     10.3,
+     -12
+    ],
+    [
+     16.6,
+     -8
+    ],
+    [
+     16.9,
+     0
+    ]
+   ]
+  },
+  {
+   "som": "garfo",
+   "t": 0.1,
+   "pico": -7,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "golpe": false,
+   "dur": 1.6
+  },
+  {
+   "som": "moedas1",
+   "t": 1.4,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "copos",
+   "t": 2.5,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.9
+  },
+  {
+   "som": "impressora_talao",
+   "t": 4.3,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.9,
+   "golpe": false
+  },
+  {
+   "som": "suspiro",
+   "t": 7.2,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "moedas2",
+   "t": 8.6,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "teclado",
+   "t": 10.7,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 1.6,
+   "golpe": false
+  },
+  {
+   "som": "trinco",
+   "t": 12.95,
+   "pico": -14,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "trinco",
+   "t": 14.1,
+   "pico": -15,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "moedas1",
+   "t": 14.6,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "risinho",
+   "t": 16.9,
+   "pico": -13,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "copos",
+   "t": 17.9,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 0.9
+  }
+ ]
+}
