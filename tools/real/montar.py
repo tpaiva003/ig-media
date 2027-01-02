@@ -117,13 +117,12 @@ def main():
             if p.get('escuro'):f*=p['escuro']
             if p.get('sombra_baixo'):f*=(1-.55*np.clip((np.arange(A)-880)/330,0,1))[:,None,None].astype(np.float32)
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)
-            f=f+gr[k%6].reshape(A,W,1)
+            f=f+gr[k%6].reshape(A,W,1);f=por(f,C['marca'],1)
             if ap:
                 e=next(ap);q=1 if p['app'].get('fixo') else sai(d/.35);dy=int(round(420*(1-q)));me,mo,x=TM
                 f=f*(1-.45*cv2.GaussianBlur(mo,(0,0),38)[...,None]);b_=np.zeros_like(f);b_[TY:,x:x+TW]=e;cam=b_*me+np.float32([26,24,23])*(1-me);m_=mo
                 if dy:cam=np.roll(cam,dy,0);m_=np.roll(mo,dy,0);m_[:dy]=0
                 f=f*(1-m_)+cam*m_
-            f=por(f,C['marca'],1)
             if 'balao' in p:q=1 if p['balao']['t']==0 else sai((d-p['balao']['t'])/.22);f=por(f,C[f'b{i}'],q,26*(1-q))
             if 'conta' in p:
                 q=sai((d-p['conta']['t'])/.16)

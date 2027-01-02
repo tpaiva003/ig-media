@@ -225,7 +225,7 @@
    "escuro": 0.6,
    "app": {
     "clip": "app-rachar",
-    "in": 5.75,
+    "in": 5.3,
     "fixo": 1
    },
    "de": 13
@@ -250,7 +250,7 @@
    "escuro": 0.6,
    "app": {
     "clip": "app-rachar",
-    "in": 10.15,
+    "in": 10.25,
     "fixo": 1
    },
    "de": 15.8
