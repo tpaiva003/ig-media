@@ -46,8 +46,8 @@
    "cara": false
   },
   {
-   "id": 4385,
-   "fonte": "https://mixkit.co/free-stock-video/customers-in-a-minimalist-style-restaurant-4385/",
+   "id": 3576,
+   "fonte": "https://mixkit.co/free-stock-video/frothing-milk-seen-in-detail-3576/",
    "autor": "Mixkit (Envato)",
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
@@ -97,19 +97,19 @@
    "de": 0
   },
   {
-   "clip": 4385,
+   "clip": 3576,
    "ate": 4.8,
-   "cx": 0.6,
+   "cx": 0.5,
    "zoom": [
     1,
     1.06
    ],
-   "in": 3,
+   "in": 1,
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "O Vasco queria comprá-lo.<br>Ficou com medo."
+     "x": "O Vasco queria comprá&#8209;lo.<br>Ficou com medo."
     }
    ],
    "de": 2.8
@@ -195,12 +195,12 @@
   {
    "clip": 205,
    "ate": 14.2,
-   "cx": 0.3,
+   "cx": 0.24,
    "zoom": [
     1,
     1.06
    ],
-   "in": 13,
+   "in": 10.3,
    "textos": [
     {
      "t": 0,

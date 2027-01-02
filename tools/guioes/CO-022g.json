@@ -163,7 +163,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Os outros 230 € <b>são do Estado.</b>"
+     "x": "Os outros 230 € são IVA.<br><b>Não são seus.</b>"
     }
    ],
    "conta": {
@@ -180,7 +180,7 @@
       "1 000 €"
      ],
      [
-      "IVA a entregar",
+      "IVA (23%)",
       "230 €"
      ]
     ]
@@ -226,7 +226,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "...vão fazer falta <b>no dia de entregar o IVA.</b>"
+     "x": "...vão fazer falta <b>no dia de o entregar ao Estado.</b>"
     }
    ],
    "de": 11.4

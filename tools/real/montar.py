@@ -92,6 +92,7 @@ def main():
                 if z['t']<=d<fim:
                     r=1 if z['t']==0 or z.get('fixo') else sai((d-z['t'])/.18);o=cv2.warpAffine(C[f'e{i}.{q}'],M[:2],(W,A),flags=cv2.INTER_LINEAR);f=por(f,o,r,-60*(1-r))
             za,zb=p.get('zoom',[1,1.05]);z=za+(zb-za)*j/max(n-1,1);Z=cv2.getRotationMatrix2D((W*p.get('fx',.5),A*p.get('fy',.5)),0,z);f=cv2.warpAffine(f,Z,(W,A),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+            if p.get('desfoque'):f=cv2.GaussianBlur(f,(0,0),p['desfoque'])  # fundo fora de foco: caras de quem passa não se reconhecem
             if p.get('escuro'):f*=p['escuro']
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)
             f=f+gr[k%6].reshape(A,W,1);f=por(f,C['marca'],1)

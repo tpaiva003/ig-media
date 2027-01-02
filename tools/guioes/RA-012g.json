@@ -107,6 +107,7 @@
      "x": "A conta veio toda junta."
     }
    ],
+   "desfoque": 5,
    "balao": {
     "t": 0.1,
     "lado": "e",
@@ -186,6 +187,7 @@
      "x": "Tu dizias alguma coisa?<br><b>Segue o Rachar.</b>"
     }
    ],
+   "desfoque": 5,
    "de": 12.9
   }
  ]
