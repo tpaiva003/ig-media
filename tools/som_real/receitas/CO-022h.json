@@ -1,0 +1,115 @@
+{
+ "id": "CO-022h",
+ "dur": 17.2,
+ "camadas": [
+  {
+   "som": "sala_329569",
+   "t": 0,
+   "dur": 17.2,
+   "nivel": -46,
+   "ciclo": 1
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 0.05,
+   "pico": -8,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.7,
+   "golpe": false
+  },
+  {
+   "som": "teclado",
+   "t": 2.7,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 1.6,
+   "golpe": false
+  },
+  {
+   "som": "cartao1",
+   "t": 4.55,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "escrever",
+   "t": 5.1,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.2,
+   "golpe": false
+  },
+  {
+   "som": "impressora_talao",
+   "t": 6.5,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.8,
+   "golpe": false
+  },
+  {
+   "som": "pancada_mesa",
+   "t": 7.8,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "lp": 4000
+  },
+  {
+   "som": "burburinho",
+   "t": 9,
+   "dur": 3.2,
+   "nivel": -36
+  },
+  {
+   "som": "taca_e_prato",
+   "t": 9.3,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.6,
+   "golpe": false
+  },
+  {
+   "som": "moedas2",
+   "t": 11.2,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "cartao3",
+   "t": 12.4,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "suspiro",
+   "t": 13.3,
+   "pico": -13,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "trinco",
+   "t": 14.8,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "moedas1",
+   "t": 15.4,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  }
+ ]
+}

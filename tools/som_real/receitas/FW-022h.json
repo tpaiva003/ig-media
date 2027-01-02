@@ -1,0 +1,133 @@
+{
+ "id": "FW-022h",
+ "dur": 17.6,
+ "camadas": [
+  {
+   "som": "sala_329533",
+   "t": 0,
+   "dur": 17.6,
+   "nivel": -46,
+   "ciclo": 1
+  },
+  {
+   "som": "teclado",
+   "t": 0.1,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 1,
+   "dur": 1.6,
+   "golpe": false
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 1.8,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.5,
+   "golpe": false
+  },
+  {
+   "som": "rua",
+   "t": 2.6,
+   "dur": 5,
+   "nivel": -31
+  },
+  {
+   "som": "lata",
+   "t": 2.75,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "martelo",
+   "t": 3.7,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.7
+  },
+  {
+   "som": "suspiro",
+   "t": 5,
+   "pico": -14,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 7.7,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.6,
+   "golpe": false
+  },
+  {
+   "som": "suspiro",
+   "t": 8.7,
+   "pico": -15,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "escrever",
+   "t": 9.75,
+   "pico": -8,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 2.1,
+   "golpe": false
+  },
+  {
+   "som": "rua",
+   "t": 12,
+   "dur": 2.2,
+   "nivel": -31
+  },
+  {
+   "som": "arranque_carro",
+   "t": 12.1,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 1.4,
+   "golpe": false
+  },
+  {
+   "som": "moedas1",
+   "t": 13.5,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "teclado",
+   "t": 14.3,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 3,
+   "dur": 1.2,
+   "golpe": false
+  },
+  {
+   "som": "telemovel_vibra",
+   "t": 15.5,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.5,
+   "golpe": false
+  },
+  {
+   "som": "risinho",
+   "t": 16.3,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  }
+ ]
+}

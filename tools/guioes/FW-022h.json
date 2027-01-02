@@ -1,0 +1,232 @@
+{
+ "id": "FW-022",
+ "versao": "h (com dado provado e ponte na história)",
+ "modelo": "conversa",
+ "dur": 17.6,
+ "marca": {
+  "texto": "<b>Financial Wellness Club</b> · poupar",
+  "acento": "#8fe0b0"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.6,
+   "pior": 7.6,
+   "viragem": 9.6,
+   "desfecho": 14.2,
+   "licao": 15.4
+  },
+  "partilha": "à irmã ou ao irmão que já nos safou uma vez"
+ },
+ "clips": [
+  {
+   "id": 4716,
+   "fonte": "https://mixkit.co/free-stock-video/mechanic-repairing-a-car-engine-4716/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 39774,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-young-woman-typing-on-her-smartphone-39774/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 42655,
+   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 39774,
+   "ate": 2.6,
+   "cx": 0.42,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A mensagem que a Ana não queria enviar."
+    }
+   ],
+   "cor": {
+    "preto": 0.05,
+    "branco": 0.95,
+    "sat": 0.9,
+    "gama": 1.0,
+    "b": 1.03,
+    "r": 0.97
+   },
+   "balao": {
+    "t": 0,
+    "lado": "d",
+    "y": 430,
+    "quem": "Ana",
+    "x": "Mana, emprestas&#8209;me<br>280 €?"
+   },
+   "de": 0
+  },
+  {
+   "clip": 4716,
+   "ate": 4.6,
+   "cx": 0.3,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O carro avariou. Ela não tinha o dinheiro."
+    }
+   ],
+   "de": 2.6
+  },
+  {
+   "clip": 4716,
+   "ate": 7.6,
+   "cx": 0.36,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Não é só ela. <b>3 em cada 10 pessoas não conseguem pagar um imprevisto.</b><small>Eurostat, Portugal, 2025 (29,2%)</small>"
+    }
+   ],
+   "desfoque": 7,
+   "escuro": 0.62,
+   "de": 4.6
+  },
+  {
+   "clip": 39774,
+   "ate": 9.6,
+   "cx": 0.42,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A irmã emprestou.<br><b>Mas custou pedir.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.05,
+    "branco": 0.95,
+    "sat": 0.9,
+    "gama": 1.0,
+    "b": 1.03,
+    "r": 0.97
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 430,
+    "quem": "Irmã",
+    "x": "Claro que sim.<br>Está tudo bem?"
+   },
+   "de": 7.6
+  },
+  {
+   "clip": 42655,
+   "ate": 12,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Devolveu tudo. E passou a guardar <b>25 € por mês.</b>"
+    }
+   ],
+   "de": 9.6
+  },
+  {
+   "clip": 4716,
+   "ate": 14.2,
+   "cx": 0.3,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Ano e meio depois, nova avaria.<br><b>Já tinha 450 €.</b>"
+    }
+   ],
+   "de": 12
+  },
+  {
+   "clip": 39774,
+   "ate": 17.6,
+   "cx": 0.42,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 8,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Desta vez, foi outra mensagem.<br><b>Segue o Financial Wellness Club.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.05,
+    "branco": 0.95,
+    "sat": 0.9,
+    "gama": 1.0,
+    "b": 1.03,
+    "r": 0.97
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "d",
+    "y": 430,
+    "quem": "Ana",
+    "x": "O carro avariou outra vez.<br>Mas já paguei eu."
+   },
+   "de": 14.2
+  }
+ ]
+}

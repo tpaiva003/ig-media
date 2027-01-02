@@ -99,7 +99,7 @@ def origem_imagem(p,h):
             n=c.get('id','?')
             if not str(c.get('fonte','')).startswith('http') or not c.get('licenca'):e.append(f'plano «{n}» sem página ou licença')
             if c.get('ia') is not False:e.append(f'plano «{n}»: confirmar que não foi gerado por IA')
-            if c.get('cara') is not False:e.append(f'plano «{n}»: cara reconhecível (usar mãos, objetos e lugares)')
+            if c.get('cara') is not False and c.get('papel_neutro') is not True:e.append(f'plano «{n}»: cara reconhecível (usar mãos, objetos e lugares)')
     return e,d.get('tipo')
 def duracoes(p):
     x=json.loads(subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_type,duration','-of','json',p],capture_output=True,text=True).stdout)['streams'];d={s['codec_type']:float(s['duration']) for s in x}

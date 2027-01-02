@@ -1,0 +1,315 @@
+{
+ "id": "RA-012",
+ "versao": "h (com dado provado e ponte na história)",
+ "modelo": "e-justo",
+ "dur": 19.6,
+ "marca": {
+  "texto": "<b>Rachar</b> · app de dividir contas",
+  "acento": "#ffb35c"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.6,
+   "pior": 7,
+   "viragem": 9.2,
+   "desfecho": 14.4,
+   "licao": 17
+  },
+  "partilha": "ao grupo dos jantares, para picar quem pede sempre o vinho caro"
+ },
+ "clips": [
+  {
+   "id": 2433,
+   "fonte": "https://mixkit.co/free-stock-video/fork-in-fettuccine-2433/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 2439,
+   "fonte": "https://mixkit.co/free-stock-video/cutting-a-pork-chop-2439/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4385,
+   "fonte": "https://mixkit.co/free-stock-video/customers-in-a-minimalist-style-restaurant-4385/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 12134,
+   "fonte": "https://mixkit.co/free-stock-video/friends-dinner-at-home-12134/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 12135,
+   "fonte": "https://mixkit.co/free-stock-video/friends-meeting-12135/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 22734,
+   "fonte": "https://mixkit.co/free-stock-video/pouring-red-wine-from-a-bottle-very-close-view-22734/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 2433,
+   "ate": 2.6,
+   "cx": 0.47,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A Rita comeu uma massa de 9 €.<br><b>Pagou 25 €.</b>"
+    }
+   ],
+   "de": 0
+  },
+  {
+   "clip": 2439,
+   "ate": 3.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.03
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Os três amigos pediram carne..."
+    }
+   ],
+   "de": 2.6
+  },
+  {
+   "clip": 22734,
+   "ate": 4.6,
+   "cx": 0.52,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "...e vinho."
+    }
+   ],
+   "de": 3.6
+  },
+  {
+   "clip": 12134,
+   "ate": 7,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6.6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Chegou a conta."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 430,
+    "quem": "Amiga",
+    "x": "São 100 €.<br>Dividimos por quatro?"
+   },
+   "de": 4.6
+  },
+  {
+   "clip": 12135,
+   "ate": 9.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 4.6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A Rita quis dizer que não.<br><b>E calou&#8209;se.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "de": 7
+  },
+  {
+   "clip": 2439,
+   "ate": 11.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pagou <b>16 € do jantar dos outros.</b>"
+    }
+   ],
+   "escuro": 0.72,
+   "de": 9.2
+  },
+  {
+   "clip": 4385,
+   "ate": 14.4,
+   "cx": 0.62,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 11,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Não é só ela. <b>4 em cada 10 faziam igual.</b><small>YouGov, 7 144 adultos, Reino Unido, 2026</small>"
+    }
+   ],
+   "desfoque": 5,
+   "parado": 1,
+   "escuro": 0.8,
+   "conta": {
+    "t": 0.2,
+    "antes": [],
+    "depois": [
+     [
+      "Dividia por igual e calava",
+      "41%"
+     ],
+     [
+      "Pedia para pagar só o seu",
+      "49%"
+     ],
+     [
+      "Não sabe",
+      "10%"
+     ]
+    ]
+   },
+   "de": 11.2
+  },
+  {
+   "clip": 12135,
+   "ate": 17,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "No jantar seguinte, falou antes."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "balao": {
+    "t": 0.1,
+    "lado": "d",
+    "y": 430,
+    "quem": "Rita",
+    "x": "Hoje cada um paga<br>o seu, pode ser?"
+   },
+   "de": 14.4
+  },
+  {
+   "clip": 12134,
+   "ate": 19.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Ninguém levou a mal.<br>E tu, dizias? <b>Segue o Rachar.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "de": 17
+  }
+ ]
+}

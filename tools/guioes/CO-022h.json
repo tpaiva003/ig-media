@@ -1,0 +1,254 @@
+{
+ "id": "CO-022",
+ "versao": "h (com dado provado e ponte na história)",
+ "modelo": "pergunta-ao-dinheiro",
+ "dur": 17.2,
+ "marca": {
+  "texto": "<b>Contas Organizadas</b> · contabilidade",
+  "acento": "#f0c987"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.4,
+   "pior": 6.4,
+   "viragem": 9,
+   "desfecho": 12.2,
+   "licao": 14.6
+  },
+  "partilha": "a alguém que começou agora a passar faturas"
+ },
+ "clips": [
+  {
+   "id": 205,
+   "fonte": "https://mixkit.co/free-stock-video/a-waiter-serves-coffee-to-a-customer-205/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 1711,
+   "fonte": "https://mixkit.co/free-stock-video/a-person-texting-on-a-smartphone-1711/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 1781,
+   "fonte": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4533,
+   "fonte": "https://mixkit.co/free-stock-video/woman-doing-accounts-on-a-calculator-4533/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 1711,
+   "ate": 2.6,
+   "cx": 0.45,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Quanto deste dinheiro <b>é seu?</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "balao": {
+    "t": 0,
+    "lado": "e",
+    "y": 430,
+    "quem": "Banco",
+    "x": "Recebeu 1 230 €."
+   },
+   "de": 0
+  },
+  {
+   "clip": 1781,
+   "ate": 4.4,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Passou fatura com IVA e o cliente pagou."
+    }
+   ],
+   "de": 2.6
+  },
+  {
+   "clip": 4533,
+   "ate": 6.4,
+   "cx": 0.62,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Do trabalho, são <b>1 000 €.</b>"
+    }
+   ],
+   "conta": {
+    "t": 0.2,
+    "antes": [],
+    "depois": [
+     [
+      "O seu trabalho",
+      "1 000 €"
+     ]
+    ]
+   },
+   "de": 4.4
+  },
+  {
+   "clip": 4533,
+   "ate": 9,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Os outros 230 € são IVA.<br><b>Não são seus.</b>"
+    }
+   ],
+   "conta": {
+    "t": 0.2,
+    "antes": [
+     [
+      "O seu trabalho",
+      "1 000 €"
+     ]
+    ],
+    "depois": [
+     [
+      "O seu trabalho",
+      "1 000 €"
+     ],
+     [
+      "IVA (23%)",
+      "230 €"
+     ]
+    ]
+   },
+   "de": 6.4
+  },
+  {
+   "clip": 205,
+   "ate": 12.2,
+   "cx": 0.62,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Quase metade não põe nada de lado para impostos.<small>1 003 trabalhadores independentes, Estados Unidos, 2022 (47%)</small>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "escuro": 0.75,
+   "de": 9
+  },
+  {
+   "clip": 4533,
+   "ate": 14.6,
+   "cx": 0.6,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 14,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Depois, falta <b>no dia de o entregar ao Estado.</b>"
+    }
+   ],
+   "de": 12.2
+  },
+  {
+   "clip": 1711,
+   "ate": 17.2,
+   "cx": 0.45,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Recebeu? Ponha logo o IVA de lado.<br><b>Siga a Contas Organizadas.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "de": 14.6
+  }
+ ]
+}
