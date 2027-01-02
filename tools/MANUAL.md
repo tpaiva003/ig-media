@@ -38,6 +38,17 @@ Pedido do Tiago: «várias variações e modelos; o foco é agradar e captar a p
 
 **Música:** o Make não consegue pôr música do Instagram. Nos reels que o Tiago quiser empurrar, publicar à mão com uma música escolhida na app. É a única diferença do IN-003 que ainda não testámos nas outras contas.
 
+### Dado provado (pedido do Tiago, 2/1/2027)
+- Cada reel leva um dado verdadeiro que mostra que aquilo acontece a mais gente. A fonte abre-se antes de escrever: quem, quantos, país, ano e a pergunta exata. Sem fonte boa, vai sem dado.
+- No ecrã, uma só percentagem e a linha da fonte. Tabelas de três linhas não se leem em 3 s. O resto, incluindo o que contraria a história, vai na legenda.
+- Portugal primeiro (Eurostat, INE). Dado estrangeiro diz o país. Um dado dos Estados Unidos sobre impostos atrapalhou o vídeo do IVA: melhor nenhum do que um fraco.
+- O dado entra depois do pior momento, nunca a meio de uma pergunta e da resposta. O dado prova o que mede: «dividiam por igual» não é «calavam-se».
+- Ponte: entre o problema e o pagamento mostra-se a decisão (a Rita quis dizer que não e calou-se). O que é «e se» passa-se num sítio ou numa mesa visivelmente diferente.
+- A pessoa da história aparece até aos 3 s. Modelos de banco só em papel neutro (`papel_neutro`), nunca como enganados ou endividados.
+
+### Teto do banco de imagens (medido a 2/1/2027)
+Quatro rondas, oito espectadores simulados, quatro reels: compreensão 7 a 10, mas realismo entre 5 e 8 e quase sempre abaixo da média de 7. As críticas repetem-se: pessoas e salas que não colam, clips de anúncio, nunca se vê a app. Mais rondas de montagem não resolvem. Não repetir testes até sair uma nota boa: muda-se a imagem. Próximo passo: filmar no telemóvel (`guioes/RA-012.planos-telemovel.md`) e usar o ecrã verdadeiro da app.
+
 ## Antes de desenhar: a história
 1. Uma pessoa, um desejo, um obstáculo, um número. Cada batida liga-se à anterior por "mas" ou "logo". Se a ligação for "e depois", reescrever.
    A pessoa tem nome e aparece na imagem. O que lhe correu mal diz-se na primeira frase ("A Marta gastou 230 € que não eram dela"). Um objeto com frases soltas não é uma história.
