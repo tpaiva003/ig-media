@@ -1,0 +1,45 @@
+{
+ "fixo": {
+  "imagem": "1080x1920, 24 fps, filmagem real com licença ou ecrã verdadeiro da app; a mesma luz e cor no reel inteiro; primeiro fotograma completo",
+  "texto": "uma frase de cada vez; 0,2 s por palavra + 0,4 s; frase principal 66 a 82 px; fonte do dado 41 px; zona segura y 220 a 1570",
+  "som": "só gravações reais do catálogo, 5 ou mais, entre -19 e -13 LUFS, sem silêncio no arranque",
+  "marca": "etiqueta da marca em cima à esquerda, letra e cor da conta"
+ },
+ "contas": {
+  "RA": {"letra": "Space Grotesk", "cor": "#ffb35c", "trato": "tu", "proprios": ["app"]},
+  "CO": {"letra": "Fraunces e Inter", "cor": "#dcc79f", "trato": "você", "proprios": ["app"], "app_max": 0.25},
+  "WO": {"letra": "Space Grotesk", "cor": "#e3c37a", "trato": "vocês", "proprios": ["app"]},
+  "FW": {"letra": "Space Grotesk", "cor": "#8fe0b0", "trato": "tu", "proprios": []},
+  "NV": {"letra": "Space Grotesk", "cor": "#ffb35c", "trato": "tu", "proprios": ["app"]},
+  "SS": {"letra": "Space Grotesk", "cor": "#c6f24e", "trato": "tu", "proprios": ["app"]}
+ },
+ "modelos": {
+  "conta-que-falta":    {"estado": "em uso", "tipo": "historia", "dur": [12, 20], "contas": ["NV", "CO"], "o_que_e": "um painel que soma linha a linha até ao número que dói"},
+  "e-justo":            {"estado": "em uso", "tipo": "historia", "dur": [12, 20], "contas": ["RA"], "o_que_e": "alguém fica a perder à mesa; acaba em pergunta"},
+  "momento":            {"estado": "em uso", "tipo": "historia", "dur": [12, 18], "contas": ["WO"], "o_que_e": "o pior segundo possível, com corte de som; depois o porquê"},
+  "conversa":           {"estado": "em uso", "tipo": "historia", "dur": [10, 18], "contas": ["FW", "RA"], "o_que_e": "mensagens no telemóvel; a última responde à primeira"},
+  "detetive":           {"estado": "em uso", "tipo": "historia", "dur": [12, 20], "contas": ["SS"], "o_que_e": "uma afirmação estranha, alguém vai ver, surpresa"},
+  "pergunta-ao-dinheiro": {"estado": "em uso", "tipo": "historia", "dur": [10, 16], "contas": ["CO", "FW"], "o_que_e": "pergunta direta a quem vê, sem personagem"},
+  "lugar":              {"estado": "em uso", "tipo": "curto", "dur": [8, 15], "contas": ["IN"], "o_que_e": "um sítio do Norte em movimento, uma frase, sem lição"},
+  "sondagem":           {"estado": "a testar", "tipo": "curto", "dur": [8, 13], "contas": ["RA", "FW", "CO", "NV"], "o_que_e": "duas respostas no ecrã; a estatística é a revelação, não uma interrupção"},
+  "dois-lados":         {"estado": "a testar", "tipo": "curto", "dur": [7, 12], "contas": ["WO", "CO", "NV", "RA"], "o_que_e": "ecrã dividido: o que se imagina em cima, o que é verdade em baixo"},
+  "um-plano":           {"estado": "por fazer", "tipo": "curto", "dur": [6, 9], "contas": ["FW", "WO", "RA"], "o_que_e": "um só plano sem cortes e uma frase que muda a meio", "precisa": "filmagem do Tiago no telemóvel"},
+  "prazo":              {"estado": "por fazer", "tipo": "curto", "dur": [7, 11], "contas": ["CO"], "o_que_e": "uma data do calendário fiscal, a quem se aplica e o que fazer até lá", "precisa": "data confirmada no Portal das Finanças e ok do gabinete"},
+  "ecra-unico":         {"estado": "por fazer", "tipo": "curto", "dur": [7, 12], "contas": ["RA", "NV", "WO", "SS"], "o_que_e": "um problema dito numa frase e um só ecrã verdadeiro da app que o resolve", "precisa": "app a correr com conta demo"},
+  "resposta":           {"estado": "por fazer", "tipo": "curto", "dur": [8, 15], "contas": ["RA", "CO", "FW", "WO", "SS", "NV"], "o_que_e": "responde a um comentário ou mensagem que alguém deixou mesmo", "precisa": "um comentário verdadeiro; nunca inventado"},
+  "maos":               {"estado": "por fazer", "tipo": "curto", "dur": [8, 14], "contas": ["SS", "NV", "CO"], "o_que_e": "mãos a fazer uma tarefa do princípio ao fim, vista de cima", "precisa": "filmagem do Tiago no telemóvel"}
+ },
+ "eixos": {
+  "abertura": ["cena", "fala", "pergunta", "numero", "contraste"],
+  "imagem": ["pessoas", "maos-e-objetos", "app", "ecra-dividido", "um-plano"],
+  "fecho": ["pergunta", "frase", "proximo-episodio", "objeto-mudado"],
+  "som": ["mesa", "rua", "escritorio", "festa", "casa", "oficina"]
+ },
+ "regras": {
+  "iguais_max": 2,
+  "mesmo_modelo_seguido": 0,
+  "mesmo_modelo_na_semana": 2,
+  "novos_por_semana": 2,
+  "clip_repetido_entre_reels_dias": 28
+ }
+}

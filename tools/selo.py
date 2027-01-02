@@ -66,12 +66,19 @@ def qualidade(C):
         m=sum(v)/len(v)
         if min(v)<6 or m<7:e.append(f'{k}: {v}, média {m:.1f} (nenhum abaixo de 6, média 7)')
     return e
-MODELOS=('conta-que-falta','e-justo','momento','conversa','detetive','pergunta-ao-dinheiro','lugar')
+FORMATOS=json.loads((H/'formatos.json').read_text());MODELOS=tuple(FORMATOS['modelos'])
 ESTRUTURAS=('MAS/LOGO','ESPINHA','CIRCULO');BATIDAS=('desejo','problema','pior','viragem','desfecho','licao')
-def guiao(g,D):
+def guiao(g,D,curto=False):
     """a história está montada numa estrutura conhecida e as batidas caem no sítio certo"""
     if not g:return ['falta o guião (estrutura, batidas e a quem se envia)']
     e=[];b=g.get('batidas',{})
+    if curto:  # formatos curtos não contam uma história: gancho, resposta e fecho
+        if not str(g.get('partilha','')).strip():e.append('falta dizer a quem se envia e porquê')
+        f=[k for k in('gancho','resposta','fecho') if not isinstance(b.get(k),(int,float))]
+        if f:return e+['faltam batidas: '+', '.join(f)]
+        if b['gancho']!=0 or not b['gancho']<b['resposta']<b['fecho']<D:e.append('batidas fora de ordem')
+        if not .2<=b['resposta']/D<=.75:e.append(f"resposta aos {b['resposta']/D:.0%} do vídeo (entre 20% e 75%)")
+        return e
     if g.get('estrutura') not in ESTRUTURAS:e.append('estrutura desconhecida: '+str(g.get('estrutura')))
     if not str(g.get('partilha','')).strip():e.append('falta dizer a quem se envia e porquê')
     f=[k for k in BATIDAS if not isinstance(b.get(k),(int,float))]
@@ -93,7 +100,7 @@ def origem_imagem(p,h):
     if not mesma(d,h,p):e.append('a prova da imagem é de outra versão do vídeo')
     if d.get('tipo') not in TIPOS:e.append('tipo de imagem desconhecido')
     if d.get('tipo')=='filmagem':
-        D=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout);m=3 if D<=16 else 4  # num reel curto, voltar ao mesmo objeto dá coerência
+        D=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout);m=2 if D<=13 else 3 if D<=16 else 4  # num reel curto, voltar ao mesmo objeto dá coerência
         if len(d.get('clips',[]))<m:e.append(f'menos de {m} clips filmados')
         for c in d.get('clips',[]):
             n=c.get('id','?')
@@ -123,7 +130,7 @@ def um(it):
     if it['composicao'] not in MODELOS and it['composicao']!='filmagem-legenda':e.append('modelo desconhecido: '+str(it['composicao']))
     D=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',it['mp4']],capture_output=True,text=True).stdout)
     if D>20 and not str(it.get('longo','')).strip():e.append(f'{D:.0f} s: acima de 20 s só com razão escrita em «longo» (as pessoas ficam cerca de 6 s)')
-    e+=guiao(it.get('guiao'),D);o,it['_tipo']=origem_imagem(it['mp4'],h);e+=o
+    e+=guiao(it.get('guiao'),D,FORMATOS['modelos'].get(it['composicao'],{}).get('tipo')=='curto');o,it['_tipo']=origem_imagem(it['mp4'],h);e+=o
     r=it.get('revisao')
     if not r:e.append('falta a revisão independente')
     elif not mesma(r,h,it['mp4']):e.append('o vídeo mudou depois da revisão: rever de novo')

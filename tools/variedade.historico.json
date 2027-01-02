@@ -1,0 +1,57 @@
+[
+ {
+  "id": "NV-008",
+  "data": "2027-01-05",
+  "modelo": "conta-que-falta",
+  "abertura": "cena",
+  "imagem": "maos-e-objetos",
+  "fecho": "proximo-episodio",
+  "som": "oficina",
+  "dur": 20,
+  "clips": [
+   774,
+   776,
+   773,
+   771,
+   778,
+   775,
+   4915,
+   3110,
+   39696,
+   44651,
+   777
+  ]
+ },
+ {
+  "id": "CO-022",
+  "data": "2027-01-06",
+  "modelo": "conta-que-falta",
+  "abertura": "cena",
+  "imagem": "pessoas",
+  "fecho": "frase",
+  "som": "escritorio",
+  "dur": 18,
+  "clips": [
+   4805,
+   4830,
+   4672,
+   4533,
+   1711
+  ]
+ },
+ {
+  "id": "RA-012",
+  "data": "2027-01-07",
+  "modelo": "e-justo",
+  "abertura": "cena",
+  "imagem": "app",
+  "fecho": "pergunta",
+  "som": "mesa",
+  "dur": 17,
+  "clips": [
+   12135,
+   22734,
+   12134
+  ]
+ }
+]
