@@ -66,12 +66,12 @@
    "molhado": 0.25
   },
   {
-   "som": "moedas_mao",
+   "som": "escrever",
    "t": 6.95,
    "pico": -8,
    "sala": "acustica_quarto",
    "molhado": 0.25,
-   "dur": 2.2,
+   "dur": 2.1,
    "golpe": false
   },
   {

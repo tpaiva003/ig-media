@@ -46,8 +46,8 @@
    "cara": false
   },
   {
-   "id": 18263,
-   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-man-counting-coins-close-up-view-18263/",
+   "id": 42655,
+   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
    "autor": "Mixkit (Envato)",
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
@@ -140,14 +140,14 @@
    "de": 4.6
   },
   {
-   "clip": 18263,
+   "clip": 42655,
    "ate": 9.2,
-   "cx": 0.5,
+   "cx": 0.55,
    "zoom": [
     1,
     1.06
    ],
-   "in": 1,
+   "in": 0.5,
    "textos": [
     {
      "t": 0,
@@ -155,15 +155,6 @@
      "x": "Devolveu tudo. E passou a guardar <b>25 € por mês.</b>"
     }
    ],
-   "desfoque": 6,
-   "cor": {
-    "preto": 0.05,
-    "branco": 0.95,
-    "sat": 0.8,
-    "gama": 1.1,
-    "b": 1.06,
-    "r": 0.93
-   },
    "de": 6.8
   },
   {
