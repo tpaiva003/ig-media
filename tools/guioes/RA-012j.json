@@ -1,0 +1,307 @@
+{
+ "id": "RA-012",
+ "versao": "j (com dado provado e ponte na história)",
+ "modelo": "e-justo",
+ "dur": 19.4,
+ "marca": {
+  "texto": "<b>Rachar</b> · app de dividir contas",
+  "acento": "#ffb35c"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.7,
+   "problema": 4.7,
+   "pior": 7.1,
+   "viragem": 14.2,
+   "desfecho": 16.8,
+   "licao": 18
+  },
+  "partilha": "ao grupo dos jantares, para picar quem pede sempre o vinho caro"
+ },
+ "clips": [
+  {
+   "id": 2433,
+   "fonte": "https://mixkit.co/free-stock-video/fork-in-fettuccine-2433/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 2439,
+   "fonte": "https://mixkit.co/free-stock-video/cutting-a-pork-chop-2439/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 12134,
+   "fonte": "https://mixkit.co/free-stock-video/friends-dinner-at-home-12134/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 12135,
+   "fonte": "https://mixkit.co/free-stock-video/friends-meeting-12135/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 22734,
+   "fonte": "https://mixkit.co/free-stock-video/pouring-red-wine-from-a-bottle-very-close-view-22734/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 2433,
+   "ate": 2.7,
+   "cx": 0.47,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A Rita comeu uma massa de 9 €.<br><b>Pagou 25 €.</b>"
+    }
+   ],
+   "de": 0
+  },
+  {
+   "clip": 2439,
+   "ate": 3.7,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.03
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Os três amigos pediram carne..."
+    }
+   ],
+   "de": 2.7
+  },
+  {
+   "clip": 22734,
+   "ate": 4.7,
+   "cx": 0.52,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "...e vinho."
+    }
+   ],
+   "de": 3.7
+  },
+  {
+   "clip": 12134,
+   "ate": 7.1,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "E veio a pergunta do costume."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 322,
+    "quem": "Amiga",
+    "x": "O jantar ficou em 100 €.<br>Dividimos por quatro?"
+   },
+   "de": 4.7
+  },
+  {
+   "clip": 12135,
+   "ate": 9.3,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5.7,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A Rita quis dizer que não.<br><b>E calou&#8209;se.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "de": 7.1
+  },
+  {
+   "clip": 2439,
+   "ate": 11.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pagou <b>16 € do jantar dos outros.</b>"
+    }
+   ],
+   "escuro": 0.62,
+   "de": 9.3
+  },
+  {
+   "clip": 12134,
+   "ate": 14.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Mesmo comendo muito menos, <b>4 em cada 10 dividiam por igual.</b><small>YouGov, 7 144 adultos, Grã&#8209;Bretanha, 2026</small>"
+    }
+   ],
+   "desfoque": 3,
+   "escuro": 0.55,
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "de": 11.2
+  },
+  {
+   "clip": 12135,
+   "ate": 16.8,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.05,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "E se dissesse logo,<br><b>antes de pedirem?</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "balao": {
+    "t": 0.1,
+    "lado": "d",
+    "y": 322,
+    "quem": "Rita",
+    "x": "Hoje cada um paga<br>o seu, pode ser?"
+   },
+   "de": 14.2
+  },
+  {
+   "clip": 12134,
+   "ate": 19.4,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Resolvia&#8209;se numa frase.<br>E tu, dizias? <b>Segue o Rachar.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "balao": {
+    "t": 0.15,
+    "lado": "e",
+    "y": 322,
+    "quem": "Amiga",
+    "x": "Claro!"
+   },
+   "de": 16.8
+  }
+ ]
+}
