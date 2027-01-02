@@ -208,10 +208,11 @@
     "CO"
    ],
    "o_que_e": "uma data do calendário fiscal, a quem se aplica e o que fazer até lá",
-   "precisa": "data confirmada no Portal das Finanças e ok do gabinete"
+   "precisa": "data confirmada no Portal das Finanças e ok do gabinete",
+   "piloto": "CO-023a, 2/1/2027: revisor aprova (7 e 7); espectadores compreensão 7 e 7, vontade 5 e 5, realismo 5 e 5. Depois do teste o texto passou a «Declare à Segurança Social o que recebeu de outubro a dezembro»: falta montar e rever. Publicar até 20 de janeiro, com ok do gabinete e, se possível, com os planos 7 e 9 do plano de filmagem"
   },
   "ecra-unico": {
-   "estado": "por fazer",
+   "estado": "a testar",
    "tipo": "curto",
    "dur": [
     7,
@@ -220,11 +221,10 @@
    "contas": [
     "RA",
     "NV",
-    "WO",
-    "SS"
+    "WO"
    ],
    "o_que_e": "um problema dito numa frase e um só ecrã verdadeiro da app que o resolve",
-   "precisa": "app a correr com conta demo"
+   "precisa": "conta demo com dados inventados. Confirmado a 2/1/2027 que Rachar, portal da CO, O Nervo e WeddingOS correm localmente sem tocar em dados reais. Falta Sem Suor, que não tem app conhecida"
   },
   "resposta": {
    "estado": "a testar",
@@ -239,11 +239,21 @@
     "FW",
     "WO",
     "SS",
-    "NV"
+    "NV",
+    "IN"
    ],
    "o_que_e": "responde a um comentário ou mensagem que alguém deixou mesmo",
    "precisa": "um comentário verdadeiro; nunca inventado",
-   "piloto": "RA-014a, 2/1/2027: não passou (vontade 6 e 5, realismo 5 e 4). O comentário prende; falta mesa com pessoas em vez de planos de comida"
+   "piloto": "RA-014a, 2/1/2027: não passou (vontade 6 e 5, realismo 5 e 4). O comentário prende; falta mesa com pessoas em vez de planos de comida",
+   "banco": [
+    "IN (reel da condução em Gaia): gozam com a estrada estragada e dizem que é realista; é o comentário com mais gostos",
+    "IN: perguntam se o jogo tem GNR",
+    "IN: reparam que o carro vai a 50 km/h em segunda",
+    "RA (post de outra página sobre dividir a conta, público, sem nomes): não bebe, pediu para pagar só o seu e deixaram de a convidar",
+    "RA: escolhia o prato mais barato por respeito ao grupo e os outros não",
+    "RA: alguém avisa a mesa de que uma pessoa só comeu sopa"
+   ],
+   "regra": "comentário de outra pessoa: resumir, sem nome, sem imagem do perfil e a dizer que é resumo. Os comentários nas contas CO, FW, WO, SS e NV são zero até hoje"
   },
   "maos": {
    "estado": "por fazer",
