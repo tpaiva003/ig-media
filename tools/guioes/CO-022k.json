@@ -46,14 +46,6 @@
    "cara": false
   },
   {
-   "id": 2847,
-   "fonte": "https://mixkit.co/free-stock-video/marking-the-calendar-2847/",
-   "autor": "Mixkit (Envato)",
-   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
-   "ia": false,
-   "cara": false
-  },
-  {
    "id": 4533,
    "fonte": "https://mixkit.co/free-stock-video/woman-doing-accounts-on-a-calculator-4533/",
    "autor": "Mixkit (Envato)",
@@ -151,22 +143,37 @@
    "de": 4.6
   },
   {
-   "clip": 2847,
+   "clip": 1711,
    "ate": 9.6,
-   "cx": 0.5,
+   "cx": 0.55,
    "zoom": [
     1,
     1.06
    ],
-   "in": 0.5,
+   "in": 5,
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "Chegou o dia <b>de pagar o IVA.</b><small>Regime trimestral: até ao dia 25 do 2.º mês depois do trimestre</small>"
+     "x": "Chegou o dia de pagar <b>o IVA do trimestre.</b>"
     }
    ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.9,
+    "r": 1.08
+   },
    "sombra_baixo": 1,
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 430,
+    "quem": "Calendário",
+    "x": "25 de fevereiro<br>Pagar o IVA: 230 €"
+   },
    "de": 6.8
   },
   {
@@ -216,9 +223,9 @@
    "de": 9.6
   },
   {
-   "clip": 1711,
+   "clip": 1781,
    "ate": 15,
-   "cx": 0.55,
+   "cx": 0.5,
    "zoom": [
     1,
     1.06
@@ -231,14 +238,6 @@
      "x": "Os 230 € do IVA <b>nunca foram dele.</b> Eram do Estado."
     }
    ],
-   "cor": {
-    "preto": 0.02,
-    "branco": 0.95,
-    "sat": 1.1,
-    "gama": 0.9,
-    "b": 0.9,
-    "r": 1.08
-   },
    "sombra_baixo": 1,
    "de": 12.4
   },

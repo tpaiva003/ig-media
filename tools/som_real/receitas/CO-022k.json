@@ -50,19 +50,12 @@
    "molhado": 0.25
   },
   {
-   "som": "pagina1",
-   "t": 6.9,
-   "pico": -10,
-   "sala": "acustica_quarto",
-   "molhado": 0.25
-  },
-  {
-   "som": "escrever",
-   "t": 7.6,
+   "som": "telemovel_vibra",
+   "t": 6.95,
    "pico": -9,
    "sala": "acustica_quarto",
    "molhado": 0.25,
-   "dur": 1.4,
+   "dur": 0.6,
    "golpe": false
   },
   {
@@ -90,12 +83,13 @@
    "molhado": 0.25
   },
   {
-   "som": "telemovel_vibra",
-   "t": 12.5,
+   "som": "teclado",
+   "t": 12.6,
    "pico": -13,
    "sala": "acustica_quarto",
    "molhado": 0.25,
-   "dur": 0.5,
+   "de": 5,
+   "dur": 1.8,
    "golpe": false
   },
   {
