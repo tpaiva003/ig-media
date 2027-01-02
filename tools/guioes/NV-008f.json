@@ -1,7 +1,7 @@
 {
  "id": "NV-008",
- "versao": "j (cada custo com a sua imagem, painel da soma)",
- "dur": 25.6,
+ "versao": "k (entrega no preço, horas na soma)",
+ "dur": 26.6,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
   "acento": "#ffe24a"
@@ -20,10 +20,10 @@
    "gancho": 0,
    "desejo": 2.3,
    "problema": 4.1,
-   "pior": 8.6,
-   "viragem": 10.2,
-   "desfecho": 15.5,
-   "licao": 20.7
+   "pior": 7.9,
+   "viragem": 10.1,
+   "desfecho": 16.3,
+   "licao": 21.9
   },
   "partilha": "a um amigo que trabalha por conta própria e faz preços a olho"
  },
@@ -115,6 +115,14 @@
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
    "cara": false
+  },
+  {
+   "id": 777,
+   "fonte": "https://mixkit.co/free-stock-video/drilling-holes-into-wood-777/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-01",
+   "ia": false,
+   "cara": false
   }
  ],
  "planos": [
@@ -174,7 +182,7 @@
   {
    "clip": 778,
    "de": 4.1,
-   "ate": 6.3,
+   "ate": 6.0,
    "in": 0.6,
    "cx": 0.512,
    "cy": 0.616,
@@ -187,14 +195,40 @@
     {
      "t": 0,
      "c": "",
-     "x": "Pediu 130 €. Pensou:<br><b>«Ganho 30 €.»</b>"
+     "x": "Pediu <b>130 €</b>, com entrega."
+    }
+   ]
+  },
+  {
+   "clip": 773,
+   "de": 6.0,
+   "ate": 7.9,
+   "in": 4.6,
+   "cx": 0.66,
+   "zoom": [
+    1,
+    1.04
+   ],
+   "cor": {
+    "preto": 0.1,
+    "branco": 0.97,
+    "sat": 1.08,
+    "gama": 1.05,
+    "b": 1.1,
+    "r": 1.0
+   },
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pensou: <b>«Ganho 30 €.»</b>"
     }
    ]
   },
   {
    "clip": 4915,
-   "de": 6.3,
-   "ate": 8.6,
+   "de": 7.9,
+   "ate": 10.1,
    "in": 0.3,
    "cx": 0.5,
    "zoom": [
@@ -212,53 +246,20 @@
     "lado": "e",
     "y": 470,
     "quem": "Cliente",
-    "x": "Fico com a mesa!<br>Entrega cá em casa?"
+    "x": "Fico com a mesa!<br>Quando é a entrega?"
    },
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "Uma cliente quis logo."
-    }
-   ]
-  },
-  {
-   "clip": 773,
-   "de": 8.6,
-   "ate": 10.2,
-   "in": 4.6,
-   "cx": 0.66,
-   "zoom": [
-    1,
-    1.04
-   ],
-   "cor": {
-    "preto": 0.1,
-    "branco": 0.97,
-    "sat": 1.08,
-    "gama": 1.05,
-    "b": 1.1,
-    "r": 1.0
-   },
-   "balao": {
-    "t": 0.1,
-    "lado": "d",
-    "y": 640,
-    "quem": "Nuno",
-    "x": "Combinado!"
-   },
-   "textos": [
-    {
-     "t": 0,
-     "c": "",
-     "x": "Negócio fechado."
+     "x": "E vendeu-a logo."
     }
    ]
   },
   {
    "clip": 39696,
-   "de": 10.2,
-   "ate": 11.9,
+   "de": 10.1,
+   "ate": 12.1,
    "in": 6,
    "cx": 0.6,
    "zoom": [
@@ -291,10 +292,10 @@
   },
   {
    "clip": 44651,
-   "de": 11.9,
-   "ate": 13.6,
+   "de": 12.1,
+   "ate": 14.1,
    "in": 3,
-   "cx": 0.42,
+   "cx": 0.47,
    "zoom": [
     1,
     1.07
@@ -329,14 +330,15 @@
     {
      "t": 0,
      "c": "",
-     "x": "Faltava a viagem."
+     "x": "Faltava o transporte."
     }
-   ]
+   ],
+   "sem_amarelo": 1
   },
   {
    "clip": 776,
-   "de": 13.6,
-   "ate": 15.3,
+   "de": 14.1,
+   "ate": 16.1,
    "in": 4.5,
    "cx": 0.72,
    "zoom": [
@@ -386,8 +388,8 @@
   },
   {
    "clip": 3110,
-   "de": 15.3,
-   "ate": 18.2,
+   "de": 16.1,
+   "ate": 19.0,
    "in": 9.3,
    "cx": 0.555,
    "cx_fim": 0.46,
@@ -448,36 +450,76 @@
    ]
   },
   {
-   "clip": 28886,
-   "de": 18.2,
-   "ate": 20.7,
-   "in": 1,
-   "cx": 0.42,
-   "cy": 0.5,
+   "clip": 777,
+   "in": 3,
+   "cx": 0.5,
    "zoom": [
     1,
     1.06
    ],
    "cor": {
-    "preto": 0.02,
-    "branco": 1.05,
-    "sat": 1.0,
-    "r": 1.05,
-    "b": 0.9
+    "preto": 0.05,
+    "branco": 0.9,
+    "sat": 1.1,
+    "gama": 0.95
    },
-   "sombra_topo": 0.2,
+   "conta": {
+    "t": 0.25,
+    "antes": [
+     [
+      "Madeira",
+      "100 €"
+     ],
+     [
+      "Transporte",
+      "20 €"
+     ],
+     [
+      "Lixas e verniz",
+      "15 €"
+     ],
+     [
+      "Total",
+      "135 €"
+     ]
+    ],
+    "depois": [
+     [
+      "Madeira",
+      "100 €"
+     ],
+     [
+      "Transporte",
+      "20 €"
+     ],
+     [
+      "Lixas e verniz",
+      "15 €"
+     ],
+     [
+      "Total",
+      "135 €"
+     ],
+     [
+      "10 horas de trabalho",
+      "0 €"
+     ]
+    ]
+   },
    "textos": [
     {
      "t": 0,
      "c": "",
      "x": "E trabalhou <b>10 horas de graça.</b>"
     }
-   ]
+   ],
+   "de": 19.0,
+   "ate": 21.9
   },
   {
    "clip": 778,
-   "de": 20.7,
-   "ate": 23.0,
+   "de": 21.9,
+   "ate": 24.1,
    "in": 12.3,
    "cx": 0.512,
    "cy": 0.616,
@@ -496,8 +538,8 @@
   },
   {
    "clip": 773,
-   "de": 23.0,
-   "ate": 25.6,
+   "de": 24.1,
+   "ate": 26.6,
    "in": 11.3,
    "cx": 0.6,
    "cy": 0.5,

@@ -73,6 +73,8 @@ def main():
         if so is not None and not any(k<=x<k+n for x in so):k+=n;continue
         for j,bruto in enumerate(plano(p,pasta)):
             t=k/FPS;d=j/FPS;f=cor(bruto.astype(np.float32),{**g.get('cor',{}),**p.get('cor',{})})
+            if p.get('sem_amarelo'):  # linhas de estrada amarelas não existem cá: passam a brancas
+                hs=cv2.cvtColor(np.clip(f,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV);mk=cv2.GaussianBlur(((hs[...,0]>12)&(hs[...,0]<42)&(hs[...,1]>45)).astype(np.float32),(0,0),2)[...,None];cz_=f.max(2,keepdims=True);f=f*(1-mk)+cz_*mk
             if p.get('quadro') or p.get('etiqueta'):
                 cz=cv2.resize(cv2.cvtColor(bruto,cv2.COLOR_BGR2GRAY),(W//2,A//2));
                 if ac is not None:
