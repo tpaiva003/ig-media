@@ -30,14 +30,6 @@
  },
  "clips": [
   {
-   "id": 2847,
-   "fonte": "https://mixkit.co/free-stock-video/marking-the-calendar-2847/",
-   "autor": "Mixkit (Envato)",
-   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
-   "ia": false,
-   "cara": false
-  },
-  {
    "id": 4716,
    "fonte": "https://mixkit.co/free-stock-video/mechanic-repairing-a-car-engine-4716/",
    "autor": "Mixkit (Envato)",
@@ -48,6 +40,14 @@
   {
    "id": 4915,
    "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 18263,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-man-counting-coins-close-up-view-18263/",
    "autor": "Mixkit (Envato)",
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
@@ -140,14 +140,14 @@
    "de": 4.6
   },
   {
-   "clip": 2847,
+   "clip": 18263,
    "ate": 9.2,
-   "cx": 0.57,
+   "cx": 0.5,
    "zoom": [
     1,
-    1.04
+    1.06
    ],
-   "in": 0.6,
+   "in": 1,
    "textos": [
     {
      "t": 0,
@@ -155,15 +155,14 @@
      "x": "Devolveu tudo. E passou a guardar <b>25 € por mês.</b>"
     }
    ],
-   "base": 1.6,
-   "cy": 0.69,
+   "desfoque": 6,
    "cor": {
-    "preto": 0.03,
-    "branco": 1.05,
-    "sat": 1.0,
-    "gama": 1.25,
-    "b": 0.97,
-    "r": 1.02
+    "preto": 0.05,
+    "branco": 0.95,
+    "sat": 0.8,
+    "gama": 1.1,
+    "b": 1.06,
+    "r": 0.93
    },
    "de": 6.8
   },
@@ -198,7 +197,7 @@
     {
      "t": 0,
      "c": "p",
-     "x": "Desta vez, <b>a mensagem foi outra.</b><br>Segue o Financial Wellness Club."
+     "x": "Desta vez, foi outra mensagem.<br><b>Segue o Financial Wellness Club.</b>"
     }
    ],
    "cor": {
@@ -214,7 +213,7 @@
     "lado": "d",
     "y": 430,
     "quem": "Ana",
-    "x": "Mana, desta vez<br>paguei eu."
+    "x": "O carro avariou outra vez.<br>Mas já paguei eu."
    },
    "de": 11.4
   }

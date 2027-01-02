@@ -66,19 +66,13 @@
    "molhado": 0.25
   },
   {
-   "som": "lapis_madeira",
-   "t": 7.3,
-   "pico": -9,
+   "som": "moedas_mao",
+   "t": 6.95,
+   "pico": -8,
    "sala": "acustica_quarto",
    "molhado": 0.25,
+   "dur": 2.2,
    "golpe": false
-  },
-  {
-   "som": "moedas1",
-   "t": 8.4,
-   "pico": -12,
-   "sala": "acustica_quarto",
-   "molhado": 0.25
   },
   {
    "som": "rua",

@@ -112,7 +112,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Avisou-os da cabine."
+     "x": "Avisou os noivos."
     }
    ],
    "balao": {
@@ -140,6 +140,7 @@
      "x": "E eles tinham assinado <b>sem ler essa linha.</b>"
     }
    ],
+   "papel": 1,
    "de": 7
   },
   {
@@ -155,7 +156,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Mais duas horas? <b>Pedem&#8209;se e pagam&#8209;se antes.</b>"
+     "x": "E as horas extra?<br><b>Pedem&#8209;se e pagam&#8209;se antes.</b>"
     }
    ],
    "de": 9.4
@@ -176,6 +177,7 @@
      "x": "Antes de assinar, perguntem:<br><b>«A que horas acaba?»</b>"
     }
    ],
+   "papel": 1,
    "de": 11.9
   },
   {

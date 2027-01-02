@@ -54,16 +54,8 @@
    "cara": false
   },
   {
-   "id": 41165,
-   "fonte": "https://mixkit.co/free-stock-video/man-answering-a-whatsapp-41165/",
-   "autor": "Mixkit (Envato)",
-   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
-   "ia": false,
-   "cara": false
-  },
-  {
-   "id": 42655,
-   "fonte": "https://mixkit.co/free-stock-video/a-woman-writing-in-her-spiral-notebook-42655/",
+   "id": 4915,
+   "fonte": "https://mixkit.co/free-stock-video/hands-of-a-person-typing-on-a-cell-phone-4915/",
    "autor": "Mixkit (Envato)",
    "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
    "ia": false,
@@ -72,14 +64,14 @@
  ],
  "planos": [
   {
-   "clip": 41165,
+   "clip": 4915,
    "ate": 2.6,
-   "cx": 0.33,
+   "cx": 0.5,
    "zoom": [
     1,
     1.06
    ],
-   "in": 12,
+   "in": 2.4,
    "textos": [
     {
      "t": 0,
@@ -87,6 +79,7 @@
      "x": "Quanto deste dinheiro <b>é seu?</b>"
     }
    ],
+   "espelho": 1,
    "cor": {
     "preto": 0.03,
     "branco": 0.92,
@@ -117,7 +110,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Fez um trabalho, passou fatura com IVA e o cliente pagou."
+     "x": "Passou fatura com IVA e o cliente pagou."
     }
    ],
    "de": 2.6
@@ -224,14 +217,14 @@
    "de": 11.4
   },
   {
-   "clip": 42655,
+   "clip": 4533,
    "ate": 16.2,
-   "cx": 0.55,
+   "cx": 0.58,
    "zoom": [
     1,
     1.06
    ],
-   "in": 0.5,
+   "in": 17.5,
    "textos": [
     {
      "t": 0,

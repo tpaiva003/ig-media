@@ -10,8 +10,8 @@ FT=H.parent/'reels'/'fonts'
 CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-normal.woff2);font-weight:700}}@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-500-normal.woff2);font-weight:500}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-400-normal.woff2);font-weight:400}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-600-normal.woff2);font-weight:600}}@font-face{{font-family:M;src:url(file://{H}/fontes/caveat-latin-700-normal.woff2)}}
 *{{box-sizing:border-box}}html,body{{margin:0;width:{W}px;height:{A}px;background:transparent;overflow:hidden}}
 .t{{position:absolute;left:84px;right:118px;top:1130px;height:400px;display:flex;flex-direction:column;justify-content:flex-end;font:700 82px/1.1 T;letter-spacing:-.02em;color:#fff;text-wrap:balance;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 40px rgba(0,0,0,.75)}}.t b{{color:var(--ac)}}.t.p{{font-size:66px}}.t.a{{top:400px;justify-content:flex-start}}
-.m{{position:absolute;left:84px;top:236px;font:500 33px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
-.b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 31px/1 I;opacity:.62;margin-bottom:12px}}
+.m{{position:absolute;left:84px;top:236px;font:500 40px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
+.b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 37px/1 I;opacity:.7;margin-bottom:12px}}
 .b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px;font-size:61px;max-width:860px}}
 .et{{position:absolute;background:#fffaf0;color:#2b2622;font:700 var(--s,120px)/1 M;padding:18px 62px 26px 40px;border-radius:6px;box-shadow:-3px 5px 5px rgba(30,15,0,.55),-10px 16px 26px rgba(30,15,0,.5);white-space:pre}}.et s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.et b{{color:#c8321f}}.k{{position:absolute;left:84px;right:118px;top:330px;background:rgba(16,14,11,.80);border-radius:30px;padding:14px 40px;color:#fff;font:500 50px/1 I;box-shadow:0 20px 60px rgba(0,0,0,.35)}}.k div{{display:flex;justify-content:space-between;padding:25px 0;border-top:2px solid rgba(255,255,255,.14)}}.k div:first-child{{border:0}}.k span:last-child{{font-weight:600;font-variant-numeric:tabular-nums}}.k .n{{color:var(--ac)}}.k .tt{{font:700 62px/1 T;border-top:4px solid var(--ac);color:var(--ac)}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 18%,transparent 54%,rgba(0,0,0,.56) 84%)}}"""
 def camadas(g):
@@ -63,6 +63,12 @@ def plano(p,pasta):
         if len(b)<W*A*3:raise SystemExit(f"clip {p['clip']} acabou antes do fim do plano")
         yield np.frombuffer(b,np.uint8).reshape(A,W,3)
     P.stdout.close();P.wait()
+def parado(q,p):
+    """com `parado`, fica no primeiro fotograma (time-lapses em que as pessoas saltam de sítio)"""
+    um=None
+    for f in q:
+        um=f if um is None else um
+        yield um if p.get('parado') else f
 def main():
     g=json.load(open(sys.argv[1]));pasta,out=sys.argv[2],sys.argv[3];C=camadas(g);so=None
     if '--frames' in sys.argv:k=sys.argv.index('--frames');so=[round(float(x)*FPS) for x in sys.argv[k+1].split(',')];fd=pathlib.Path(sys.argv[k+2]);fd.mkdir(exist_ok=True,parents=True)
@@ -71,7 +77,7 @@ def main():
     for i,p in enumerate(g['planos']):
         ac=None;M=np.eye(3);n=round(p['ate']*FPS)-round(p['de']*FPS)
         if so is not None and not any(k<=x<k+n for x in so):k+=n;continue
-        for j,bruto in enumerate(plano(p,pasta)):
+        for j,bruto in enumerate(parado(plano(p,pasta),p)):
             t=k/FPS;d=j/FPS;f=cor(bruto.astype(np.float32),{**g.get('cor',{}),**p.get('cor',{})})
             if p.get('sem_amarelo'):  # linhas de estrada amarelas não existem cá: passam a brancas
                 hs=cv2.cvtColor(np.clip(f,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV);mk=cv2.GaussianBlur(((hs[...,0]>12)&(hs[...,0]<42)&(hs[...,1]>45)).astype(np.float32),(0,0),2)[...,None];cz_=f.max(2,keepdims=True);f=f*(1-mk)+cz_*mk
@@ -92,6 +98,8 @@ def main():
                 if z['t']<=d<fim:
                     r=1 if z['t']==0 or z.get('fixo') else sai((d-z['t'])/.18);o=cv2.warpAffine(C[f'e{i}.{q}'],M[:2],(W,A),flags=cv2.INTER_LINEAR);f=por(f,o,r,-60*(1-r))
             za,zb=p.get('zoom',[1,1.05]);z=za+(zb-za)*j/max(n-1,1);Z=cv2.getRotationMatrix2D((W*p.get('fx',.5),A*p.get('fy',.5)),0,z);f=cv2.warpAffine(f,Z,(W,A),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+            if p.get('papel'):  # contrato em língua estrangeira: o papel fica ilegível, a mão e a caneta ficam nítidas
+                b_=cv2.GaussianBlur(f,(0,0),11);hs=cv2.cvtColor(np.clip(b_,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV);mk=cv2.GaussianBlur(((hs[...,2]>135)&(hs[...,1]<62)).astype(np.float32),(0,0),7)[...,None];f=f*(1-mk)+b_*mk
             if p.get('desfoque'):f=cv2.GaussianBlur(f,(0,0),p['desfoque'])  # fundo fora de foco: caras de quem passa não se reconhecem
             if p.get('escuro'):f*=p['escuro']
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)

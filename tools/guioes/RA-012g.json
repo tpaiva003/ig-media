@@ -125,7 +125,7 @@
     1,
     1.06
    ],
-   "in": 11,
+   "in": 12,
    "textos": [
     {
      "t": 0,
@@ -133,7 +133,8 @@
      "x": "A conta veio toda junta."
     }
    ],
-   "desfoque": 5,
+   "desfoque": 3,
+   "parado": 1,
    "balao": {
     "t": 0.1,
     "lado": "e",
@@ -174,7 +175,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Ia pagar <b>16 € do jantar dos outros.</b>"
+     "x": "Eram <b>16 € do jantar dos outros.</b>"
     }
    ],
    "de": 9.3
@@ -202,10 +203,10 @@
    "ate": 15.4,
    "cx": 0.62,
    "zoom": [
-    1,
-    1.06
+    1.06,
+    1.14
    ],
-   "in": 8,
+   "in": 11,
    "textos": [
     {
      "t": 0,
@@ -213,7 +214,8 @@
      "x": "Tu dizias alguma coisa?<br><b>Segue o Rachar.</b>"
     }
    ],
-   "desfoque": 5,
+   "desfoque": 3,
+   "parado": 1,
    "de": 12.9
   }
  ]
