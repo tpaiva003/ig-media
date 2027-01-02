@@ -158,10 +158,10 @@
     1.06
    ],
    "cor": {
-    "preto": 0.0,
-    "branco": 0.8,
+    "preto": 0.01,
+    "branco": 0.92,
     "sat": 1.1,
-    "gama": 0.75
+    "gama": 0.8
    },
    "textos": [
     {
@@ -212,7 +212,7 @@
     "lado": "e",
     "y": 470,
     "quem": "Cliente",
-    "x": "Adorei a mesa, fico com ela!<br>Entrega cá em casa?"
+    "x": "Fico com a mesa!<br>Entrega cá em casa?"
    },
    "textos": [
     {
@@ -259,17 +259,17 @@
    "clip": 39696,
    "de": 10.2,
    "ate": 11.9,
-   "in": 6.5,
-   "cx": 0.72,
+   "in": 6,
+   "cx": 0.6,
    "zoom": [
-    1.06,
-    1
+    1.12,
+    1.04
    ],
    "cor": {
-    "preto": 0.0,
-    "branco": 0.8,
+    "preto": 0.01,
+    "branco": 0.92,
     "sat": 1.1,
-    "gama": 0.75
+    "gama": 0.8
    },
    "conta": {
     "t": 0.15,
