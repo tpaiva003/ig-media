@@ -1,0 +1,192 @@
+{
+ "id": "RA-012k",
+ "dur": 20,
+ "camadas": [
+  {
+   "som": "pessoas_a_comer",
+   "t": 0,
+   "dur": 20,
+   "nivel": -31,
+   "ciclo": 1,
+   "curva": [
+    [
+     0,
+     0
+    ],
+    [
+     10.6,
+     0
+    ],
+    [
+     10.9,
+     -9
+    ],
+    [
+     18.1,
+     -9
+    ],
+    [
+     18.4,
+     0
+    ]
+   ]
+  },
+  {
+   "som": "burburinho",
+   "t": 0,
+   "dur": 20,
+   "nivel": -34,
+   "ciclo": 1,
+   "curva": [
+    [
+     0,
+     0
+    ],
+    [
+     5.2,
+     0
+    ],
+    [
+     5.5,
+     -12
+    ],
+    [
+     7.9,
+     -12
+    ],
+    [
+     10.9,
+     -8
+    ],
+    [
+     18.1,
+     -8
+    ],
+    [
+     18.4,
+     0
+    ]
+   ]
+  },
+  {
+   "som": "garfo",
+   "t": 0.1,
+   "pico": -7,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "golpe": false,
+   "dur": 1.6
+  },
+  {
+   "som": "moedas1",
+   "t": 1.5,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "copos",
+   "t": 2.7,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.9
+  },
+  {
+   "som": "impressora_talao",
+   "t": 3.5,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.9,
+   "golpe": false
+  },
+  {
+   "som": "suspiro",
+   "t": 5.5,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "moedas2",
+   "t": 6.7,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "cortar_no_prato",
+   "t": 8,
+   "pico": -10,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 7,
+   "dur": 1.6,
+   "golpe": false
+  },
+  {
+   "som": "copos",
+   "t": 10.75,
+   "pico": -13,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 1
+  },
+  {
+   "som": "teclado",
+   "t": 11.2,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 1.5,
+   "golpe": false
+  },
+  {
+   "som": "trinco",
+   "t": 13.2,
+   "pico": -15,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "trinco",
+   "t": 14.9,
+   "pico": -15,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "trinco",
+   "t": 15.95,
+   "pico": -14,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "moedas1",
+   "t": 16.5,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "risinho",
+   "t": 18.4,
+   "pico": -13,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "copos",
+   "t": 19,
+   "pico": -11,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "de": 2,
+   "dur": 0.9
+  }
+ ]
+}

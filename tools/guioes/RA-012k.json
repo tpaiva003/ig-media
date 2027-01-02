@@ -1,0 +1,311 @@
+{
+ "id": "RA-012",
+ "versao": "k (app verdadeira no Rachar, prazo legal na Contas Organizadas)",
+ "modelo": "e-justo",
+ "dur": 20,
+ "marca": {
+  "texto": "<b>Rachar</b> · app de dividir contas",
+  "acento": "#ffb35c"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 5.2,
+   "pior": 7.9,
+   "viragem": 10.7,
+   "desfecho": 16.4,
+   "licao": 18.2
+  },
+  "partilha": "ao grupo dos jantares, para picar quem pede sempre o vinho caro"
+ },
+ "clips": [
+  {
+   "id": 2439,
+   "fonte": "https://mixkit.co/free-stock-video/cutting-a-pork-chop-2439/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 12134,
+   "fonte": "https://mixkit.co/free-stock-video/friends-dinner-at-home-12134/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 12135,
+   "fonte": "https://mixkit.co/free-stock-video/friends-meeting-12135/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 22734,
+   "fonte": "https://mixkit.co/free-stock-video/pouring-red-wine-from-a-bottle-very-close-view-22734/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": "app-rachar",
+   "fonte": "https://rachar.pt",
+   "autor": "Gravação própria da app, conta demo com dados inventados",
+   "licenca": "Produto do Tiago",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 12135,
+   "ate": 2.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.05,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "A Rita comeu uma massa de 9 €.<br><b>Pagou 25 €.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "de": 0
+  },
+  {
+   "clip": 12134,
+   "ate": 5.2,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Os outros pediram carne e vinho."
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "balao": {
+    "t": 0.1,
+    "lado": "e",
+    "y": 322,
+    "quem": "Amiga",
+    "x": "O jantar ficou em 100 €.<br>Dividimos por quatro?"
+   },
+   "de": 2.6
+  },
+  {
+   "clip": 12135,
+   "ate": 7.9,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Calou&#8209;se. E pagou <b>16 € do jantar dos outros.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "de": 5.2
+  },
+  {
+   "clip": 2439,
+   "ate": 10.7,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Mesmo comendo muito menos, <b>4 em cada 10 dividiam por igual.</b><small>YouGov, 7 144 adultos, Grã&#8209;Bretanha, 2026</small>"
+    }
+   ],
+   "desfoque": 3,
+   "escuro": 0.55,
+   "de": 7.9
+  },
+  {
+   "clip": 22734,
+   "ate": 13,
+   "cx": 0.52,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "a",
+     "x": "No jantar seguinte,<br><b>abriu o Rachar.</b>"
+    }
+   ],
+   "desfoque": 14,
+   "escuro": 0.6,
+   "app": {
+    "clip": "app-rachar",
+    "in": 1.15
+   },
+   "de": 10.7
+  },
+  {
+   "clip": 22734,
+   "ate": 15.8,
+   "cx": 0.52,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 3.6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "a",
+     "x": "O João pagou a conta. <b>A massa é só da Rita.</b>"
+    }
+   ],
+   "desfoque": 14,
+   "escuro": 0.6,
+   "app": {
+    "clip": "app-rachar",
+    "in": 5.75,
+    "fixo": 1
+   },
+   "de": 13
+  },
+  {
+   "clip": 22734,
+   "ate": 16.4,
+   "cx": 0.52,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 4.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "a",
+     "x": "O João pagou a conta. <b>A massa é só da Rita.</b>"
+    }
+   ],
+   "desfoque": 14,
+   "escuro": 0.6,
+   "app": {
+    "clip": "app-rachar",
+    "in": 10.15,
+    "fixo": 1
+   },
+   "de": 15.8
+  },
+  {
+   "clip": 22734,
+   "ate": 18.2,
+   "cx": 0.52,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "a",
+     "x": "Deve 9 €. <b>Só o que comeu.</b>"
+    }
+   ],
+   "desfoque": 14,
+   "escuro": 0.6,
+   "app": {
+    "clip": "app-rachar",
+    "in": 15.3,
+    "fixo": 1
+   },
+   "de": 16.4
+  },
+  {
+   "clip": 12134,
+   "ate": 20,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "E tu, também pagas o vinho dos outros? <b>Segue o Rachar.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "de": 18.2
+  }
+ ]
+}

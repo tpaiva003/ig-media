@@ -1,0 +1,265 @@
+{
+ "id": "CO-022",
+ "versao": "k (app verdadeira no Rachar, prazo legal na Contas Organizadas)",
+ "modelo": "conta-que-falta",
+ "dur": 17.6,
+ "marca": {
+  "texto": "<b>Contas Organizadas</b> · contabilidade",
+  "acento": "#f0c987"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "MAS/LOGO",
+  "batidas": {
+   "gancho": 0,
+   "desejo": 2.6,
+   "problema": 4.6,
+   "pior": 6.8,
+   "viragem": 9.6,
+   "desfecho": 12.4,
+   "licao": 15
+  },
+  "partilha": "a alguém que começou agora a passar faturas"
+ },
+ "clips": [
+  {
+   "id": 1711,
+   "fonte": "https://mixkit.co/free-stock-video/a-person-texting-on-a-smartphone-1711/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 1781,
+   "fonte": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 2847,
+   "fonte": "https://mixkit.co/free-stock-video/marking-the-calendar-2847/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4533,
+   "fonte": "https://mixkit.co/free-stock-video/woman-doing-accounts-on-a-calculator-4533/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 4672,
+   "fonte": "https://mixkit.co/free-stock-video/waiter-serving-meat-stew-in-a-restaurant-4672/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  }
+ ],
+ "planos": [
+  {
+   "clip": 1711,
+   "ate": 2.6,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "O Paulo achou que <b>era tudo dele.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.9,
+    "r": 1.08
+   },
+   "balao": {
+    "t": 0,
+    "lado": "e",
+    "y": 430,
+    "quem": "Banco",
+    "x": "Recebeu 1 230 €."
+   },
+   "de": 0
+  },
+  {
+   "clip": 1781,
+   "ate": 4.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 1,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Era um trabalho de 1 000 €, mais IVA."
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 2.6
+  },
+  {
+   "clip": 4672,
+   "ate": 6.8,
+   "cx": 0.47,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 6,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Pagou contas, foi jantar fora. <b>Gastou quase tudo.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.92,
+    "sat": 1.08,
+    "gama": 0.88,
+    "b": 1,
+    "r": 1
+   },
+   "sombra_baixo": 1,
+   "de": 4.6
+  },
+  {
+   "clip": 2847,
+   "ate": 9.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Chegou o dia <b>de pagar o IVA.</b><small>Regime trimestral: até ao dia 25 do 2.º mês depois do trimestre</small>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 6.8
+  },
+  {
+   "clip": 4533,
+   "ate": 12.4,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 7,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "E o dinheiro <b>já não estava lá.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "conta": {
+    "t": 0.9,
+    "antes": [
+     [
+      "IVA a entregar",
+      "230 €"
+     ],
+     [
+      "Na conta",
+      "40 €"
+     ]
+    ],
+    "depois": [
+     [
+      "IVA a entregar",
+      "230 €"
+     ],
+     [
+      "Na conta",
+      "40 €"
+     ],
+     [
+      "Faltam",
+      "190 €"
+     ]
+    ]
+   },
+   "de": 9.6
+  },
+  {
+   "clip": 1711,
+   "ate": 15,
+   "cx": 0.55,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Os 230 € do IVA <b>nunca foram dele.</b> Eram do Estado."
+    }
+   ],
+   "cor": {
+    "preto": 0.02,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.9,
+    "r": 1.08
+   },
+   "sombra_baixo": 1,
+   "de": 12.4
+  },
+  {
+   "clip": 4533,
+   "ate": 17.6,
+   "cx": 0.58,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 17.3,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Recebeu? Ponha logo o IVA de lado.<br><b>Siga a Contas Organizadas.</b>"
+    }
+   ],
+   "sombra_baixo": 1,
+   "de": 15
+  }
+ ]
+}

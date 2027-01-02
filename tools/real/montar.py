@@ -9,7 +9,7 @@ H=pathlib.Path(__file__).resolve().parent;W,A,FPS=1080,1920,24
 FT=H.parent/'reels'/'fonts'
 CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-normal.woff2);font-weight:700}}@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-500-normal.woff2);font-weight:500}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-400-normal.woff2);font-weight:400}}@font-face{{font-family:I;src:url(file://{FT}/inter-latin-600-normal.woff2);font-weight:600}}@font-face{{font-family:M;src:url(file://{H}/fontes/caveat-latin-700-normal.woff2)}}
 *{{box-sizing:border-box}}html,body{{margin:0;width:{W}px;height:{A}px;background:transparent;overflow:hidden}}
-.t{{position:absolute;left:84px;right:118px;top:1130px;height:400px;display:flex;flex-direction:column;justify-content:flex-end;font:700 82px/1.1 T;letter-spacing:-.02em;color:#fff;text-wrap:balance;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 40px rgba(0,0,0,.75)}}.t b{{color:var(--ac)}}.t.p{{font-size:66px}}.t small{{display:block;font:500 41px/1.25 I;letter-spacing:0;color:#fff;opacity:.88;margin-top:22px}}.t.a{{top:400px;justify-content:flex-start}}
+.t{{position:absolute;left:84px;right:118px;top:1130px;height:400px;display:flex;flex-direction:column;justify-content:flex-end;font:700 82px/1.1 T;letter-spacing:-.02em;color:#fff;text-wrap:balance;text-shadow:0 2px 6px rgba(0,0,0,.55),0 4px 40px rgba(0,0,0,.75)}}.t b{{color:var(--ac)}}.t.p{{font-size:66px}}.t small{{display:block;font:500 41px/1.25 I;letter-spacing:0;color:#fff;opacity:.88;margin-top:22px}}.t.a{{top:344px;height:270px;justify-content:center;font-size:70px}}
 .m{{position:absolute;left:84px;top:236px;font:500 40px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
 .b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 37px/1 I;opacity:.7;margin-bottom:12px}}
 .b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px;font-size:61px;max-width:860px}}
@@ -63,6 +63,18 @@ def plano(p,pasta):
         if len(b)<W*A*3:raise SystemExit(f"clip {p['clip']} acabou antes do fim do plano")
         yield np.frombuffer(b,np.uint8).reshape(A,W,3)
     P.stdout.close();P.wait()
+TY,TW,TB,TR=650,860,16,74  # telemóvel: topo, largura do ecrã, moldura, canto
+def telemovel():
+    """máscara do ecrã e moldura do telemóvel onde entra a gravação verdadeira da app"""
+    from PIL import Image,ImageDraw
+    def r(x,y,X,Y,q):
+        i=Image.new('L',(W*2,A*2),0);ImageDraw.Draw(i).rounded_rectangle([2*x,2*y,2*X,2*Y],2*q,fill=255);return np.asarray(i.resize((W,A),Image.LANCZOS),np.float32)[...,None]/255
+    x=(W-TW)//2;return r(x,TY,x+TW,A+300,TR-TB),r(x-TB,TY-TB,x+TW+TB,A+300,TR),x
+def ecra(p,pasta):
+    a=p['app'];n=round(p['ate']*FPS)-round(p['de']*FPS);h=A-TY
+    P=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(a['in']),'-i',str(pathlib.Path(pasta)/(a['clip']+'.mp4')),'-vf',f'fps={FPS},scale={TW}:-2:flags=lanczos,crop={TW}:{h}:0:0,tpad=stop_mode=clone:stop_duration=9','-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
+    for i in range(n):yield np.frombuffer(P.stdout.read(TW*h*3),np.uint8).reshape(h,TW,3).astype(np.float32)
+    P.stdout.close();P.wait()
 def parado(q,p):
     """com `parado`, fica no primeiro fotograma (time-lapses em que as pessoas saltam de sítio)"""
     um=None
@@ -70,13 +82,14 @@ def parado(q,p):
         um=f if um is None else um
         yield um if p.get('parado') else f
 def main():
-    g=json.load(open(sys.argv[1]));pasta,out=sys.argv[2],sys.argv[3];C=camadas(g);so=None
+    g=json.load(open(sys.argv[1]));pasta,out=sys.argv[2],sys.argv[3];C=camadas(g);so=None;TM=telemovel() if any('app' in p for p in g['planos']) else None
     if '--frames' in sys.argv:k=sys.argv.index('--frames');so=[round(float(x)*FPS) for x in sys.argv[k+1].split(',')];fd=pathlib.Path(sys.argv[k+2]);fd.mkdir(exist_ok=True,parents=True)
     else:E=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{A}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','20','-maxrate','4300k','-bufsize','6M','-pix_fmt','yuv420p','-movflags','+faststart',out],stdin=subprocess.PIPE)
     k=0;rng=np.random.default_rng(3);GR=np.clip(.86+cv2.GaussianBlur(rng.normal(0,1,(A,W)).astype(np.float32),(0,0),1.3)*.55,.35,1);gr=[cv2.GaussianBlur(rng.normal(0,3,(A,W,1)).astype(np.float32),(3,3),0)[...,None] for _ in range(6)]
     for i,p in enumerate(g['planos']):
         ac=None;M=np.eye(3);n=round(p['ate']*FPS)-round(p['de']*FPS)
         if so is not None and not any(k<=x<k+n for x in so):k+=n;continue
+        ap=ecra(p,pasta) if 'app' in p else None
         for j,bruto in enumerate(parado(plano(p,pasta),p)):
             t=k/FPS;d=j/FPS;f=cor(bruto.astype(np.float32),{**g.get('cor',{}),**p.get('cor',{})})
             if p.get('sem_amarelo'):  # linhas de estrada amarelas não existem cá: passam a brancas
@@ -104,7 +117,13 @@ def main():
             if p.get('escuro'):f*=p['escuro']
             if p.get('sombra_baixo'):f*=(1-.55*np.clip((np.arange(A)-880)/330,0,1))[:,None,None].astype(np.float32)
             if p.get('sombra_topo'):f*=(1-p['sombra_topo']*np.clip((820-np.arange(A))/420,0,1))[:,None,None].astype(np.float32)
-            f=f+gr[k%6].reshape(A,W,1);f=por(f,C['marca'],1)
+            f=f+gr[k%6].reshape(A,W,1)
+            if ap:
+                e=next(ap);q=1 if p['app'].get('fixo') else sai(d/.35);dy=int(round(420*(1-q)));me,mo,x=TM
+                f=f*(1-.45*cv2.GaussianBlur(mo,(0,0),38)[...,None]);b_=np.zeros_like(f);b_[TY:,x:x+TW]=e;cam=b_*me+np.float32([26,24,23])*(1-me);m_=mo
+                if dy:cam=np.roll(cam,dy,0);m_=np.roll(mo,dy,0);m_[:dy]=0
+                f=f*(1-m_)+cam*m_
+            f=por(f,C['marca'],1)
             if 'balao' in p:q=1 if p['balao']['t']==0 else sai((d-p['balao']['t'])/.22);f=por(f,C[f'b{i}'],q,26*(1-q))
             if 'conta' in p:
                 q=sai((d-p['conta']['t'])/.16)
@@ -125,5 +144,5 @@ def main():
         # a última frase do ecrã fica no fim da lista, porque o selo lê-a como fecho
         fal=[L(p['balao']['x']) for p in g['planos'] if 'balao' in p];ecr=[L(x['x']) for p in g['planos'] for x in p.get('textos',[])]
         ecr=[f'{a} {b}' for p in g['planos'] if 'conta' in p for a,b in p['conta']['depois'][-1:]]+ecr;o=pathlib.Path(out);o.with_suffix('.ficha.json').write_text(json.dumps(dict(cena='real:'+g['id'],composicao='filmagem-legenda',textos=fal+ecr,zonas='OK',dur=k/FPS,sha256=h),ensure_ascii=False,indent=1))
-        o.with_suffix('.imagem.json').write_text(json.dumps(dict(tipo='filmagem',sha256=h,clips=[c for c in g['clips'] if str(c['id']) in u]),ensure_ascii=False,indent=1));print(out,k/FPS,'s')
+        o.with_suffix('.imagem.json').write_text(json.dumps(dict(tipo='filmagem',sha256=h,clips=[c for c in g['clips'] if str(c['id']) in u|{p['app']['clip'] for p in g['planos'] if 'app' in p}]),ensure_ascii=False,indent=1));print(out,k/FPS,'s')
 main()

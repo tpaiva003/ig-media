@@ -144,3 +144,8 @@ Trocar só o som não obriga a repetir o espectador frio nem a revisão: ficam p
 
 ## Medir
 Dentro de cada conta e de cada formato: saídas antes dos 3 s, retenção, partilhas ÷ alcance, seguidores. Nenhuma conclusão antes de 5 episódios por série. Critério de paragem: se ao fim de 5 episódios a mediana das saídas antes dos 3 s não baixar pelo menos 10 pontos face aos reels anteriores da conta, o formato sai.
+
+## Ecrãs verdadeiros das apps
+- Quando o reel fala de um produto, mostra-se a app a funcionar, gravada por nós: corre-se a app localmente com uma conta demo e dados inventados, nunca dados reais nem a base de dados de produção. No guião, o plano leva `app: {clip, in}` e o vídeo fica dentro do telemóvel, com um clip desfocado por trás.
+- Só se mostra o que a app faz mesmo. Se a história precisa de uma função que não existe, muda-se a história.
+- Contas Organizadas: os reels são sobre os temas de quem tem um negócio (IVA, prazos, faturas, recibos). O portal entra de vez em quando, no máximo 1 em cada 4 (pedido do Tiago, 2 jan 2027: «não precisa de ser do Portal», «algumas vezes, mas não sempre»).
