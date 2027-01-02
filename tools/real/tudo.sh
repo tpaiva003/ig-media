@@ -13,4 +13,4 @@ for x in('ficha','imagem'):
     json.dump(d,open(f'{o}/{i}.{x}.json','w'),ensure_ascii=False,indent=1)
 print(h,m,selo.duracoes(v),selo.som(v),selo.som_real(v,h),selo.origem_imagem(v,h))
 P
-ffmpeg -nostdin -v error -y -i $o/$i.mp4 -vf "fps=1:start_time=-0.5,scale=300:-1,tile=6x3:padding=6" -frames:v 1 -q:v 7 $o/$i.jpg; echo FIM $i
+ffmpeg -nostdin -v error -y -i $o/$i.mp4 -vf "fps=1:start_time=-0.5,scale=300:-1,tile=7x3:padding=6" -frames:v 1 -q:v 7 $o/$i.jpg; echo FIM $i
