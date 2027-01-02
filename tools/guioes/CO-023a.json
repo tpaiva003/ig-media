@@ -21,7 +21,7 @@
   "batidas": {
    "gancho": 0,
    "resposta": 2.8,
-   "fecho": 9.2
+   "fecho": 8.2
   },
   "partilha": "a um amigo que passa recibos verdes e deixa tudo para o fim"
  },
@@ -57,7 +57,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Passa recibos verdes?<br><b>Tem até 31 de janeiro.</b>"
+     "x": "Passa recibos verdes?<br><b>Falta&#8209;lhe uma declaração.</b>"
     }
    ],
    "sombra_baixo": 1,
@@ -65,7 +65,7 @@
   },
   {
    "clip": 1781,
-   "ate": 6,
+   "ate": 5.8,
    "cx": 0.5,
    "zoom": [
     1,
@@ -76,7 +76,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Declare à Segurança Social o que recebeu <b>de outubro a dezembro.</b>"
+     "x": "O que recebeu de outubro a dezembro <b>vai à Segurança Social.</b>"
     }
    ],
    "sombra_baixo": 1,
@@ -84,7 +84,7 @@
   },
   {
    "clip": 42655,
-   "ate": 9,
+   "ate": 8.2,
    "cx": 0.5,
    "zoom": [
     1,
@@ -95,7 +95,7 @@
     {
      "t": 0,
      "c": "a",
-     "x": "31 é domingo.<br><b>Não deixe para a última.</b>"
+     "x": "Até 31 de janeiro.<br><b>É um domingo.</b>"
     }
    ],
    "desfoque": 14,
@@ -104,9 +104,9 @@
     "ano": 2027,
     "mes": 1,
     "dia": 31,
-    "t": 0.7
+    "t": 0.5
    },
-   "de": 6
+   "de": 5.8
   },
   {
    "clip": 1781,
@@ -121,11 +121,11 @@
     {
      "t": 0,
      "c": "p",
-     "x": "Está isento? Confirme antes.<br><b>Siga a Contas Organizadas.</b>"
+     "x": "Faz&#8209;se online, na <b>Segurança Social Direta.</b><br>Siga a Contas Organizadas."
     }
    ],
    "sombra_baixo": 1,
-   "de": 9
+   "de": 8.2
   }
  ]
 }

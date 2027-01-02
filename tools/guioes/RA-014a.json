@@ -73,8 +73,8 @@
     "t": 0,
     "lado": "e",
     "y": 520,
-    "quem": "Comentário num post sobre jantares",
-    "x": "«Eu não bebo álcool.<br>Pedi para pagar só o meu.<br>Nunca mais me convidaram.»"
+    "quem": "Comentário verdadeiro, resumido",
+    "x": "Eu não bebo álcool.<br>Pedi para pagar só o meu.<br>Nunca mais me convidaram."
    },
    "de": 0
   },
@@ -91,7 +91,7 @@
     {
      "t": 0,
      "c": "",
-     "x": "Pedir isso não é feio.<br><b>Mas pede&#8209;se antes.</b>"
+     "x": "Pagar só o teu não é feio.<br><b>Diz&#8209;se é antes.</b>"
     }
    ],
    "de": 4

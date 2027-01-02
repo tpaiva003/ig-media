@@ -198,7 +198,7 @@
    "precisa": "filmagem do Tiago no telemóvel"
   },
   "prazo": {
-   "estado": "por fazer",
+   "estado": "a testar",
    "tipo": "curto",
    "dur": [
     7,
@@ -227,7 +227,7 @@
    "precisa": "app a correr com conta demo"
   },
   "resposta": {
-   "estado": "por fazer",
+   "estado": "a testar",
    "tipo": "curto",
    "dur": [
     8,
@@ -242,7 +242,8 @@
     "NV"
    ],
    "o_que_e": "responde a um comentário ou mensagem que alguém deixou mesmo",
-   "precisa": "um comentário verdadeiro; nunca inventado"
+   "precisa": "um comentário verdadeiro; nunca inventado",
+   "piloto": "RA-014a, 2/1/2027: não passou (vontade 6 e 5, realismo 5 e 4). O comentário prende; falta mesa com pessoas em vez de planos de comida"
   },
   "maos": {
    "estado": "por fazer",
