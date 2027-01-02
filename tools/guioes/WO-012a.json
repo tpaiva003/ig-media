@@ -1,0 +1,110 @@
+{
+ "id": "WO-012",
+ "versao": "a (piloto de formato)",
+ "modelo": "dois-lados",
+ "dur": 9.4,
+ "marca": {
+  "texto": "<b>WeddingOS</b> · app para noivos",
+  "acento": "#e3c37a"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "CONTRASTE",
+  "batidas": {
+   "gancho": 0,
+   "resposta": 2.6,
+   "fecho": 6.4
+  },
+  "partilha": "aos noivos que ainda vão assinar com o DJ"
+ },
+ "clips": [
+  {
+   "id": 241,
+   "fonte": "https://mixkit.co/free-stock-video/signing-a-contract-241/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": false
+  },
+  {
+   "id": 337,
+   "fonte": "https://mixkit.co/free-stock-video/couple-dancing-together-at-a-nightclub-337/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  }
+ ],
+ "planos": [
+  {
+   "clip": 337,
+   "ate": 6.4,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1
+   ],
+   "in": 5.4,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": ""
+    }
+   ],
+   "cor": {
+    "preto": 0.05,
+    "branco": 1.0,
+    "sat": 0.55,
+    "gama": 0.9,
+    "b": 1.06,
+    "r": 1.06
+   },
+   "baixo": {
+    "clip": 241,
+    "in": 3,
+    "cx": 0.4,
+    "cy": 0.5,
+    "t": 2.6
+   },
+   "lados": [
+    [
+     "O que os noivos imaginam",
+     "Festa até às 4h"
+    ],
+    [
+     "O que o contrato diz",
+     "<b>DJ até à 1h</b>"
+    ]
+   ],
+   "de": 0
+  },
+  {
+   "clip": 241,
+   "ate": 9.4,
+   "cx": 0.42,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 9,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "Antes de assinar, perguntem<br><b>a que horas acaba.</b><br>Sigam o WeddingOS."
+    }
+   ],
+   "papel": 1,
+   "de": 6.4
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "RA-013a",
+ "dur": 11.6,
+ "camadas": [
+  {
+   "som": "pessoas_a_comer",
+   "t": 0,
+   "dur": 11.6,
+   "nivel": -31,
+   "ciclo": 1,
+   "curva": [
+    [
+     0,
+     0
+    ],
+    [
+     2.9,
+     0
+    ],
+    [
+     3.2,
+     -7
+    ],
+    [
+     8.9,
+     -7
+    ],
+    [
+     9.2,
+     0
+    ]
+   ]
+  },
+  {
+   "som": "burburinho",
+   "t": 0,
+   "dur": 11.6,
+   "nivel": -33,
+   "ciclo": 1
+  },
+  {
+   "som": "garfo",
+   "t": 0.1,
+   "pico": -7,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "golpe": false,
+   "dur": 1.6
+  },
+  {
+   "som": "impressora_talao",
+   "t": 1.5,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.9,
+   "golpe": false
+  },
+  {
+   "som": "trinco",
+   "t": 3.1,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "moedas1",
+   "t": 6.05,
+   "pico": -9,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  },
+  {
+   "som": "copos",
+   "t": 7.4,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25,
+   "dur": 0.9
+  },
+  {
+   "som": "risinho",
+   "t": 9.2,
+   "pico": -12,
+   "sala": "acustica_quarto",
+   "molhado": 0.25
+  }
+ ]
+}

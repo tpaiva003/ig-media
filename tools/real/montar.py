@@ -13,7 +13,7 @@ CSS=f"""@font-face{{font-family:T;src:url(file://{FT}/space-grotesk-latin-700-no
 .m{{position:absolute;left:84px;top:236px;font:500 40px/1 T;color:#fff;background:rgba(12,11,9,.72);padding:14px 22px;border-radius:999px}}.m b{{color:var(--ac)}}
 .b{{position:absolute;max-width:760px;font:400 54px/1.25 I;padding:26px 36px 28px;border-radius:44px;box-shadow:0 14px 50px rgba(0,0,0,.45)}}.b small{{display:block;font:600 37px/1 I;opacity:.7;margin-bottom:12px}}
 .b.e{{left:84px;background:#fff;color:#16130f;border-bottom-left-radius:10px}}.b.d{{right:118px;background:#1f7a4d;color:#fff;border-bottom-right-radius:10px}}.b.p{{left:84px;background:rgba(255,255,255,.93);color:#3a342d;font-style:italic;border-radius:60px;font-size:61px;max-width:860px}}
-.et{{position:absolute;background:#fffaf0;color:#2b2622;font:700 var(--s,120px)/1 M;padding:18px 62px 26px 40px;border-radius:6px;box-shadow:-3px 5px 5px rgba(30,15,0,.55),-10px 16px 26px rgba(30,15,0,.5);white-space:pre}}.et s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.et b{{color:#c8321f}}.k{{position:absolute;left:84px;right:118px;top:330px;background:rgba(16,14,11,.80);border-radius:30px;padding:14px 40px;color:#fff;font:500 50px/1 I;box-shadow:0 20px 60px rgba(0,0,0,.35)}}.k div{{display:flex;justify-content:space-between;padding:25px 0;border-top:2px solid rgba(255,255,255,.14)}}.k div:first-child{{border:0}}.k span:last-child{{font-weight:600;font-variant-numeric:tabular-nums}}.k .n{{color:var(--ac)}}.k .tt{{font:700 62px/1 T;border-top:4px solid var(--ac);color:var(--ac)}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 18%,transparent 54%,rgba(0,0,0,.56) 84%)}}"""
+.et{{position:absolute;background:#fffaf0;color:#2b2622;font:700 var(--s,120px)/1 M;padding:18px 62px 26px 40px;border-radius:6px;box-shadow:-3px 5px 5px rgba(30,15,0,.55),-10px 16px 26px rgba(30,15,0,.5);white-space:pre}}.et s{{text-decoration:none;opacity:.62;font-size:.62em;background:linear-gradient(174deg,transparent 46%,#c8321f 46%,#c8321f 56%,transparent 56%)}}.et b{{color:#c8321f}}.k{{position:absolute;left:84px;right:118px;top:330px;background:rgba(16,14,11,.80);border-radius:30px;padding:14px 40px;color:#fff;font:500 50px/1 I;box-shadow:0 20px 60px rgba(0,0,0,.35)}}.k div{{display:flex;justify-content:space-between;padding:25px 0;border-top:2px solid rgba(255,255,255,.14)}}.k div:first-child{{border:0}}.k span:last-child{{font-weight:600;font-variant-numeric:tabular-nums}}.k .n{{color:var(--ac)}}.k .tt{{font:700 62px/1 T;border-top:4px solid var(--ac);color:var(--ac)}}.q{{position:absolute;font:700 120px/1.02 M;color:#2b2622;white-space:pre}}.op{{position:absolute;left:84px;right:118px;top:640px}}.op>div{{position:relative;overflow:hidden;background:rgba(16,14,11,.82);border:3px solid rgba(255,255,255,.34);border-radius:34px;color:#fff;font:600 58px/1.15 I;padding:34px 40px;margin-bottom:26px;display:flex;justify-content:space-between;align-items:center;gap:24px}}.op i{{position:absolute;left:0;top:0;bottom:0;background:var(--ac);opacity:.42}}.op span{{position:relative}}.op .v{{font:700 84px/1 T;color:var(--ac)}}.rt{{position:absolute;left:84px;right:118px;font:700 74px/1.1 T;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.6),0 4px 40px rgba(0,0,0,.8);text-wrap:balance}}.rt small{{display:block;font:600 42px/1.2 I;letter-spacing:0;opacity:.92;margin-bottom:12px}}.rt b{{color:var(--ac)}}.fio{{position:absolute;left:0;right:0;top:956px;height:8px;background:#fff}}.g{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 18%,transparent 54%,rgba(0,0,0,.56) 84%)}}"""
 def camadas(g):
     """desenha os textos como imagens transparentes"""
     X=[];ac=g['marca']['acento'];css=CSS
@@ -25,6 +25,11 @@ def camadas(g):
         if 'balao' in p:b=p['balao'];j(f'b{i}',f"<div class='b {b['lado']}' style='top:{b['y']}px'>"+(f"<small>{b['quem']}</small>" if b.get('quem') else '')+b['x']+'</div>')
         for n,q in enumerate(p.get('quadro',[])):j(f'q{i}.{n}',f"<div class=q style='left:{q['px']}px;top:{q['py']}px;font-size:{q.get('s',120)}px;transform:rotate({q.get('r',-2)}deg)'>{q['x']}</div>")
         for n,q in enumerate(p.get('etiqueta',[])):j(f'e{i}.{n}',f"<div class=et style='--s:{q.get('s',120)}px;left:{q['px']}px;top:{q['py']}px;transform:{q.get('tf') or 'rotate(-4deg)'}'>{q['x']}</div>")
+        if 'opcoes' in p:  # pergunta com respostas; as percentagens só aparecem quando a resposta chega
+            O=p['opcoes'];j(f'o{i}.0','<div class=op>'+''.join(f"<div><span>{x}</span></div>" for x,_ in O['itens'])+'</div>')
+            if O.get('tc') is not None:j(f'o{i}.1','<div class=op>'+''.join(f"<div><i style='width:{v}%'></i><span>{x}</span><span class=v>{v}%</span></div>" for x,v in O['itens'])+'</div>')
+        if 'lados' in p:
+            j(f'l{i}.0',f"<div class=rt style='top:330px'><small>{p['lados'][0][0]}</small>{p['lados'][0][1]}</div>");j(f'l{i}.1',f"<div class=fio></div><div class=rt style='top:1180px'><small>{p['lados'][1][0]}</small>{p['lados'][1][1]}</div>")
         if 'conta' in p:
             for n,L in enumerate((p['conta']['antes'],p['conta']['depois'])):
                 if L:j(f'c{i}.{n}','<div class=k>'+''.join(f"<div class='{'tt' if a.startswith('Total') else 'n' if n and q==len(L)-1 else ''}'><span>{a}</span><span>{b}</span></div>" for q,(a,b) in enumerate(L))+'</div>')
@@ -76,6 +81,15 @@ def ecra(p,pasta):
     P=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(a['in']),'-i',str(pathlib.Path(pasta)/(a['clip']+'.mp4')),'-vf',f'fps={FPS},crop=iw/{z}:ih-{y}*2.6:{a.get("x",0)}*2.6:{y}*2.6,scale={TW}:-2:flags=lanczos,pad={TW}:max(ih\\,{h}):0:0:color=0xf8f7f3,crop={TW}:{h}:0:0,tpad=stop_mode=clone:stop_duration=9','-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
     for i in range(n):yield np.frombuffer(P.stdout.read(TW*h*3),np.uint8).reshape(h,TW,3).astype(np.float32)
     P.stdout.close();P.wait()
+def metade(p,pasta):
+    """dois lados: metade de cima um clip, metade de baixo outro"""
+    d=p['baixo'];n=round(p['ate']*FPS)-round(p['de']*FPS);R=[]
+    for c in (p,d):R.append(subprocess.Popen(['ffmpeg','-nostdin','-v','error','-ss',str(c['in']),'-i',str(pathlib.Path(pasta)/f"{c['clip']}.mp4"),'-vf',f"crop='min(iw,ih*9/8/{c.get('base',1)})':'min(iw,ih*9/8/{c.get('base',1)})*8/9':(iw-ow)*{c.get('cx',.5)}:(ih-oh)*{c.get('cy',.5)},scale={W}:{A//2}:flags=lanczos,fps={FPS}",'-frames:v',str(n),'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE))
+    for i in range(n):
+        b=[q.stdout.read(W*A//2*3) for q in R]
+        if any(len(x)<W*A//2*3 for x in b):raise SystemExit(f"clip {p['clip']} ou {d['clip']} acabou antes do fim do plano")
+        yield np.concatenate([np.frombuffer(x,np.uint8).reshape(A//2,W,3) for x in b])
+    for q in R:q.stdout.close();q.wait()
 def parado(q,p):
     """com `parado`, fica no primeiro fotograma (time-lapses em que as pessoas saltam de sítio)"""
     um=None
@@ -91,7 +105,7 @@ def main():
         ac=None;M=np.eye(3);n=round(p['ate']*FPS)-round(p['de']*FPS)
         if so is not None and not any(k<=x<k+n for x in so):k+=n;continue
         ap=ecra(p,pasta) if 'app' in p else None
-        for j,bruto in enumerate(parado(plano(p,pasta),p)):
+        for j,bruto in enumerate(parado(metade(p,pasta) if 'baixo' in p else plano(p,pasta),p)):
             t=k/FPS;d=j/FPS;f=cor(bruto.astype(np.float32),{**g.get('cor',{}),**p.get('cor',{})})
             if p.get('sem_amarelo'):  # linhas de estrada amarelas não existem cá: passam a brancas
                 hs=cv2.cvtColor(np.clip(f,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV);mk=cv2.GaussianBlur(((hs[...,0]>12)&(hs[...,0]<42)&(hs[...,1]>45)).astype(np.float32),(0,0),2)[...,None];cz_=f.max(2,keepdims=True);f=f*(1-mk)+cz_*mk
@@ -125,6 +139,13 @@ def main():
                 if dy:cam=np.roll(cam,dy,0);m_=np.roll(mo,dy,0);m_[:dy]=0
                 f=f*(1-m_)+cam*m_
             if 'balao' in p:q=1 if p['balao']['t']==0 else sai((d-p['balao']['t'])/.22);f=por(f,C[f'b{i}'],q,26*(1-q))
+            if 'baixo' in p:f[:A//2]*=.72;f[A//2:]*=(.72 if d>=p['baixo'].get('t',0) else .18)
+            if 'opcoes' in p:
+                O=p['opcoes'];tc=O.get('tc');q=sai((d-O.get('t',0))/.2) if O.get('t',0) else 1
+                if tc is None or d<tc+.2:f=por(f,C[f'o{i}.0'],q,20*(1-q))
+                if tc is not None:f=por(f,C[f'o{i}.1'],sai((d-tc)/.25))
+            if 'lados' in p:
+                f=por(f,C[f'l{i}.0'],1);f=por(f,C[f'l{i}.1'],sai((d-p['baixo'].get('t',0))/.2))
             if 'conta' in p:
                 q=sai((d-p['conta']['t'])/.16)
                 if q<1 and f'c{i}.0' in C:f=por(f,C[f'c{i}.0'],1)
@@ -138,11 +159,11 @@ def main():
             elif k in so:cv2.imwrite(str(fd/f'{t:05.1f}.jpg'),f,[1,90])
             k+=1
     if so is None:
-        E.stdin.close();E.wait();h=hashlib.sha256(open(out,'rb').read()).hexdigest();u={str(p['clip']) for p in g['planos']}
+        E.stdin.close();E.wait();h=hashlib.sha256(open(out,'rb').read()).hexdigest();u={str(p['clip']) for p in g['planos']}|{str(p['baixo']['clip']) for p in g['planos'] if 'baixo' in p}
         txt=[x['x'] for p in g['planos'] for x in p.get('textos',[])]+[p['balao']['x'] for p in g['planos'] if 'balao' in p];import re
         L=lambda s:re.sub('<[^>]+>',' ',s).replace('  ',' ').strip()
         # a última frase do ecrã fica no fim da lista, porque o selo lê-a como fecho
         fal=[L(p['balao']['x']) for p in g['planos'] if 'balao' in p];ecr=[L(x['x']) for p in g['planos'] for x in p.get('textos',[])]
-        ecr=[f'{a} {b}' for p in g['planos'] if 'conta' in p for a,b in p['conta']['depois'][-1:]]+ecr;o=pathlib.Path(out);o.with_suffix('.ficha.json').write_text(json.dumps(dict(cena='real:'+g['id'],composicao='filmagem-legenda',textos=fal+ecr,zonas='OK',dur=k/FPS,sha256=h),ensure_ascii=False,indent=1))
+        fal+=[L(x) for p in g['planos'] if 'opcoes' in p for x,_ in p['opcoes']['itens']]+[L(a+' '+b) for p in g['planos'] if 'lados' in p for a,b in p['lados']];ecr=[f'{a} {b}' for p in g['planos'] if 'conta' in p for a,b in p['conta']['depois'][-1:]]+ecr;o=pathlib.Path(out);o.with_suffix('.ficha.json').write_text(json.dumps(dict(cena='real:'+g['id'],composicao='filmagem-legenda',textos=fal+ecr,zonas='OK',dur=k/FPS,sha256=h),ensure_ascii=False,indent=1))
         o.with_suffix('.imagem.json').write_text(json.dumps(dict(tipo='filmagem',sha256=h,clips=[c for c in g['clips'] if str(c['id']) in u|{p['app']['clip'] for p in g['planos'] if 'app' in p}]),ensure_ascii=False,indent=1));print(out,k/FPS,'s')
 main()

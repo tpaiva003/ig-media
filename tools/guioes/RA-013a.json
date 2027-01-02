@@ -1,0 +1,145 @@
+{
+ "id": "RA-013",
+ "versao": "a (piloto de formato)",
+ "modelo": "sondagem",
+ "dur": 11.6,
+ "marca": {
+  "texto": "<b>Rachar</b> · app de dividir contas",
+  "acento": "#ffb35c"
+ },
+ "cor": {
+  "preto": 0.04,
+  "branco": 0.9,
+  "sat": 1.12,
+  "gama": 0.93,
+  "b": 1.0,
+  "r": 1.0
+ },
+ "guiao": {
+  "estrutura": "PERGUNTA",
+  "batidas": {
+   "gancho": 0,
+   "resposta": 6,
+   "fecho": 9
+  },
+  "partilha": "ao grupo do jantar, para ver quem responde o quê"
+ },
+ "clips": [
+  {
+   "id": 12134,
+   "fonte": "https://mixkit.co/free-stock-video/friends-dinner-at-home-12134/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  },
+  {
+   "id": 12135,
+   "fonte": "https://mixkit.co/free-stock-video/friends-meeting-12135/",
+   "autor": "Mixkit (Envato)",
+   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
+   "ia": false,
+   "cara": true,
+   "papel_neutro": true
+  }
+ ],
+ "planos": [
+  {
+   "clip": 12134,
+   "ate": 3,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 5.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "",
+     "x": "Jantar a quatro: 100 €.<br><b>Tu só comeste 9 €.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "de": 0
+  },
+  {
+   "clip": 12134,
+   "ate": 9,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.2,
+   "textos": [
+    {
+     "t": 0,
+     "c": "a",
+     "x": "E agora?"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "escuro": 0.5,
+   "desfoque": 5,
+   "opcoes": {
+    "t": 0,
+    "tc": 3,
+    "itens": [
+     [
+      "Divido por igual",
+      41
+     ],
+     [
+      "Pago só o meu",
+      49
+     ]
+    ]
+   },
+   "de": 3
+  },
+  {
+   "clip": 12135,
+   "ate": 11.6,
+   "cx": 0.5,
+   "zoom": [
+    1,
+    1.06
+   ],
+   "in": 0.05,
+   "textos": [
+    {
+     "t": 0,
+     "c": "p",
+     "x": "E tu? Responde nos comentários. <b>Segue o Rachar.</b>"
+    }
+   ],
+   "cor": {
+    "preto": 0.03,
+    "branco": 0.95,
+    "sat": 1.1,
+    "gama": 0.9,
+    "b": 0.97,
+    "r": 1.02
+   },
+   "sombra_baixo": 1,
+   "de": 9
+  }
+ ]
+}
