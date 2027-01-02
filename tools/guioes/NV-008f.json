@@ -1,7 +1,7 @@
 {
  "id": "NV-008",
- "versao": "k (entrega no preço, horas na soma)",
- "dur": 26.6,
+ "versao": "l (abre com as 10 horas)",
+ "dur": 26.9,
  "marca": {
   "texto": "<b>O Nervo</b> · orçamentos para PME",
   "acento": "#ffe24a"
@@ -18,12 +18,12 @@
   "estrutura": "MAS/LOGO",
   "batidas": {
    "gancho": 0,
-   "desejo": 2.3,
-   "problema": 4.1,
-   "pior": 7.9,
-   "viragem": 10.1,
-   "desfecho": 16.3,
-   "licao": 21.9
+   "desejo": 2.8,
+   "problema": 4.6,
+   "pior": 8.2,
+   "viragem": 10.3,
+   "desfecho": 16.5,
+   "licao": 21.7
   },
   "partilha": "a um amigo que trabalha por conta própria e faz preços a olho"
  },
@@ -109,14 +109,6 @@
    "cara": false
   },
   {
-   "id": 28886,
-   "fonte": "https://mixkit.co/free-stock-video/analog-wall-clock-on-a-black-background-in-a-closed-28886/",
-   "autor": "Mixkit (Envato)",
-   "licenca": "Mixkit Stock Video Free License (uso comercial e redes sociais), confirmada na página do clip a 2027-01-02",
-   "ia": false,
-   "cara": false
-  },
-  {
    "id": 777,
    "fonte": "https://mixkit.co/free-stock-video/drilling-holes-into-wood-777/",
    "autor": "Mixkit (Envato)",
@@ -129,10 +121,10 @@
   {
    "clip": 3110,
    "de": 0,
-   "ate": 2.3,
+   "ate": 2.8,
    "in": 9.4,
    "cx": 0.6,
-   "cx_fim": 0.53,
+   "cx_fim": 0.5147826086956522,
    "cy": 1,
    "base": 1.55,
    "zoom": [
@@ -151,14 +143,14 @@
     {
      "t": 0,
      "c": "a",
-     "x": "O Nuno vendeu esta mesa.<br><b>E perdeu dinheiro.</b>"
+     "x": "O Nuno trabalhou 10 horas nesta mesa.<br><b>E perdeu 5 €.</b>"
     }
    ]
   },
   {
    "clip": 39696,
-   "de": 2.3,
-   "ate": 4.1,
+   "de": 2.8,
+   "ate": 4.6,
    "in": 2,
    "cx": 0.66,
    "zoom": [
@@ -181,8 +173,8 @@
   },
   {
    "clip": 778,
-   "de": 4.1,
-   "ate": 6.0,
+   "de": 4.6,
+   "ate": 6.4,
    "in": 0.6,
    "cx": 0.512,
    "cy": 0.616,
@@ -201,8 +193,8 @@
   },
   {
    "clip": 773,
-   "de": 6.0,
-   "ate": 7.9,
+   "de": 6.4,
+   "ate": 8.2,
    "in": 4.6,
    "cx": 0.66,
    "zoom": [
@@ -227,8 +219,8 @@
   },
   {
    "clip": 4915,
-   "de": 7.9,
-   "ate": 10.1,
+   "de": 8.2,
+   "ate": 10.3,
    "in": 0.3,
    "cx": 0.5,
    "zoom": [
@@ -258,8 +250,8 @@
   },
   {
    "clip": 39696,
-   "de": 10.1,
-   "ate": 12.1,
+   "de": 10.3,
+   "ate": 12.2,
    "in": 6,
    "cx": 0.6,
    "zoom": [
@@ -292,8 +284,8 @@
   },
   {
    "clip": 44651,
-   "de": 12.1,
-   "ate": 14.1,
+   "de": 12.2,
+   "ate": 14.2,
    "in": 3,
    "cx": 0.47,
    "zoom": [
@@ -337,8 +329,8 @@
   },
   {
    "clip": 776,
-   "de": 14.1,
-   "ate": 16.1,
+   "de": 14.2,
+   "ate": 16.2,
    "in": 4.5,
    "cx": 0.72,
    "zoom": [
@@ -388,11 +380,11 @@
   },
   {
    "clip": 3110,
-   "de": 16.1,
-   "ate": 19.0,
+   "de": 16.2,
+   "ate": 19.2,
    "in": 9.3,
    "cx": 0.555,
-   "cx_fim": 0.46,
+   "cx_fim": 0.4567241379310345,
    "cy": 1,
    "base": 1.55,
    "zoom": [
@@ -463,63 +455,20 @@
     "sat": 1.1,
     "gama": 0.95
    },
-   "conta": {
-    "t": 0.25,
-    "antes": [
-     [
-      "Madeira",
-      "100 €"
-     ],
-     [
-      "Transporte",
-      "20 €"
-     ],
-     [
-      "Lixas e verniz",
-      "15 €"
-     ],
-     [
-      "Total",
-      "135 €"
-     ]
-    ],
-    "depois": [
-     [
-      "Madeira",
-      "100 €"
-     ],
-     [
-      "Transporte",
-      "20 €"
-     ],
-     [
-      "Lixas e verniz",
-      "15 €"
-     ],
-     [
-      "Total",
-      "135 €"
-     ],
-     [
-      "10 horas de trabalho",
-      "0 €"
-     ]
-    ]
-   },
    "textos": [
     {
      "t": 0,
      "c": "",
-     "x": "E trabalhou <b>10 horas de graça.</b>"
+     "x": "E as 10 horas?<br><b>Ninguém lhas pagou.</b>"
     }
    ],
-   "de": 19.0,
-   "ate": 21.9
+   "de": 19.2,
+   "ate": 21.7
   },
   {
    "clip": 778,
-   "de": 21.9,
-   "ate": 24.1,
+   "de": 21.7,
+   "ate": 23.9,
    "in": 12.3,
    "cx": 0.512,
    "cy": 0.616,
@@ -538,8 +487,8 @@
   },
   {
    "clip": 773,
-   "de": 24.1,
-   "ate": 26.6,
+   "de": 23.9,
+   "ate": 26.9,
    "in": 11.3,
    "cx": 0.6,
    "cy": 0.5,
